@@ -1,6 +1,6 @@
 {
   "mode": "自动扫描结果（可能部分失败）",
-  "checked": "2026-12-10T20:09:18+00:00",
+  "checked": "2026-12-11T10:15:48+00:00",
   "projects": {
     "victoryfork": {
       "name": "victory-fork",
@@ -164,7 +164,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "github": {
         "pushed": "2026-11-28T13:25:51Z",
         "stars": 3392,
@@ -299,7 +299,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "github": {
         "pushed": "2026-12-01T02:01:36Z",
         "stars": 598,
@@ -475,7 +475,7 @@
           }
         ]
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "github": {
         "pushed": "2026-11-25T01:12:15Z",
         "stars": 1465,
@@ -703,7 +703,7 @@
           }
         ]
       },
-      "last_seen": "2026-12-10T20:09:18+00:00"
+      "last_seen": "2026-12-11T10:15:48+00:00"
     },
     "suri": {
       "name": "suri",
@@ -867,7 +867,7 @@
           }
         ]
       },
-      "last_seen": "2026-12-10T20:09:18+00:00"
+      "last_seen": "2026-12-11T10:15:48+00:00"
     },
     "cgbj": {
       "name": "CGBJ",
@@ -1031,7 +1031,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00"
+      "last_seen": "2026-12-11T10:15:48+00:00"
     },
     "victory": {
       "name": "VIctory",
@@ -1194,7 +1194,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "github": {
         "pushed": "2026-11-25T23:27:48Z",
         "stars": 14621,
@@ -1304,7 +1304,7 @@
           }
         ]
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "github": {
         "pushed": "2026-12-08T16:45:00Z",
         "stars": 30,
@@ -1467,7 +1467,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "github": {
         "pushed": "2026-12-01T01:27:40Z",
         "stars": 233,
@@ -1635,7 +1635,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "github": {
         "pushed": "2026-12-01T02:30:09Z",
         "stars": 8934,
@@ -1770,7 +1770,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "github": {
         "pushed": "2026-11-25T09:45:19Z",
         "stars": 106,
@@ -1935,7 +1935,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "github": {
         "pushed": "2026-11-29T15:28:54Z",
         "stars": 59,
@@ -2102,7 +2102,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "github": {
         "pushed": "2026-12-01T01:25:37Z",
         "stars": 2083,
@@ -2237,7 +2237,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "github": {
         "pushed": "2026-11-26T16:17:31Z",
         "stars": 107,
@@ -2404,7 +2404,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "github": {
         "pushed": "2026-12-01T02:12:13Z",
         "stars": 416,
@@ -2571,7 +2571,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "github": {
         "pushed": "2026-11-24T01:09:59Z",
         "stars": 47,
@@ -2679,7 +2679,7 @@
           }
         ]
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "github": {
         "pushed": "2026-11-26T00:43:02Z",
         "stars": 12,
@@ -2842,7 +2842,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "github_error": "Repository metadata: HTTP Error 404: Not Found",
       "github_error_at": "2026-12-10T04:32:53+00:00"
     },
@@ -2944,7 +2944,7 @@
           }
         ]
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "github_error": "HTTP Error 404: Not Found",
       "github_error_at": "2026-12-10T04:32:53+00:00"
     },
@@ -3103,7 +3103,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "github": {
         "pushed": "2026-11-28T17:49:11Z",
         "stars": 20,
@@ -3233,7 +3233,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "github": {
         "pushed": "2026-11-25T13:47:56Z",
         "stars": 1824,
@@ -3270,7 +3270,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "race": {
         "stage": 6,
         "reference_rank": 11,
@@ -3441,7 +3441,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -3508,7 +3508,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -3571,7 +3571,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -3638,7 +3638,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -3705,7 +3705,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -3774,7 +3774,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -3841,7 +3841,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -3908,7 +3908,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -3975,7 +3975,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -4036,7 +4036,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -4105,7 +4105,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -4172,7 +4172,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -4241,7 +4241,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -4312,7 +4312,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "port",
         "stage": 1,
@@ -4422,7 +4422,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -4491,7 +4491,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -4564,7 +4564,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "race": {
         "stage": 6,
         "reference_rank": 16,
@@ -4701,7 +4701,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "race": {
         "stage": 5,
         "reference_rank": 48,
@@ -4860,7 +4860,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -4969,7 +4969,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -5078,7 +5078,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -5183,7 +5183,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -5292,7 +5292,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -5399,7 +5399,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -5482,7 +5482,7 @@
         "checked": "2026-11-30T02:32:21+00:00"
       },
       "github_error": "Repository metadata: HTTP Error 451: Unknown",
-      "github_error_at": "2026-12-08T15:43:05+00:00"
+      "github_error_at": "2026-12-11T10:15:48+00:00"
     },
     "victorymacos": {
       "name": "VIctory-macOS",
@@ -5506,7 +5506,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "race",
         "stage": 5,
@@ -5589,7 +5589,7 @@
         "checked": "2026-12-02T15:58:42+00:00"
       },
       "github_error": "Repository metadata: HTTP Error 451: Unknown",
-      "github_error_at": "2026-12-08T15:43:05+00:00"
+      "github_error_at": "2026-12-11T10:15:48+00:00"
     },
     "leonidacontinued": {
       "name": "Leonida Continued",
@@ -5613,7 +5613,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "race",
         "stage": 5,
@@ -5696,7 +5696,7 @@
         "checked": "2026-12-03T18:00:45+00:00"
       },
       "github_error": "Repository metadata: HTTP Error 451: Unknown",
-      "github_error_at": "2026-12-08T15:43:05+00:00"
+      "github_error_at": "2026-12-11T10:15:48+00:00"
     },
     "keylime": {
       "name": "keylime",
@@ -5720,14 +5720,14 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "github": {
         "pushed": "2026-11-30T03:06:17Z",
         "stars": 4,
         "archived": false,
         "fork": false,
         "repo": "ethan00013/Keylime",
-        "checked": "2026-12-08T15:43:05+00:00"
+        "checked": "2026-12-11T10:15:48+00:00"
       },
       "audit_score": {
         "source": "race",
@@ -5885,7 +5885,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "race": {
         "stage": 6,
         "reference_rank": 36,
@@ -6028,7 +6028,7 @@
         "checked": "2026-11-30T02:32:21+00:00"
       },
       "github_error": "Repository metadata: HTTP Error 451: Unknown",
-      "github_error_at": "2026-12-08T15:43:05+00:00"
+      "github_error_at": "2026-12-11T10:15:48+00:00"
     },
     "doomsday": {
       "name": "Doomsday",
@@ -6057,7 +6057,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "race": {
         "stage": 6,
         "reference_rank": 34,
@@ -6214,7 +6214,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -6297,7 +6297,7 @@
         "checked": "2026-11-30T02:32:21+00:00"
       },
       "github_error": "Repository metadata: HTTP Error 451: Unknown",
-      "github_error_at": "2026-12-08T15:43:05+00:00"
+      "github_error_at": "2026-12-11T10:15:48+00:00"
     },
     "victoryunified": {
       "name": "victory-unified",
@@ -6321,7 +6321,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -6401,7 +6401,7 @@
         "archived": false,
         "fork": false,
         "repo": "Itsbatt/victory-unified",
-        "checked": "2026-12-08T15:43:05+00:00"
+        "checked": "2026-12-11T10:15:48+00:00"
       }
     },
     "cblvictory": {
@@ -6426,7 +6426,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -6509,7 +6509,7 @@
         "checked": "2026-11-30T02:32:21+00:00"
       },
       "github_error": "Repository metadata: HTTP Error 451: Unknown",
-      "github_error_at": "2026-12-08T15:43:05+00:00"
+      "github_error_at": "2026-12-11T10:15:48+00:00"
     },
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -6602,7 +6602,7 @@
         "source_health": "ok"
       },
       "github_error": "Repository metadata: HTTP Error 451: Unknown",
-      "github_error_at": "2026-12-09T01:28:05+00:00"
+      "github_error_at": "2026-12-11T10:15:48+00:00"
     },
     "vilocity": {
       "name": "vilocity",
@@ -6626,7 +6626,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -6709,7 +6709,7 @@
         "checked": "2026-11-30T02:32:21+00:00"
       },
       "github_error": "Repository metadata: HTTP Error 451: Unknown",
-      "github_error_at": "2026-12-09T01:28:05+00:00"
+      "github_error_at": "2026-12-11T10:15:48+00:00"
     },
     "vinividivici": {
       "name": "VIniVIdiVIci",
@@ -6733,7 +6733,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -6816,7 +6816,7 @@
         "checked": "2026-11-30T12:14:38+00:00"
       },
       "github_error": "Repository metadata: HTTP Error 451: Unknown",
-      "github_error_at": "2026-12-09T01:28:05+00:00"
+      "github_error_at": "2026-12-11T10:15:48+00:00"
     },
     "rufflab": {
       "name": "ruff-lab",
@@ -6840,7 +6840,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -6923,7 +6923,7 @@
         "checked": "2026-12-03T18:00:45+00:00"
       },
       "github_error": "Repository metadata: HTTP Error 451: Unknown",
-      "github_error_at": "2026-12-09T01:28:05+00:00"
+      "github_error_at": "2026-12-11T10:15:48+00:00"
     },
     "victorywindows": {
       "name": "victory-windows",
@@ -6981,7 +6981,7 @@
         "alternatives": []
       },
       "github_error": "Repository metadata: HTTP Error 404: Not Found",
-      "github_error_at": "2026-12-09T01:28:05+00:00"
+      "github_error_at": "2026-12-11T10:15:48+00:00"
     },
     "darkworldhm": {
       "name": "darkworldhm",
@@ -7011,7 +7011,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -7169,7 +7169,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "github": {
         "pushed": "2026-11-29T12:04:43Z",
         "stars": 460,
@@ -7252,7 +7252,7 @@
         ]
       },
       "github_error": "Repository metadata: HTTP Error 451: Unknown",
-      "github_error_at": "2026-12-09T01:28:05+00:00"
+      "github_error_at": "2026-12-11T10:15:48+00:00"
     },
     "avatarmanz": {
       "name": "AvatarManz",
@@ -7286,7 +7286,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "race": {
         "stage": 6,
         "reference_rank": 7,
@@ -7396,7 +7396,7 @@
         "checked": "2026-11-26T05:12:36+00:00"
       },
       "github_error": "Repository metadata: HTTP Error 404: Not Found",
-      "github_error_at": "2026-12-09T01:28:05+00:00"
+      "github_error_at": "2026-12-11T10:15:48+00:00"
     },
     "notnozy": {
       "name": "NotNozy",
@@ -7424,7 +7424,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -7529,7 +7529,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -7636,7 +7636,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "github": {
         "pushed": "2026-11-29T22:54:50Z",
         "stars": 10190,
@@ -7810,7 +7810,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "github": {
         "pushed": "2026-11-30T11:57:20Z",
         "stars": 14,
@@ -7917,7 +7917,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -8093,7 +8093,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -8200,7 +8200,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -8309,7 +8309,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -8414,7 +8414,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -8521,7 +8521,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -8628,7 +8628,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "github": {
         "pushed": "2026-11-29T04:15:18Z",
         "stars": 6,
@@ -8737,7 +8737,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "github": {
         "pushed": "2026-11-28T12:08:50Z",
         "stars": 7,
@@ -8843,7 +8843,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -8939,7 +8939,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -106385,27 +106385,27 @@
   "health": {
     "PortWatch": {
       "status": "ok",
-      "checked": "2026-12-10T20:09:18+00:00",
-      "upstream": "2026-12-10T19:43:56.908Z",
+      "checked": "2026-12-11T10:15:48+00:00",
+      "upstream": "2026-12-11T08:04:32.030Z",
       "count": 45
     },
     "PC Race": {
       "status": "ok",
-      "checked": "2026-12-10T20:09:18+00:00",
+      "checked": "2026-12-11T10:15:48+00:00",
       "upstream": "checked 00:17 UTC on 28 Nov",
       "count": 55
     },
     "GitHub": {
       "status": "partial",
-      "checked": "2026-12-10T20:09:18+00:00",
-      "count": 5,
-      "errors": 10,
+      "checked": "2026-12-11T10:15:48+00:00",
+      "count": 2,
+      "errors": 13,
       "scheduled": 15
     },
     "Discovery": {
       "status": "ok",
-      "checked": "2026-12-10T20:09:18+00:00",
-      "count": 83
+      "checked": "2026-12-11T10:15:48+00:00",
+      "count": 82
     }
   },
   "history": [
@@ -107144,6 +107144,22 @@
       "source_ok": 3,
       "leader_strict": 53,
       "ledger_count": 9608
+    },
+    {
+      "at": "2026-12-11T10:15:48+00:00",
+      "projects": 77,
+      "stages": [
+        0,
+        0,
+        1,
+        2,
+        15,
+        41,
+        1
+      ],
+      "source_ok": 3,
+      "leader_strict": 53,
+      "ledger_count": 9617
     }
   ],
   "candidates": [
@@ -107151,110 +107167,110 @@
       "name": "GTA6-PC-Port-Archive",
       "repo": "Guernica4u/GTA6-PC-Port-Archive",
       "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive",
-      "updated": "2026-12-10T20:09:05Z",
+      "updated": "2026-12-11T10:14:50Z",
       "description": "An archive of information about the Greater Toronto Area ",
       "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "status": "candidate"
     },
     {
       "name": "portwatch-vi",
       "repo": "4lwayz/portwatch-vi",
       "url": "https://github.com/4lwayz/portwatch-vi",
-      "updated": "2026-12-10T19:55:13Z",
+      "updated": "2026-12-11T10:07:56Z",
       "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
       "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "status": "candidate"
     },
     {
       "name": "GTA6_PCPORT_INFO",
       "repo": "JoseArranzSanchez/GTA6_PCPORT_INFO",
       "url": "https://github.com/JoseArranzSanchez/GTA6_PCPORT_INFO",
-      "updated": "2026-12-10T06:38:31Z",
+      "updated": "2026-12-10T23:51:51Z",
       "description": "Research notes on the GTA VI Xbox → PC compatibility problem. No game files, no keys, no circumvention",
       "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "status": "candidate"
     },
     {
       "name": "project-leonida-gta-vi-port",
       "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
       "url": "https://github.com/aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
-      "updated": "2026-12-10T06:40:33Z",
+      "updated": "2026-12-10T23:53:23Z",
       "description": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC",
       "first_seen": "2026-11-26T23:57:14+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "status": "candidate"
     },
     {
       "name": "repoball",
       "repo": "Misjre/repoball",
       "url": "https://github.com/Misjre/repoball",
-      "updated": "2026-12-10T08:05:04Z",
+      "updated": "2026-12-11T01:49:40Z",
       "description": "GTA VI PC recompilation, translation layer & console emulator GitHub fork-lineage index",
       "first_seen": "2026-11-27T18:08:54+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "status": "candidate"
     },
     {
       "name": "portwatch-vi",
       "repo": "Perfecto23/portwatch-vi",
       "url": "https://github.com/Perfecto23/portwatch-vi",
-      "updated": "2026-12-10T09:50:33Z",
+      "updated": "2026-12-11T06:00:09Z",
       "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
       "first_seen": "2026-11-27T18:08:54+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "status": "candidate"
     },
     {
       "name": "SomethingTracker",
       "repo": "mertozkalp/SomethingTracker",
       "url": "https://github.com/mertozkalp/SomethingTracker",
-      "updated": "2026-12-10T09:27:43Z",
+      "updated": "2026-12-11T09:13:14Z",
       "description": "",
       "first_seen": "2026-11-25T14:34:22+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "status": "candidate"
     },
     {
       "name": "reverse-engineering-atlas",
       "repo": "jammyfu/reverse-engineering-atlas",
       "url": "https://github.com/jammyfu/reverse-engineering-atlas",
-      "updated": "2026-12-10T04:24:28Z",
+      "updated": "2026-12-11T04:15:22Z",
       "description": "Find existing work before reversing your own: a cross-platform map of game decompilations, app reimplementations, firmware and analysis tools.",
       "first_seen": "2026-11-30T12:14:38+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "status": "candidate"
     },
     {
       "name": "Open_Source_RepoHub",
       "repo": "johnpuri/Open_Source_RepoHub",
       "url": "https://github.com/johnpuri/Open_Source_RepoHub",
-      "updated": "2026-12-10T19:52:00Z",
+      "updated": "2026-12-11T03:29:57Z",
       "description": "",
       "first_seen": "2026-11-26T15:24:37+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "status": "candidate"
     },
     {
       "name": "gta6-pc-realistic",
       "repo": "I-I-IT/gta6-pc-realistic",
       "url": "https://github.com/I-I-IT/gta6-pc-realistic",
-      "updated": "2026-12-10T18:14:59Z",
+      "updated": "2026-12-11T09:14:00Z",
       "description": "Is GTA VI playable on PC yet? Community ports graded against one strict bar.",
       "first_seen": "2026-12-01T02:35:26+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "status": "candidate"
     },
     {
       "name": "starred",
       "repo": "D3XX3R/starred",
       "url": "https://github.com/D3XX3R/starred",
-      "updated": "2026-12-09T19:29:40Z",
+      "updated": "2026-12-10T21:27:21Z",
       "description": "Repo is mostly for myself to have a somewhat sorted list of all my starred repos",
       "first_seen": "2026-11-25T19:08:31+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "status": "candidate"
     },
     {
@@ -107264,67 +107280,67 @@
       "updated": "2026-12-10T18:30:12Z",
       "description": "awsome star",
       "first_seen": "2026-12-03T18:00:45+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "status": "candidate"
     },
     {
       "name": "gta-6-pc-port",
       "repo": "ProtectorProvide71/gta-6-pc-port",
       "url": "https://github.com/ProtectorProvide71/gta-6-pc-port",
-      "updated": "2026-12-10T19:00:49Z",
+      "updated": "2026-12-11T09:37:49Z",
       "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6, GTA VI, GTA 6 PC",
       "first_seen": "2026-12-03T18:00:45+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "status": "candidate"
     },
     {
       "name": "portwatch-vi",
       "repo": "hubby121/portwatch-vi",
       "url": "https://github.com/hubby121/portwatch-vi",
-      "updated": "2026-12-10T09:35:43Z",
+      "updated": "2026-12-11T05:53:03Z",
       "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
       "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "status": "candidate"
     },
     {
       "name": "project-leonida-status-archive",
       "repo": "Lavande/project-leonida-status-archive",
       "url": "https://github.com/Lavande/project-leonida-status-archive",
-      "updated": "2026-12-09T20:02:47Z",
+      "updated": "2026-12-10T22:00:57Z",
       "description": "Open-source status archive for Project Leonida (GTA VI static recompilation): GPLv3 fork commits, malware IOCs, and local build dependencies. Cross-referenced with gtaleonida.net.",
       "first_seen": "2026-11-25T14:34:22+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "status": "candidate"
     },
     {
       "name": "aznikline",
       "repo": "aznikline/aznikline",
       "url": "https://github.com/aznikline/aznikline",
-      "updated": "2026-12-09T19:50:55Z",
+      "updated": "2026-12-10T21:50:26Z",
       "description": "Profile",
       "first_seen": "2026-11-25T19:08:31+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "status": "candidate"
     },
     {
       "name": "Compiler",
       "repo": "ClockworkBlack/Compiler",
       "url": "https://github.com/ClockworkBlack/Compiler",
-      "updated": "2026-12-10T18:30:12Z",
+      "updated": "2026-12-11T05:30:53Z",
       "description": "",
       "first_seen": "2026-11-30T12:14:38+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "status": "candidate"
     },
     {
       "name": "gta6-pc-tracker",
       "repo": "NUXX-G/gta6-pc-tracker",
       "url": "https://github.com/NUXX-G/gta6-pc-tracker",
-      "updated": "2026-12-10T10:51:56Z",
+      "updated": "2026-12-11T04:48:08Z",
       "description": "Live status of unofficial GTA VI PC port projects / Estado de los ports no oficiales de GTA VI en PC",
       "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "status": "candidate"
     },
     {
@@ -107334,37 +107350,37 @@
       "updated": "2026-12-10T13:12:24Z",
       "description": "",
       "first_seen": "2026-11-25T14:34:22+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "status": "candidate"
     },
     {
       "name": "buildtracker-vi",
       "repo": "LazyMorgan/buildtracker-vi",
       "url": "https://github.com/LazyMorgan/buildtracker-vi",
-      "updated": "2026-12-10T19:49:50Z",
+      "updated": "2026-12-11T08:12:07Z",
       "description": "Build Tracker VI Open Code",
       "first_seen": "2026-12-05T09:07:22+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "status": "candidate"
     },
     {
       "name": "VISE",
       "repo": "letilav0/VISE",
       "url": "https://github.com/letilav0/VISE",
-      "updated": "2026-12-10T19:35:23Z",
+      "updated": "2026-12-11T00:38:33Z",
       "description": "VI Script Extender: open C/C++ (.asi) and Luau modding framework for GTA VI",
       "first_seen": "2026-12-05T17:56:46+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "status": "candidate"
     },
     {
       "name": "vice-codex",
       "repo": "ghostmss86-afk/vice-codex",
       "url": "https://github.com/ghostmss86-afk/vice-codex",
-      "updated": "2026-12-10T17:03:48Z",
+      "updated": "2026-12-11T08:37:17Z",
       "description": "罪城全书 VICE CODEX - GTA 6 开源实战攻略与玩家社区",
       "first_seen": "2026-11-26T15:24:37+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "status": "candidate"
     },
     {
@@ -107374,7 +107390,7 @@
       "updated": "2026-12-10T19:50:13Z",
       "description": "A curated list of my GitHub stars.",
       "first_seen": "2026-11-27T18:08:54+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "status": "candidate"
     },
     {
@@ -107384,7 +107400,7 @@
       "updated": "2026-12-10T12:44:44Z",
       "description": "",
       "first_seen": "2026-11-26T15:24:37+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "status": "candidate"
     },
     {
@@ -107394,77 +107410,577 @@
       "updated": "2026-12-10T11:56:04Z",
       "description": "Auto-updated daily ranking of trending GitHub repos, via GitHub Actions.",
       "first_seen": "2026-12-01T19:54:19+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "status": "candidate"
     },
     {
       "name": "awesome-toolbox",
       "repo": "chunma-san/awesome-toolbox",
       "url": "https://github.com/chunma-san/awesome-toolbox",
-      "updated": "2026-12-10T14:50:43Z",
+      "updated": "2026-12-10T21:10:42Z",
       "description": "A categorized collection of apps, self-hosted services, developer tools and gaming utilities, with a searchable web catalog.",
       "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "status": "candidate"
     },
     {
       "name": "NonbigR",
       "repo": "LowBacon/NonbigR",
       "url": "https://github.com/LowBacon/NonbigR",
-      "updated": "2026-12-10T18:20:00Z",
+      "updated": "2026-12-10T20:35:20Z",
       "description": "Research toward running owned Xbox Series titles on Windows: D3D12 diagnostics, texture paths, compatibility notes",
       "first_seen": "2026-12-01T02:35:26+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "status": "candidate"
     },
     {
       "name": "vicecompass",
       "repo": "lironcoomo1979/vicecompass",
       "url": "https://github.com/lironcoomo1979/vicecompass",
-      "updated": "2026-12-10T20:09:21Z",
+      "updated": "2026-12-11T10:11:50Z",
       "description": "Interactive map and 100% completion companion for GTA VI: tracks collectibles, side activities, businesses and hidden caches across the State of Leonida, with dual-character GPS, a route planner and offline field cards. Windows.",
       "first_seen": "2026-12-08T04:16:57+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "status": "candidate"
     },
     {
       "name": "portwatch-vi",
       "repo": "Kilo-666/portwatch-vi",
       "url": "https://github.com/Kilo-666/portwatch-vi",
-      "updated": "2026-12-10T18:10:38Z",
+      "updated": "2026-12-11T09:17:41Z",
       "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
       "first_seen": "2026-12-08T15:43:05+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "status": "candidate"
     },
     {
       "name": "ps5-fpsunlocker-gta6",
       "repo": "HSgod/ps5-fpsunlocker-gta6",
       "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
-      "updated": "2026-12-10T20:05:21Z",
+      "updated": "2026-12-11T10:11:10Z",
       "description": "ViceTuner - Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
       "first_seen": "2026-12-04T09:36:56+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "status": "candidate"
     },
     {
       "name": "AITreasureBox",
       "repo": "superiorlu/AITreasureBox",
       "url": "https://github.com/superiorlu/AITreasureBox",
-      "updated": "2026-12-10T18:38:22Z",
+      "updated": "2026-12-11T08:31:46Z",
       "description": "🤖 Automatically collected AI repos, tools, websites, papers & tutorials. 实用AI百宝箱 💎",
       "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "status": "candidate"
     },
     {
       "name": "vodka",
       "repo": "skuza-oss/vodka",
       "url": "https://github.com/skuza-oss/vodka",
-      "updated": "2026-12-10T17:33:37Z",
+      "updated": "2026-12-11T05:06:41Z",
       "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
       "first_seen": "2026-12-06T22:52:42+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "Brun3y",
+      "repo": "BrUn3y/Brun3y",
+      "url": "https://github.com/BrUn3y/Brun3y",
+      "updated": "2026-12-11T02:01:22Z",
+      "description": "My page",
+      "first_seen": "2026-11-28T09:22:17+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "VIctoryART",
+      "repo": "Arthiyart/VIctoryART",
+      "url": "https://github.com/Arthiyart/VIctoryART",
+      "updated": "2026-12-10T17:03:16Z",
+      "description": "",
+      "first_seen": "2026-12-01T02:35:26+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "clips-studio",
+      "repo": "ColinGPT9/clips-studio",
+      "url": "https://github.com/ColinGPT9/clips-studio",
+      "updated": "2026-12-11T09:53:35Z",
+      "description": "Clips Kitty: Free open-source AI video clipper & editor (based on Concat, HyperFrames effects). Local Opus Clip alternative (also Klap & Vizard) that turns Twitch, Kick & YouTube streams (GTA 6 too) into auto-captioned Shorts, Reels & TikToks, auto-posted 24/7. Local AI (Ollama, Whisper): 0 usage fe",
+      "first_seen": "2026-11-25T04:13:24+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "awesome-game-security",
+      "repo": "gmh5225/awesome-game-security",
+      "url": "https://github.com/gmh5225/awesome-game-security",
+      "updated": "2026-12-11T09:14:35Z",
+      "description": "awesome game security [Welcome to PR]",
+      "first_seen": "2026-12-09T13:32:35+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-leimeng-launcher",
+      "repo": "ACGN-leilei/gta6-leimeng-launcher",
+      "url": "https://github.com/ACGN-leilei/gta6-leimeng-launcher",
+      "updated": "2026-12-10T20:44:32Z",
+      "description": "给 GTA6 Xbox Series 版在 PC 上跑的开源兼容层做的统一启动器：一层一套参数、检查更新、存档与模组管理，自带中英双语界面。An all-in-one launcher for GTA6 Xbox Series compatibility layers on PC (larp / Darner / Foxhound / ReVIctory) — per-layer config, built-in updater with backup & rollback, save and mod managers. Bilingual UI.",
+      "first_seen": "2026-12-08T04:16:57+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-vicebase",
+      "repo": "jeffreyjk1991/gta6-vicebase",
+      "url": "https://github.com/jeffreyjk1991/gta6-vicebase",
+      "updated": "2026-12-11T01:23:36Z",
+      "description": "",
+      "first_seen": "2026-11-29T03:38:53+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "Vice-Custom",
+      "repo": "NexusRisen/Vice-Custom",
+      "url": "https://github.com/NexusRisen/Vice-Custom",
+      "updated": "2026-12-11T09:30:19Z",
+      "description": "Vice Custom - Free GTA 6 & GTA VI Story Save Editor for Windows, macOS, Linux (openSUSE, Fedora, Ubuntu, Steam Deck) | PS5, Xbox Series X|S, VIctory & Whiplash",
+      "first_seen": "2026-12-10T04:32:53+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "rankings-hub",
+      "repo": "W-M-R/rankings-hub",
+      "url": "https://github.com/W-M-R/rankings-hub",
+      "updated": "2026-12-10T16:38:10Z",
+      "description": "Daily data feed: small apps that are new and rising, plus GitHub repo rankings across time windows.",
+      "first_seen": "2026-11-25T14:34:22+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "Let-s-Play",
+      "repo": "SalimB-source/Let-s-Play",
+      "url": "https://github.com/SalimB-source/Let-s-Play",
+      "updated": "2026-12-11T09:55:59Z",
+      "description": "",
+      "first_seen": "2026-11-25T04:13:24+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta-vi-astral",
+      "repo": "Archivist-Atlas/gta-vi-astral",
+      "url": "https://github.com/Archivist-Atlas/gta-vi-astral",
+      "updated": "2026-12-10T13:33:45Z",
+      "description": "Mon propre recompiler GTA VI",
+      "first_seen": "2026-11-25T04:13:24+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "scripthook-vi",
+      "repo": "modpapi/scripthook-vi",
+      "url": "https://github.com/modpapi/scripthook-vi",
+      "updated": "2026-12-11T09:56:02Z",
+      "description": "Script hook, C/C++ SDK, typed NativeDB and mod-menu toolkit for GTA VI story mode (offline only). Runs today on the Xbox build under a VIctory-based layer.",
+      "first_seen": "2026-11-26T15:24:37+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "vi-launcher",
+      "repo": "B1progame/vi-launcher",
+      "url": "https://github.com/B1progame/vi-launcher",
+      "updated": "2026-12-11T08:03:47Z",
+      "description": "Unofficial desktop launcher, build manager and live stats for community GTA VI compatibility layers. Not affiliated with Rockstar Games. No game files.",
+      "first_seen": "2026-12-01T19:54:19+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "ScriptHookVI",
+      "repo": "LimitGrenadierEsteem/ScriptHookVI",
+      "url": "https://github.com/LimitGrenadierEsteem/ScriptHookVI",
+      "updated": "2026-12-10T20:52:24Z",
+      "description": "",
+      "first_seen": "2026-12-05T17:56:46+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "search1api-mcp",
+      "repo": "superagents-lab/search1api-mcp",
+      "url": "https://github.com/superagents-lab/search1api-mcp",
+      "updated": "2026-12-11T04:25:42Z",
+      "description": "Official Search1API MCP server for web search, news, crawling, sitemaps, and trends—hosted with OAuth 2.1 or local via npm.",
+      "first_seen": "2026-11-26T05:12:36+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "my-awesome-stars",
+      "repo": "ang3lo-azevedo/my-awesome-stars",
+      "url": "https://github.com/ang3lo-azevedo/my-awesome-stars",
+      "updated": "2026-12-10T14:48:45Z",
+      "description": " A curated list of my GitHub stars! ",
+      "first_seen": "2026-11-28T09:22:17+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-pc-tracker",
+      "repo": "lzxnbnb666/gta6-pc-tracker",
+      "url": "https://github.com/lzxnbnb666/gta6-pc-tracker",
+      "updated": "2026-12-11T09:26:53Z",
+      "description": "PortWatch VI: does GTA VI run on PC yet? A tracker of community recompilation and emulation efforts.",
+      "first_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "GTA6Coop",
+      "repo": "LiShuting-awa/GTA6Coop",
+      "url": "https://github.com/LiShuting-awa/GTA6Coop",
+      "updated": "2026-12-11T09:40:24Z",
+      "description": "",
+      "first_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "SeFruitProject",
+      "repo": "Viannh/SeFruitProject",
+      "url": "https://github.com/Viannh/SeFruitProject",
+      "updated": "2026-12-11T02:02:28Z",
+      "description": "",
+      "first_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-saves",
+      "repo": "sizzlins/gta6-saves",
+      "url": "https://github.com/sizzlins/gta6-saves",
+      "updated": "2026-12-11T08:09:58Z",
+      "description": "Private GTA 6 (Xbox Series / LarpCity 7952987A) save backups",
+      "first_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-pc-cnf-larp-exit-codes",
+      "repo": "meidefanshenzhan/gta6-pc-cnf-larp-exit-codes",
+      "url": "https://github.com/meidefanshenzhan/gta6-pc-cnf-larp-exit-codes",
+      "updated": "2026-12-10T17:19:37Z",
+      "description": "Unofficial GTA 6 PC / CNF Larp exit code reference — -2005270523, -2147483645, 0x80000003, -1073741819, -1073740791 with crash addresses and fixes.",
+      "first_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-scarlett-larp-nvidia",
+      "repo": "zhu120212-dot/gta6-scarlett-larp-nvidia",
+      "url": "https://github.com/zhu120212-dot/gta6-scarlett-larp-nvidia",
+      "updated": "2026-12-11T08:08:36Z",
+      "description": "GTA VI Scarlett (Xbox Series X|S) on Windows — larp GDK compatibility layer, NVIDIA DLSS frame generation, RDNA2 shader recompiler (d3d12_xs to d3d12), PC mouse & keyboard, verified 24-31 fps with unedited video. Single-file launcher. No game files.",
+      "first_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "awesome-github",
+      "repo": "AnEntrypoint/awesome-github",
+      "url": "https://github.com/AnEntrypoint/awesome-github",
+      "updated": "2026-12-10T22:45:43Z",
+      "description": "awesome projects on github",
+      "first_seen": "2026-11-25T04:13:24+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "vilauncher",
+      "repo": "dazacode/vilauncher",
+      "url": "https://github.com/dazacode/vilauncher",
+      "updated": "2026-12-11T03:03:01Z",
+      "description": "VILauncher: install, update and play community game projects. You bring your own game build.",
+      "first_seen": "2026-11-30T12:14:38+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "Grand-theft-auto-6-game-save-editor-",
+      "repo": "Starocean101/Grand-theft-auto-6-game-save-editor-",
+      "url": "https://github.com/Starocean101/Grand-theft-auto-6-game-save-editor-",
+      "updated": "2026-12-11T08:48:32Z",
+      "description": "Offline GTA VI (PS5) save editor in one HTML file: money, guns and ammo, cars without trackers, a full mod shop (paint, paint jobs, rims, parts), outfits, the game's Stats pages, 100% completion, map and cheats.",
+      "first_seen": "2026-12-08T04:16:57+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "git-reflector",
+      "repo": "EpicKitten/git-reflector",
+      "url": "https://github.com/EpicKitten/git-reflector",
+      "updated": "2026-12-11T07:45:50Z",
+      "description": "Allows for backing up and hosting git repos in cgit",
+      "first_seen": "2026-12-09T01:28:05+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "ViceLauncher",
+      "repo": "LuckyHead11/ViceLauncher",
+      "url": "https://github.com/LuckyHead11/ViceLauncher",
+      "updated": "2026-12-11T07:47:45Z",
+      "description": "Launcher for GTA VI PC port projects tracked at buildwatch.online. Installs, builds and runs them against your own game copy in a separate workspace, with presets, saves and run reports. Windows (WPF) and Linux (GTK 4 + Proton); contains no game files.",
+      "first_seen": "2026-12-09T13:32:35+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "github-trending",
+      "repo": "johe123qwe/github-trending",
+      "url": "https://github.com/johe123qwe/github-trending",
+      "updated": "2026-12-11T05:32:03Z",
+      "description": "定时抓取 Github Trending",
+      "first_seen": "2026-11-25T14:34:22+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-120fps-nobelen",
+      "repo": "sonofhouse7-lab/gta6-120fps-nobelen",
+      "url": "https://github.com/sonofhouse7-lab/gta6-120fps-nobelen",
+      "updated": "2026-12-10T23:50:07Z",
+      "description": "Configurable frame-rate targeting and render tuning for GTA6 — built for 120 FPS profiles.",
+      "first_seen": "2026-11-27T18:08:54+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-sadavenps5-gta-6",
+      "repo": "twalamin010-png/gta6-sadavenps5-gta-6",
+      "url": "https://github.com/twalamin010-png/gta6-sadavenps5-gta-6",
+      "updated": "2026-12-10T23:48:45Z",
+      "description": "Runtime tooling for GTA6-sadavenPS5-GTA-6, focused on structured feature implementation.",
+      "first_seen": "2026-11-27T18:08:54+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "tween",
+      "repo": "sjdsjadjajdjsa/tween",
+      "url": "https://github.com/sjdsjadjajdjsa/tween",
+      "updated": "2026-12-11T09:23:30Z",
+      "description": "Mac-native frame generation for console capture cards. Built on Apple Silicon.",
+      "first_seen": "2026-12-10T04:32:53+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "VICE-CORE",
+      "repo": "Hdpjiax/VICE-CORE",
+      "url": "https://github.com/Hdpjiax/VICE-CORE",
+      "updated": "2026-12-11T10:10:21Z",
+      "description": "VICE CORE — Open-source Low-VRAM GTA VI / GTA 6 PC port & D3D12.X compatibility layer (6GB-12GB VRAM, FSR 3.1 FG Proxy, ViceCore launcher & ViceTrainer)",
+      "first_seen": "2026-12-10T04:32:53+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "Glass-city",
+      "repo": "jaylonvideos112-jpg/Glass-city",
+      "url": "https://github.com/jaylonvideos112-jpg/Glass-city",
+      "updated": "2026-12-11T09:54:45Z",
+      "description": "",
+      "first_seen": "2026-12-04T18:22:32+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-pc-port-tracker",
+      "repo": "aimuka/gta6-pc-port-tracker",
+      "url": "https://github.com/aimuka/gta6-pc-port-tracker",
+      "updated": "2026-12-11T06:14:47Z",
+      "description": "GTA 6 (GTA VI) PC 移植进度实时追踪、玩家众测榜与电脑配置检测导航 | Live GTA 6 PC Port Tracker powered by Vice Port Radar",
+      "first_seen": "2026-12-06T07:12:02+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "portscamwatch",
+      "repo": "PortScamWatch/portscamwatch",
+      "url": "https://github.com/PortScamWatch/portscamwatch",
+      "updated": "2026-12-11T07:40:17Z",
+      "description": "Static client-side IOC lookup, live RDAP domain-age checker, and read-only triage tool tracking vendor-verified fake GTA 6 PC port, ClickFix, APK, and wallet-drainer campaigns.",
+      "first_seen": "2026-11-25T21:29:45+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-vice-trainer",
+      "repo": "Efeumut0/gta6-vice-trainer",
+      "url": "https://github.com/Efeumut0/gta6-vice-trainer",
+      "updated": "2026-12-11T06:31:15Z",
+      "description": "GTA 6 Vice Trainer. In-game mod menu for LARP, Darner, and JustCity.",
+      "first_seen": "2026-12-07T03:58:41+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "awesome-webos",
+      "repo": "tolgakurtuluss/awesome-webos",
+      "url": "https://github.com/tolgakurtuluss/awesome-webos",
+      "updated": "2026-12-11T05:27:22Z",
+      "description": "A curated list of apps, launchers, tv utilities, management tools, guides, and resources for webOS TVs.",
+      "first_seen": "2026-12-04T18:22:32+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "Aggro-Berlin",
+      "repo": "AndrexTheDev/Aggro-Berlin",
+      "url": "https://github.com/AndrexTheDev/Aggro-Berlin",
+      "updated": "2026-12-11T09:51:12Z",
+      "description": "",
+      "first_seen": "2026-12-06T22:52:42+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "ControlTogether",
+      "repo": "Crypto90/ControlTogether",
+      "url": "https://github.com/Crypto90/ControlTogether",
+      "updated": "2026-12-11T05:29:20Z",
+      "description": "Play your games together, from anywhere. Share your PS5 or PS4, a game on your computer, or your Xbox: friends join with a link, in the app or a web browser, and play along with their own controllers. Voice chat, webcams, OBS overlay and Twitch streaming built in. Windows, macOS, Linux.",
+      "first_seen": "2026-11-28T01:27:23+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "sunset.city",
+      "repo": "rauf-mushtaq/sunset.city",
+      "url": "https://github.com/rauf-mushtaq/sunset.city",
+      "updated": "2026-12-11T10:15:25Z",
+      "description": "",
+      "first_seen": "2026-11-29T20:55:14+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "save-garage",
+      "repo": "NotHGM/save-garage",
+      "url": "https://github.com/NotHGM/save-garage",
+      "updated": "2026-12-11T07:43:04Z",
+      "description": "Free, open-source save editor for GTA VI story mode: PS5 saves through the console's own Data Transfer, no jailbreak, and experimental support for Xbox, VIctory and Whiplash saves. In your browser or as a desktop app.",
+      "first_seen": "2026-11-25T19:08:31+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-mcp",
+      "repo": "ahump20/gta6-mcp",
+      "url": "https://github.com/ahump20/gta6-mcp",
+      "updated": "2026-12-11T09:11:07Z",
+      "description": "Headless stdio MCP server for Grand Theft Auto VI: cheats, secrets and lore with provenance, evidence labels and default-deny spoilers",
+      "first_seen": "2026-11-29T20:55:14+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "Kapemero-legacy",
+      "repo": "kaperm3ro/Kapemero-legacy",
+      "url": "https://github.com/kaperm3ro/Kapemero-legacy",
+      "updated": "2026-12-11T01:10:27Z",
+      "description": "Experimental source-only fork of VIctory for legacy hardware: static AVX2->AVX1 rewriter, near code-cave BMI/LZCNT/TZCNT lowering, XSTATE VEH bridge (Sandy/Ivy Bridge), and HDD C-LOOK + SSD ring cache.",
+      "first_seen": "2026-12-11T10:15:48+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "Shiraz",
+      "repo": "2archiver/Shiraz",
+      "url": "https://github.com/2archiver/Shiraz",
+      "updated": "2026-12-11T10:15:39Z",
+      "description": "Shiraz: a fork of skuza-oss/vodka v0.5.5 tuned for fidelity and performance on a GTX 1650 4 GB laptop (GPL-3.0-or-later)",
+      "first_seen": "2026-12-11T10:15:48+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "pascalvodka",
+      "repo": "CheatoOfficial/pascalvodka",
+      "url": "https://github.com/CheatoOfficial/pascalvodka",
+      "updated": "2026-12-11T10:12:13Z",
+      "description": "PascalVODKA - VODKA (Windows D3D12 Xbox Series layer) with GTX 10/Pascal support from pascal-gtx10: mesh-shader emulation, indirect-light stand-in, MVFG frame generation.",
+      "first_seen": "2026-12-11T10:15:48+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "ReVC-PSP-DX",
+      "repo": "hobbo91/ReVC-PSP-DX",
+      "url": "https://github.com/hobbo91/ReVC-PSP-DX",
+      "updated": "2026-12-11T10:06:27Z",
+      "description": "GTA Vice City for the PSP. Download the game and the converter app from Releases.",
+      "first_seen": "2026-12-11T10:15:48+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "Idk-AMD",
+      "repo": "AZP3001/Idk-AMD",
+      "url": "https://github.com/AZP3001/Idk-AMD",
+      "updated": "2026-12-11T09:44:06Z",
+      "description": "",
+      "first_seen": "2026-12-11T10:15:48+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "ocaso",
+      "repo": "Elgeryy1/ocaso",
+      "url": "https://github.com/Elgeryy1/ocaso",
+      "updated": "2026-12-11T08:00:14Z",
+      "description": "Launcher fácil para LarpCity y otros ports: asistente, co-op guiado, ayuda en un clic y actualizaciones automáticas.",
+      "first_seen": "2026-12-11T10:15:48+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6play.onle",
+      "repo": "infojawahirali-debug/gta6play.onle",
+      "url": "https://github.com/infojawahirali-debug/gta6play.onle",
+      "updated": "2026-12-11T06:43:59Z",
+      "description": "",
+      "first_seen": "2026-12-11T10:15:48+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "G6SE",
+      "repo": "synthetixvoicemedia-hub/G6SE",
+      "url": "https://github.com/synthetixvoicemedia-hub/G6SE",
+      "updated": "2026-12-11T05:40:25Z",
+      "description": "G6SE: a free browser outfit editor for saves from a certain trip to Leonida. Jason and Lucia never looked this good.",
+      "first_seen": "2026-12-11T10:15:48+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "FruitBasket-compat",
+      "repo": "Bentley734/FruitBasket-compat",
+      "url": "https://github.com/Bentley734/FruitBasket-compat",
+      "updated": "2026-12-11T08:04:21Z",
+      "description": "FruitBasket Compat10 host and SDK for Plexify and Digamma.",
+      "first_seen": "2026-12-11T10:15:48+00:00",
+      "last_seen": "2026-12-11T10:15:48+00:00",
       "status": "candidate"
     },
     {
@@ -107508,46 +108024,6 @@
       "status": "candidate"
     },
     {
-      "name": "Brun3y",
-      "repo": "BrUn3y/Brun3y",
-      "url": "https://github.com/BrUn3y/Brun3y",
-      "updated": "2026-12-10T03:00:52Z",
-      "description": "My page",
-      "first_seen": "2026-11-28T09:22:17+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "VIctoryART",
-      "repo": "Arthiyart/VIctoryART",
-      "url": "https://github.com/Arthiyart/VIctoryART",
-      "updated": "2026-12-10T17:03:16Z",
-      "description": "",
-      "first_seen": "2026-12-01T02:35:26+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "clips-studio",
-      "repo": "ColinGPT9/clips-studio",
-      "url": "https://github.com/ColinGPT9/clips-studio",
-      "updated": "2026-12-10T19:33:36Z",
-      "description": "Clips Kitty: Free open-source AI video clipper. Local Opus Clip alternative (also Klap & Vizard) that turns Twitch, Kick & YouTube streams (GTA 6 too) into auto-captioned Shorts, Reels & TikToks, and can auto-post them 24/7 from a mini PC. Local AI (Ollama, Whisper): no usage or subscription fees. O",
-      "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "awesome-game-security",
-      "repo": "gmh5225/awesome-game-security",
-      "url": "https://github.com/gmh5225/awesome-game-security",
-      "updated": "2026-12-10T19:53:51Z",
-      "description": "awesome game security [Welcome to PR]",
-      "first_seen": "2026-12-09T13:32:35+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "fe3h-recomp",
       "repo": "onerag90/fe3h-recomp",
       "url": "https://github.com/onerag90/fe3h-recomp",
@@ -107578,32 +108054,12 @@
       "status": "candidate"
     },
     {
-      "name": "gta6-leimeng-launcher",
-      "repo": "ACGN-leilei/gta6-leimeng-launcher",
-      "url": "https://github.com/ACGN-leilei/gta6-leimeng-launcher",
-      "updated": "2026-12-10T13:35:08Z",
-      "description": "给 GTA6 Xbox Series 版在 PC 上跑的开源兼容层做的统一启动器：一层一套参数、检查更新、存档与模组管理，自带中英双语界面。An all-in-one launcher for GTA6 Xbox Series compatibility layers on PC (larp / Darner / Foxhound / ReVIctory) — per-layer config, built-in updater with backup & rollback, save and mod managers. Bilingual UI.",
-      "first_seen": "2026-12-08T04:16:57+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "GTA-6-Custom-Radio-Station",
       "repo": "kunaiss/GTA-6-Custom-Radio-Station",
       "url": "https://github.com/kunaiss/GTA-6-Custom-Radio-Station",
       "updated": "2026-12-10T19:21:58Z",
       "description": "Custom radio station mod that lets you upload your own music, you can play, pause, go to next song and the previous song, adjust the volume, name your station whatever you want and more!",
       "first_seen": "2026-12-09T01:28:05+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6-vicebase",
-      "repo": "jeffreyjk1991/gta6-vicebase",
-      "url": "https://github.com/jeffreyjk1991/gta6-vicebase",
-      "updated": "2026-12-10T13:29:41Z",
-      "description": "",
-      "first_seen": "2026-11-29T03:38:53+00:00",
       "last_seen": "2026-12-10T20:09:18+00:00",
       "status": "candidate"
     },
@@ -107628,52 +108084,12 @@
       "status": "candidate"
     },
     {
-      "name": "Vice-Custom",
-      "repo": "NexusRisen/Vice-Custom",
-      "url": "https://github.com/NexusRisen/Vice-Custom",
-      "updated": "2026-12-10T19:01:20Z",
-      "description": "Vice Custom - Free GTA 6 & GTA VI Story Save Editor for Windows, macOS, Linux (openSUSE, Fedora, Ubuntu, Steam Deck) | PS5, Xbox Series X|S, VIctory & Whiplash",
-      "first_seen": "2026-12-10T04:32:53+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "Allan",
       "repo": "LadrilloEnBici/Allan",
       "url": "https://github.com/LadrilloEnBici/Allan",
       "updated": "2026-12-10T18:54:58Z",
       "description": "Allan — Independent Windows x64 compatibility layer & launcher (VODKA base) optimized for 8 GB RTX GPUs: Intel XeSS FG, Apex ANR FG, VRAM Guard + L0 offload, Hardware VRS, Step Pacing, Radiance Cascades 2.5D GI, SM 6.10 LinAlg, live F10/F11 Allan menu & modern Vice City UI.",
       "first_seen": "2026-12-10T04:32:53+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "rankings-hub",
-      "repo": "W-M-R/rankings-hub",
-      "url": "https://github.com/W-M-R/rankings-hub",
-      "updated": "2026-12-10T16:38:10Z",
-      "description": "Daily data feed: small apps that are new and rising, plus GitHub repo rankings across time windows.",
-      "first_seen": "2026-11-25T14:34:22+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "Let-s-Play",
-      "repo": "SalimB-source/Let-s-Play",
-      "url": "https://github.com/SalimB-source/Let-s-Play",
-      "updated": "2026-12-10T20:08:25Z",
-      "description": "",
-      "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta-vi-astral",
-      "repo": "Archivist-Atlas/gta-vi-astral",
-      "url": "https://github.com/Archivist-Atlas/gta-vi-astral",
-      "updated": "2026-12-10T13:33:45Z",
-      "description": "Mon propre recompiler GTA VI",
-      "first_seen": "2026-11-25T04:13:24+00:00",
       "last_seen": "2026-12-10T20:09:18+00:00",
       "status": "candidate"
     },
@@ -107738,16 +108154,6 @@
       "status": "candidate"
     },
     {
-      "name": "scripthook-vi",
-      "repo": "modpapi/scripthook-vi",
-      "url": "https://github.com/modpapi/scripthook-vi",
-      "updated": "2026-12-10T19:48:42Z",
-      "description": "Script hook, C/C++ SDK, typed NativeDB and mod-menu toolkit for GTA VI story mode (offline only). Runs today on the Xbox build under a VIctory-based layer.",
-      "first_seen": "2026-11-26T15:24:37+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "VI-Radar-Live",
       "repo": "Berserk-hub150/VI-Radar-Live",
       "url": "https://github.com/Berserk-hub150/VI-Radar-Live",
@@ -107758,62 +108164,12 @@
       "status": "candidate"
     },
     {
-      "name": "vi-launcher",
-      "repo": "B1progame/vi-launcher",
-      "url": "https://github.com/B1progame/vi-launcher",
-      "updated": "2026-12-10T17:08:11Z",
-      "description": "Unofficial desktop launcher, build manager and live stats for community GTA VI compatibility layers. Not affiliated with Rockstar Games. No game files.",
-      "first_seen": "2026-12-01T19:54:19+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "leonida-id-public",
       "repo": "heryandp/leonida-id-public",
       "url": "https://github.com/heryandp/leonida-id-public",
       "updated": "2026-12-10T12:17:20Z",
       "description": "LeonidaID — Runtime Indonesian, Javanese & Sundanese Subtitle/UI Patch for GTA VI (PS5)",
       "first_seen": "2026-12-03T18:00:45+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "ScriptHookVI",
-      "repo": "LimitGrenadierEsteem/ScriptHookVI",
-      "url": "https://github.com/LimitGrenadierEsteem/ScriptHookVI",
-      "updated": "2026-12-10T19:59:16Z",
-      "description": "",
-      "first_seen": "2026-12-05T17:56:46+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "search1api-mcp",
-      "repo": "superagents-lab/search1api-mcp",
-      "url": "https://github.com/superagents-lab/search1api-mcp",
-      "updated": "2026-12-10T16:23:01Z",
-      "description": "Official Search1API MCP server for web search, news, crawling, sitemaps, and trends—hosted with OAuth 2.1 or local via npm.",
-      "first_seen": "2026-11-26T05:12:36+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "my-awesome-stars",
-      "repo": "ang3lo-azevedo/my-awesome-stars",
-      "url": "https://github.com/ang3lo-azevedo/my-awesome-stars",
-      "updated": "2026-12-10T14:48:45Z",
-      "description": " A curated list of my GitHub stars! ",
-      "first_seen": "2026-11-28T09:22:17+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6-pc-tracker",
-      "repo": "lzxnbnb666/gta6-pc-tracker",
-      "url": "https://github.com/lzxnbnb666/gta6-pc-tracker",
-      "updated": "2026-12-10T17:04:34Z",
-      "description": "PortWatch VI: does GTA VI run on PC yet? A tracker of community recompilation and emulation efforts.",
-      "first_seen": "2026-12-10T20:09:18+00:00",
       "last_seen": "2026-12-10T20:09:18+00:00",
       "status": "candidate"
     },
@@ -107853,16 +108209,6 @@
       "url": "https://github.com/DerpyLeader/SixM",
       "updated": "2026-12-10T17:36:40Z",
       "description": "SixM: open-source GTA VI (GTA 6) multiplayer framework. Lua-scripted dedicated server and resources, FiveM-style. Pre-alpha: no in-game client yet.",
-      "first_seen": "2026-12-10T20:09:18+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "GTA6Coop",
-      "repo": "LiShuting-awa/GTA6Coop",
-      "url": "https://github.com/LiShuting-awa/GTA6Coop",
-      "updated": "2026-12-10T17:01:32Z",
-      "description": "",
       "first_seen": "2026-12-10T20:09:18+00:00",
       "last_seen": "2026-12-10T20:09:18+00:00",
       "status": "candidate"
@@ -107908,51 +108254,11 @@
       "status": "candidate"
     },
     {
-      "name": "SeFruitProject",
-      "repo": "Viannh/SeFruitProject",
-      "url": "https://github.com/Viannh/SeFruitProject",
-      "updated": "2026-12-10T20:08:04Z",
-      "description": "",
-      "first_seen": "2026-12-10T20:09:18+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6-saves",
-      "repo": "sizzlins/gta6-saves",
-      "url": "https://github.com/sizzlins/gta6-saves",
-      "updated": "2026-12-10T17:48:56Z",
-      "description": "Private GTA 6 (Xbox Series / LarpCity 7952987A) save backups",
-      "first_seen": "2026-12-10T20:09:18+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6-pc-cnf-larp-exit-codes",
-      "repo": "meidefanshenzhan/gta6-pc-cnf-larp-exit-codes",
-      "url": "https://github.com/meidefanshenzhan/gta6-pc-cnf-larp-exit-codes",
-      "updated": "2026-12-10T17:19:37Z",
-      "description": "Unofficial GTA 6 PC / CNF Larp exit code reference — -2005270523, -2147483645, 0x80000003, -1073741819, -1073740791 with crash addresses and fixes.",
-      "first_seen": "2026-12-10T20:09:18+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "fluxer",
       "repo": "fluxer-gta6/fluxer",
       "url": "https://github.com/fluxer-gta6/fluxer",
       "updated": "2026-12-10T16:12:38Z",
       "description": "fluxer-gta-6 indexes Fluxer community server channels, release thread checksums, and compatibility runner configs for GTA 6 LARP, CNF, and VIctory desktop builds.",
-      "first_seen": "2026-12-10T20:09:18+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6-scarlett-larp-nvidia",
-      "repo": "zhu120212-dot/gta6-scarlett-larp-nvidia",
-      "url": "https://github.com/zhu120212-dot/gta6-scarlett-larp-nvidia",
-      "updated": "2026-12-10T15:21:56Z",
-      "description": "GTA VI Scarlett (Xbox Series X|S) on Windows — larp GDK compatibility layer, NVIDIA DLSS frame generation, RDNA2 shader recompiler (d3d12_xs to d3d12), PC mouse & keyboard, verified 24-31 fps with unedited video. Single-file launcher. No game files.",
       "first_seen": "2026-12-10T20:09:18+00:00",
       "last_seen": "2026-12-10T20:09:18+00:00",
       "status": "candidate"
@@ -107978,36 +108284,6 @@
       "status": "candidate"
     },
     {
-      "name": "awesome-github",
-      "repo": "AnEntrypoint/awesome-github",
-      "url": "https://github.com/AnEntrypoint/awesome-github",
-      "updated": "2026-12-10T03:02:39Z",
-      "description": "awesome projects on github",
-      "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-10T04:32:53+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "vilauncher",
-      "repo": "dazacode/vilauncher",
-      "url": "https://github.com/dazacode/vilauncher",
-      "updated": "2026-12-10T04:05:26Z",
-      "description": "VILauncher: install, update and play community game projects. You bring your own game build.",
-      "first_seen": "2026-11-30T12:14:38+00:00",
-      "last_seen": "2026-12-10T04:32:53+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "Grand-theft-auto-6-game-save-editor-",
-      "repo": "Starocean101/Grand-theft-auto-6-game-save-editor-",
-      "url": "https://github.com/Starocean101/Grand-theft-auto-6-game-save-editor-",
-      "updated": "2026-12-10T02:49:37Z",
-      "description": "Offline GTA VI (PS5) save editor in one HTML file: money, guns and ammo, cars without trackers, a full mod shop (paint, paint jobs, rims, parts), outfits, the game's Stats pages, 100% completion, map and cheats.",
-      "first_seen": "2026-12-08T04:16:57+00:00",
-      "last_seen": "2026-12-10T04:32:53+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "awesome-stars",
       "repo": "Soebb/awesome-stars",
       "url": "https://github.com/Soebb/awesome-stars",
@@ -108024,16 +108300,6 @@
       "updated": "2026-12-10T01:32:23Z",
       "description": "Tudo de bom ",
       "first_seen": "2026-11-25T14:34:22+00:00",
-      "last_seen": "2026-12-10T04:32:53+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "git-reflector",
-      "repo": "EpicKitten/git-reflector",
-      "url": "https://github.com/EpicKitten/git-reflector",
-      "updated": "2026-12-10T00:04:12Z",
-      "description": "Allows for backing up and hosting git repos in cgit",
-      "first_seen": "2026-12-09T01:28:05+00:00",
       "last_seen": "2026-12-10T04:32:53+00:00",
       "status": "candidate"
     },
@@ -108068,16 +108334,6 @@
       "status": "candidate"
     },
     {
-      "name": "ViceLauncher",
-      "repo": "LuckyHead11/ViceLauncher",
-      "url": "https://github.com/LuckyHead11/ViceLauncher",
-      "updated": "2026-12-09T20:37:17Z",
-      "description": "Launcher for GTA VI PC port projects tracked at buildwatch.online. Installs, builds and runs them against your own game copy in a separate workspace, with presets, saves and run reports. Windows (WPF) and Linux (GTK 4 + Proton); contains no game files.",
-      "first_seen": "2026-12-09T13:32:35+00:00",
-      "last_seen": "2026-12-10T04:32:53+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "gta6-vi-swap",
       "repo": "AJNXKJ/gta6-vi-swap",
       "url": "https://github.com/AJNXKJ/gta6-vi-swap",
@@ -108094,16 +108350,6 @@
       "updated": "2026-12-09T13:35:58Z",
       "description": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoders, format docs, and Xbox Series / PS5 translation layers.",
       "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-10T04:32:53+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "github-trending",
-      "repo": "johe123qwe/github-trending",
-      "url": "https://github.com/johe123qwe/github-trending",
-      "updated": "2026-12-10T02:37:55Z",
-      "description": "定时抓取 Github Trending",
-      "first_seen": "2026-11-25T14:34:22+00:00",
       "last_seen": "2026-12-10T04:32:53+00:00",
       "status": "candidate"
     },
@@ -108134,26 +108380,6 @@
       "updated": "2026-12-09T23:59:17Z",
       "description": "Daily archive of the top 10 Hacker News stories, organized by date",
       "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-10T04:32:53+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6-120fps-nobelen",
-      "repo": "sonofhouse7-lab/gta6-120fps-nobelen",
-      "url": "https://github.com/sonofhouse7-lab/gta6-120fps-nobelen",
-      "updated": "2026-12-09T16:05:33Z",
-      "description": "Configurable frame-rate targeting and render tuning for GTA6 — built for 120 FPS profiles.",
-      "first_seen": "2026-11-27T18:08:54+00:00",
-      "last_seen": "2026-12-10T04:32:53+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6-sadavenps5-gta-6",
-      "repo": "twalamin010-png/gta6-sadavenps5-gta-6",
-      "url": "https://github.com/twalamin010-png/gta6-sadavenps5-gta-6",
-      "updated": "2026-12-09T16:04:43Z",
-      "description": "Runtime tooling for GTA6-sadavenPS5-GTA-6, focused on structured feature implementation.",
-      "first_seen": "2026-11-27T18:08:54+00:00",
       "last_seen": "2026-12-10T04:32:53+00:00",
       "status": "candidate"
     },
@@ -108193,26 +108419,6 @@
       "url": "https://github.com/ll2Rawll/ViceCitySaves",
       "updated": "2026-12-10T04:31:18Z",
       "description": "A Fully tested and working save editor for gta6 for xbox / Ps5 is experimental ",
-      "first_seen": "2026-12-10T04:32:53+00:00",
-      "last_seen": "2026-12-10T04:32:53+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "tween",
-      "repo": "sjdsjadjajdjsa/tween",
-      "url": "https://github.com/sjdsjadjajdjsa/tween",
-      "updated": "2026-12-10T04:30:08Z",
-      "description": "Mac-native frame generation for console capture cards. Built on Apple Silicon.",
-      "first_seen": "2026-12-10T04:32:53+00:00",
-      "last_seen": "2026-12-10T04:32:53+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "VICE-CORE",
-      "repo": "Hdpjiax/VICE-CORE",
-      "url": "https://github.com/Hdpjiax/VICE-CORE",
-      "updated": "2026-12-10T04:15:40Z",
-      "description": "VICE CORE — Open-source Low-VRAM GTA VI / GTA 6 PC port & D3D12.X compatibility layer (6GB-12GB VRAM, FSR 3.1 FG Proxy, ViceCore launcher & ViceTrainer)",
       "first_seen": "2026-12-10T04:32:53+00:00",
       "last_seen": "2026-12-10T04:32:53+00:00",
       "status": "candidate"
@@ -108298,16 +108504,6 @@
       "status": "candidate"
     },
     {
-      "name": "Glass-city",
-      "repo": "jaylonvideos112-jpg/Glass-city",
-      "url": "https://github.com/jaylonvideos112-jpg/Glass-city",
-      "updated": "2026-12-09T08:33:23Z",
-      "description": "",
-      "first_seen": "2026-12-04T18:22:32+00:00",
-      "last_seen": "2026-12-09T13:32:35+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "dashboard-videos",
       "repo": "ar4ft/dashboard-videos",
       "url": "https://github.com/ar4ft/dashboard-videos",
@@ -108338,16 +108534,6 @@
       "status": "candidate"
     },
     {
-      "name": "gta6-pc-port-tracker",
-      "repo": "aimuka/gta6-pc-port-tracker",
-      "url": "https://github.com/aimuka/gta6-pc-port-tracker",
-      "updated": "2026-12-09T12:06:05Z",
-      "description": "GTA 6 (GTA VI) PC 移植进度实时追踪、玩家众测榜与电脑配置检测导航 | Live GTA 6 PC Port Tracker powered by Vice Port Radar",
-      "first_seen": "2026-12-06T07:12:02+00:00",
-      "last_seen": "2026-12-09T13:32:35+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "sonora-app",
       "repo": "Tonoplas909/sonora-app",
       "url": "https://github.com/Tonoplas909/sonora-app",
@@ -108374,26 +108560,6 @@
       "updated": "2026-12-09T05:44:14Z",
       "description": "",
       "first_seen": "2026-12-09T01:28:05+00:00",
-      "last_seen": "2026-12-09T13:32:35+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "portscamwatch",
-      "repo": "PortScamWatch/portscamwatch",
-      "url": "https://github.com/PortScamWatch/portscamwatch",
-      "updated": "2026-12-09T13:27:03Z",
-      "description": "Static client-side IOC lookup, live RDAP domain-age checker, and read-only triage tool tracking vendor-verified fake GTA 6 PC port, ClickFix, APK, and wallet-drainer campaigns.",
-      "first_seen": "2026-11-25T21:29:45+00:00",
-      "last_seen": "2026-12-09T13:32:35+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6-vice-trainer",
-      "repo": "Efeumut0/gta6-vice-trainer",
-      "url": "https://github.com/Efeumut0/gta6-vice-trainer",
-      "updated": "2026-12-09T03:19:06Z",
-      "description": "GTA 6 Vice Trainer. In-game mod menu for LARP, Darner, and JustCity.",
-      "first_seen": "2026-12-07T03:58:41+00:00",
       "last_seen": "2026-12-09T13:32:35+00:00",
       "status": "candidate"
     },
@@ -108463,16 +108629,6 @@
       "url": "https://github.com/GreenMaharajaCount/GTA6-Vice-City-Port-Research",
       "updated": "2026-12-09T05:04:24Z",
       "description": "GTA 6 Vice City PC Port explores Windows desktop porting concepts and research into graphics, input, performance, and runtime compatibility.",
-      "first_seen": "2026-12-04T18:22:32+00:00",
-      "last_seen": "2026-12-09T13:32:35+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "awesome-webos",
-      "repo": "tolgakurtuluss/awesome-webos",
-      "url": "https://github.com/tolgakurtuluss/awesome-webos",
-      "updated": "2026-12-09T11:09:05Z",
-      "description": "A curated list of apps, launchers, homebrew repositories, rooting tools, guides, and resources for webOS TVs.",
       "first_seen": "2026-12-04T18:22:32+00:00",
       "last_seen": "2026-12-09T13:32:35+00:00",
       "status": "candidate"
@@ -108594,16 +108750,6 @@
       "updated": "2026-12-09T00:18:58Z",
       "description": "",
       "first_seen": "2026-12-05T17:56:46+00:00",
-      "last_seen": "2026-12-09T01:28:05+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "Aggro-Berlin",
-      "repo": "AndrexTheDev/Aggro-Berlin",
-      "url": "https://github.com/AndrexTheDev/Aggro-Berlin",
-      "updated": "2026-12-09T01:24:07Z",
-      "description": "",
-      "first_seen": "2026-12-06T22:52:42+00:00",
       "last_seen": "2026-12-09T01:28:05+00:00",
       "status": "candidate"
     },
@@ -108798,16 +108944,6 @@
       "status": "candidate"
     },
     {
-      "name": "ControlTogether",
-      "repo": "Crypto90/ControlTogether",
-      "url": "https://github.com/Crypto90/ControlTogether",
-      "updated": "2026-12-08T15:11:25Z",
-      "description": "Play your games together, from anywhere. Share your PS5 or PS4, a game on your computer, or your Xbox: friends join with a link, in the app or a web browser, and play along with their own controllers. Voice chat, webcams, OBS overlay and Twitch streaming built in. Windows, macOS, Linux.",
-      "first_seen": "2026-11-28T01:27:23+00:00",
-      "last_seen": "2026-12-08T15:43:05+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "gta6-pc-repos",
       "repo": "jashd9528/gta6-pc-repos",
       "url": "https://github.com/jashd9528/gta6-pc-repos",
@@ -108994,16 +109130,6 @@
       "updated": "2026-12-08T03:12:35Z",
       "description": "Phone/tablet app for a home PC's ComfyUI",
       "first_seen": "2026-12-03T18:00:45+00:00",
-      "last_seen": "2026-12-08T04:16:57+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "sunset.city",
-      "repo": "rauf-mushtaq/sunset.city",
-      "url": "https://github.com/rauf-mushtaq/sunset.city",
-      "updated": "2026-12-07T22:38:59Z",
-      "description": "",
-      "first_seen": "2026-11-29T20:55:14+00:00",
       "last_seen": "2026-12-08T04:16:57+00:00",
       "status": "candidate"
     },
@@ -109284,16 +109410,6 @@
       "updated": "2026-12-06T20:47:55Z",
       "description": "",
       "first_seen": "2026-12-06T22:52:42+00:00",
-      "last_seen": "2026-12-07T03:58:41+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "save-garage",
-      "repo": "NotHGM/save-garage",
-      "url": "https://github.com/NotHGM/save-garage",
-      "updated": "2026-12-07T02:01:56Z",
-      "description": "Free, open-source save editor for GTA VI story mode: PS5 saves through the console's own Data Transfer, no jailbreak, and experimental support for Xbox, VIctory and Whiplash saves. In your browser or as a desktop app.",
-      "first_seen": "2026-11-25T19:08:31+00:00",
       "last_seen": "2026-12-07T03:58:41+00:00",
       "status": "candidate"
     },
@@ -111304,16 +111420,6 @@
       "updated": "2026-11-29T17:23:01Z",
       "description": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included.",
       "first_seen": "2026-11-25T20:53:59+00:00",
-      "last_seen": "2026-11-30T02:32:21+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6-mcp",
-      "repo": "ahump20/gta6-mcp",
-      "url": "https://github.com/ahump20/gta6-mcp",
-      "updated": "2026-11-29T15:22:41Z",
-      "description": "Headless stdio MCP server for Grand Theft Auto VI: cheats, secrets and lore with provenance, evidence labels and default-deny spoilers",
-      "first_seen": "2026-11-29T20:55:14+00:00",
       "last_seen": "2026-11-30T02:32:21+00:00",
       "status": "candidate"
     },
@@ -114348,7 +114454,7 @@
     "status": "unparsed",
     "note": "External estimate; as_of is retrieval time, not publication time.",
     "first_observed": "2026-11-26T15:24:37+00:00",
-    "checked": "2026-12-10T20:09:18+00:00"
+    "checked": "2026-12-11T10:15:48+00:00"
   },
   "ledger": [
     {
@@ -465606,8 +465712,179 @@
       },
       "prev": "2ff85c5827e6cb96726b00665e2af3034561dfbe32d0c434f1fd93863b22cc4c",
       "hash": "d82f76b5032b3f0d13ee58c27983660c887d2e47241f22750d31ea36bc8f07a1"
+    },
+    {
+      "seq": 9609,
+      "at": "2026-12-11T10:15:48+00:00",
+      "kind": "candidate",
+      "project": "kaperm3ro/Kapemero-legacy",
+      "before": null,
+      "after": {
+        "name": "Kapemero-legacy",
+        "repo": "kaperm3ro/Kapemero-legacy",
+        "url": "https://github.com/kaperm3ro/Kapemero-legacy",
+        "updated": "2026-12-11T01:10:27Z",
+        "description": "Experimental source-only fork of VIctory for legacy hardware: static AVX2->AVX1 rewriter, near code-cave BMI/LZCNT/TZCNT lowering, XSTATE VEH bridge (Sandy/Ivy Bridge), and HDD C-LOOK + SSD ring cache.",
+        "first_seen": "2026-12-11T10:15:48+00:00",
+        "last_seen": "2026-12-11T10:15:48+00:00",
+        "status": "candidate"
+      },
+      "prev": "d82f76b5032b3f0d13ee58c27983660c887d2e47241f22750d31ea36bc8f07a1",
+      "hash": "57757e58a1cef3370d83ec0b690df7b5e7c173ecff592087515796dc22a6f07e"
+    },
+    {
+      "seq": 9610,
+      "at": "2026-12-11T10:15:48+00:00",
+      "kind": "candidate",
+      "project": "2archiver/Shiraz",
+      "before": null,
+      "after": {
+        "name": "Shiraz",
+        "repo": "2archiver/Shiraz",
+        "url": "https://github.com/2archiver/Shiraz",
+        "updated": "2026-12-11T10:15:39Z",
+        "description": "Shiraz: a fork of skuza-oss/vodka v0.5.5 tuned for fidelity and performance on a GTX 1650 4 GB laptop (GPL-3.0-or-later)",
+        "first_seen": "2026-12-11T10:15:48+00:00",
+        "last_seen": "2026-12-11T10:15:48+00:00",
+        "status": "candidate"
+      },
+      "prev": "57757e58a1cef3370d83ec0b690df7b5e7c173ecff592087515796dc22a6f07e",
+      "hash": "8aa7ae54e8564d9f2586c0fa6f9e08499343e36aaf89ed47eaf7bab313b26f68"
+    },
+    {
+      "seq": 9611,
+      "at": "2026-12-11T10:15:48+00:00",
+      "kind": "candidate",
+      "project": "CheatoOfficial/pascalvodka",
+      "before": null,
+      "after": {
+        "name": "pascalvodka",
+        "repo": "CheatoOfficial/pascalvodka",
+        "url": "https://github.com/CheatoOfficial/pascalvodka",
+        "updated": "2026-12-11T10:12:13Z",
+        "description": "PascalVODKA - VODKA (Windows D3D12 Xbox Series layer) with GTX 10/Pascal support from pascal-gtx10: mesh-shader emulation, indirect-light stand-in, MVFG frame generation.",
+        "first_seen": "2026-12-11T10:15:48+00:00",
+        "last_seen": "2026-12-11T10:15:48+00:00",
+        "status": "candidate"
+      },
+      "prev": "8aa7ae54e8564d9f2586c0fa6f9e08499343e36aaf89ed47eaf7bab313b26f68",
+      "hash": "b8ffb9686901f5d5239c615ca7e128d6a478e58c0c43d2a679b5e0bb44c778d4"
+    },
+    {
+      "seq": 9612,
+      "at": "2026-12-11T10:15:48+00:00",
+      "kind": "candidate",
+      "project": "hobbo91/ReVC-PSP-DX",
+      "before": null,
+      "after": {
+        "name": "ReVC-PSP-DX",
+        "repo": "hobbo91/ReVC-PSP-DX",
+        "url": "https://github.com/hobbo91/ReVC-PSP-DX",
+        "updated": "2026-12-11T10:06:27Z",
+        "description": "GTA Vice City for the PSP. Download the game and the converter app from Releases.",
+        "first_seen": "2026-12-11T10:15:48+00:00",
+        "last_seen": "2026-12-11T10:15:48+00:00",
+        "status": "candidate"
+      },
+      "prev": "b8ffb9686901f5d5239c615ca7e128d6a478e58c0c43d2a679b5e0bb44c778d4",
+      "hash": "9cb361170680d513d16f7f7f58974a73d90f53f6a39a313b8bed38da01b9ecce"
+    },
+    {
+      "seq": 9613,
+      "at": "2026-12-11T10:15:48+00:00",
+      "kind": "candidate",
+      "project": "AZP3001/Idk-AMD",
+      "before": null,
+      "after": {
+        "name": "Idk-AMD",
+        "repo": "AZP3001/Idk-AMD",
+        "url": "https://github.com/AZP3001/Idk-AMD",
+        "updated": "2026-12-11T09:44:06Z",
+        "description": "",
+        "first_seen": "2026-12-11T10:15:48+00:00",
+        "last_seen": "2026-12-11T10:15:48+00:00",
+        "status": "candidate"
+      },
+      "prev": "9cb361170680d513d16f7f7f58974a73d90f53f6a39a313b8bed38da01b9ecce",
+      "hash": "5540ff0606894a12fbff7ed25edc65430f725343f71fca727ce18e15c2b965d3"
+    },
+    {
+      "seq": 9614,
+      "at": "2026-12-11T10:15:48+00:00",
+      "kind": "candidate",
+      "project": "Elgeryy1/ocaso",
+      "before": null,
+      "after": {
+        "name": "ocaso",
+        "repo": "Elgeryy1/ocaso",
+        "url": "https://github.com/Elgeryy1/ocaso",
+        "updated": "2026-12-11T08:00:14Z",
+        "description": "Launcher fácil para LarpCity y otros ports: asistente, co-op guiado, ayuda en un clic y actualizaciones automáticas.",
+        "first_seen": "2026-12-11T10:15:48+00:00",
+        "last_seen": "2026-12-11T10:15:48+00:00",
+        "status": "candidate"
+      },
+      "prev": "5540ff0606894a12fbff7ed25edc65430f725343f71fca727ce18e15c2b965d3",
+      "hash": "0e5b8ee15d6ed6b4c0cb9167171b6cb8f7b31eb7eee6dc6c6b3aafd2210246ed"
+    },
+    {
+      "seq": 9615,
+      "at": "2026-12-11T10:15:48+00:00",
+      "kind": "candidate",
+      "project": "infojawahirali-debug/gta6play.onle",
+      "before": null,
+      "after": {
+        "name": "gta6play.onle",
+        "repo": "infojawahirali-debug/gta6play.onle",
+        "url": "https://github.com/infojawahirali-debug/gta6play.onle",
+        "updated": "2026-12-11T06:43:59Z",
+        "description": "",
+        "first_seen": "2026-12-11T10:15:48+00:00",
+        "last_seen": "2026-12-11T10:15:48+00:00",
+        "status": "candidate"
+      },
+      "prev": "0e5b8ee15d6ed6b4c0cb9167171b6cb8f7b31eb7eee6dc6c6b3aafd2210246ed",
+      "hash": "fde9c23d83f80e05ed263967318ccece7eabdccbf75cfeac197a778695b95f2b"
+    },
+    {
+      "seq": 9616,
+      "at": "2026-12-11T10:15:48+00:00",
+      "kind": "candidate",
+      "project": "synthetixvoicemedia-hub/G6SE",
+      "before": null,
+      "after": {
+        "name": "G6SE",
+        "repo": "synthetixvoicemedia-hub/G6SE",
+        "url": "https://github.com/synthetixvoicemedia-hub/G6SE",
+        "updated": "2026-12-11T05:40:25Z",
+        "description": "G6SE: a free browser outfit editor for saves from a certain trip to Leonida. Jason and Lucia never looked this good.",
+        "first_seen": "2026-12-11T10:15:48+00:00",
+        "last_seen": "2026-12-11T10:15:48+00:00",
+        "status": "candidate"
+      },
+      "prev": "fde9c23d83f80e05ed263967318ccece7eabdccbf75cfeac197a778695b95f2b",
+      "hash": "d7f06369123426536435d7d7cec82168b15ca9e2afbfdae04e4f896c9da60a27"
+    },
+    {
+      "seq": 9617,
+      "at": "2026-12-11T10:15:48+00:00",
+      "kind": "candidate",
+      "project": "Bentley734/FruitBasket-compat",
+      "before": null,
+      "after": {
+        "name": "FruitBasket-compat",
+        "repo": "Bentley734/FruitBasket-compat",
+        "url": "https://github.com/Bentley734/FruitBasket-compat",
+        "updated": "2026-12-11T08:04:21Z",
+        "description": "FruitBasket Compat10 host and SDK for Plexify and Digamma.",
+        "first_seen": "2026-12-11T10:15:48+00:00",
+        "last_seen": "2026-12-11T10:15:48+00:00",
+        "status": "candidate"
+      },
+      "prev": "d7f06369123426536435d7d7cec82168b15ca9e2afbfdae04e4f896c9da60a27",
+      "hash": "0023a2204b3ff477cfa9a8ef6a47c977d6bce85161d645427c1d27183ba2ca90"
     }
   ],
   "audit_policy": "6.0",
-  "repo_cursor": 42
+  "repo_cursor": 57
 }
