@@ -1,6 +1,6 @@
 {
   "mode": "自动扫描结果（可能部分失败）",
-  "checked": "2026-12-19T14:39:57+00:00",
+  "checked": "2026-12-19T18:52:02+00:00",
   "projects": {
     "victoryfork": {
       "name": "victory-fork",
@@ -164,7 +164,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "github": {
         "pushed": "2026-11-28T13:25:51Z",
         "stars": 3392,
@@ -174,7 +174,7 @@
         "checked": "2026-12-01T02:35:26+00:00"
       },
       "github_error": "Repository metadata: HTTP Error 451: Unknown",
-      "github_error_at": "2026-12-18T08:52:01+00:00"
+      "github_error_at": "2026-12-19T18:52:02+00:00"
     },
     "anyxboxx": {
       "name": "AnyXboxX",
@@ -299,7 +299,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "github": {
         "pushed": "2026-12-01T02:01:36Z",
         "stars": 598,
@@ -309,7 +309,7 @@
         "checked": "2026-12-01T02:35:26+00:00"
       },
       "github_error": "Repository metadata: HTTP Error 451: Unknown",
-      "github_error_at": "2026-12-18T08:52:01+00:00"
+      "github_error_at": "2026-12-19T18:52:02+00:00"
     },
     "ztrx": {
       "name": "ztrx",
@@ -475,7 +475,7 @@
           }
         ]
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "github": {
         "pushed": "2026-11-25T01:12:15Z",
         "stars": 1465,
@@ -485,7 +485,7 @@
         "checked": "2026-11-25T14:34:22+00:00"
       },
       "github_error": "Repository metadata: HTTP Error 404: Not Found",
-      "github_error_at": "2026-12-18T08:52:01+00:00"
+      "github_error_at": "2026-12-19T18:52:02+00:00"
     },
     "vitoriabr": {
       "name": "VItoriaBr",
@@ -703,7 +703,7 @@
           }
         ]
       },
-      "last_seen": "2026-12-19T14:39:57+00:00"
+      "last_seen": "2026-12-19T18:52:02+00:00"
     },
     "suri": {
       "name": "suri",
@@ -867,7 +867,7 @@
           }
         ]
       },
-      "last_seen": "2026-12-19T14:39:57+00:00"
+      "last_seen": "2026-12-19T18:52:02+00:00"
     },
     "cgbj": {
       "name": "CGBJ",
@@ -1031,7 +1031,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00"
+      "last_seen": "2026-12-19T18:52:02+00:00"
     },
     "victory": {
       "name": "VIctory",
@@ -1194,7 +1194,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "github": {
         "pushed": "2026-11-25T23:27:48Z",
         "stars": 14621,
@@ -1204,7 +1204,7 @@
         "checked": "2026-12-01T02:35:26+00:00"
       },
       "github_error": "Repository metadata: HTTP Error 451: Unknown",
-      "github_error_at": "2026-12-18T08:52:01+00:00"
+      "github_error_at": "2026-12-19T18:52:02+00:00"
     },
     "scarlight": {
       "name": "Scarlight",
@@ -1304,14 +1304,14 @@
           }
         ]
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "github": {
-        "pushed": "2026-12-17T23:36:52Z",
-        "stars": 30,
+        "pushed": "2026-12-19T12:54:54Z",
+        "stars": 31,
         "archived": false,
         "fork": false,
         "repo": "pablogonz12/ScarLight",
-        "checked": "2026-12-18T15:32:52+00:00"
+        "checked": "2026-12-19T18:52:02+00:00"
       }
     },
     "fivestarrecomp": {
@@ -1467,7 +1467,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "github": {
         "pushed": "2026-12-01T01:27:40Z",
         "stars": 233,
@@ -1477,7 +1477,7 @@
         "checked": "2026-12-01T02:35:26+00:00"
       },
       "github_error": "Repository metadata: HTTP Error 404: Not Found",
-      "github_error_at": "2026-12-18T15:32:52+00:00"
+      "github_error_at": "2026-12-19T18:52:02+00:00"
     },
     "xcl": {
       "name": "XCL",
@@ -1635,7 +1635,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "github": {
         "pushed": "2026-12-01T02:30:09Z",
         "stars": 8934,
@@ -1645,7 +1645,7 @@
         "checked": "2026-12-01T02:35:26+00:00"
       },
       "github_error": "Repository metadata: HTTP Error 451: Unknown",
-      "github_error_at": "2026-12-18T15:32:52+00:00"
+      "github_error_at": "2026-12-19T18:52:02+00:00"
     },
     "openscarlettcommunityedition": {
       "name": "OpenScarlett (Community Edition)",
@@ -1770,14 +1770,14 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "github": {
         "pushed": "2026-11-25T09:45:19Z",
         "stars": 105,
         "archived": false,
         "fork": false,
         "repo": "OpenCommunityEdition/OpenScarlett",
-        "checked": "2026-12-18T15:32:52+00:00"
+        "checked": "2026-12-19T18:52:02+00:00"
       }
     },
     "percyscarlett": {
@@ -1935,14 +1935,14 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "github": {
         "pushed": "2026-11-29T15:28:54Z",
-        "stars": 61,
+        "stars": 62,
         "archived": false,
         "fork": false,
         "repo": "rpatty-dev/PercyScarlett",
-        "checked": "2026-12-18T15:32:52+00:00"
+        "checked": "2026-12-19T18:52:02+00:00"
       }
     },
     "xbox2windows": {
@@ -2102,7 +2102,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "github": {
         "pushed": "2026-12-01T01:25:37Z",
         "stars": 2083,
@@ -2112,7 +2112,7 @@
         "checked": "2026-12-01T02:35:26+00:00"
       },
       "github_error": "Repository metadata: HTTP Error 451: Unknown",
-      "github_error_at": "2026-12-18T15:32:52+00:00"
+      "github_error_at": "2026-12-19T18:52:02+00:00"
     },
     "openscarlett": {
       "name": "OpenScarlett",
@@ -2237,7 +2237,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "github": {
         "pushed": "2026-11-26T16:17:31Z",
         "stars": 107,
@@ -2247,7 +2247,7 @@
         "checked": "2026-12-01T02:35:26+00:00"
       },
       "github_error": "Repository metadata: HTTP Error 451: Unknown",
-      "github_error_at": "2026-12-18T15:32:52+00:00"
+      "github_error_at": "2026-12-19T18:52:02+00:00"
     },
     "tuxbox": {
       "name": "TuxBox",
@@ -2404,7 +2404,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "github": {
         "pushed": "2026-12-01T02:12:13Z",
         "stars": 416,
@@ -2571,7 +2571,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "github": {
         "pushed": "2026-11-24T01:09:59Z",
         "stars": 47,
@@ -2679,7 +2679,7 @@
           }
         ]
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "github": {
         "pushed": "2026-11-26T00:43:02Z",
         "stars": 13,
@@ -2842,7 +2842,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "github_error": "Repository metadata: HTTP Error 404: Not Found",
       "github_error_at": "2026-12-18T15:32:52+00:00"
     },
@@ -2944,7 +2944,7 @@
           }
         ]
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "github_error": "HTTP Error 404: Not Found",
       "github_error_at": "2026-12-18T15:32:52+00:00"
     },
@@ -3103,7 +3103,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "github": {
         "pushed": "2026-11-28T17:49:11Z",
         "stars": 20,
@@ -3233,7 +3233,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "github": {
         "pushed": "2026-11-25T13:47:56Z",
         "stars": 1810,
@@ -3270,7 +3270,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "race": {
         "stage": 6,
         "reference_rank": 11,
@@ -3441,7 +3441,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -3508,7 +3508,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -3638,7 +3638,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -3705,7 +3705,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -3774,7 +3774,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -3841,7 +3841,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -3908,7 +3908,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -3975,7 +3975,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -4036,7 +4036,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -4105,7 +4105,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -4172,7 +4172,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -4241,7 +4241,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -4312,7 +4312,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "port",
         "stage": 1,
@@ -4422,7 +4422,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -4491,7 +4491,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -4564,7 +4564,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "race": {
         "stage": 6,
         "reference_rank": 16,
@@ -4701,7 +4701,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "race": {
         "stage": 5,
         "reference_rank": 48,
@@ -4860,7 +4860,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -4969,7 +4969,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -5078,7 +5078,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -5183,7 +5183,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -5292,7 +5292,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -5399,7 +5399,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -5506,7 +5506,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "race",
         "stage": 5,
@@ -5613,7 +5613,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "race",
         "stage": 5,
@@ -5720,7 +5720,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "github": {
         "pushed": "2026-11-30T03:06:17Z",
         "stars": 4,
@@ -5885,7 +5885,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "race": {
         "stage": 6,
         "reference_rank": 36,
@@ -6057,7 +6057,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "race": {
         "stage": 6,
         "reference_rank": 34,
@@ -6214,7 +6214,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -6321,7 +6321,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -6428,7 +6428,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -6535,7 +6535,7 @@
         "listing": "not_listed_in_latest_successful_scan",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -6675,7 +6675,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -6782,7 +6782,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -6889,7 +6889,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -7060,7 +7060,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -7218,7 +7218,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "github": {
         "pushed": "2026-11-29T12:04:43Z",
         "stars": 460,
@@ -7335,7 +7335,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "race": {
         "stage": 6,
         "reference_rank": 7,
@@ -7473,7 +7473,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -7578,7 +7578,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -7685,7 +7685,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "github": {
         "pushed": "2026-11-29T22:54:50Z",
         "stars": 10190,
@@ -7859,7 +7859,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "github": {
         "pushed": "2026-11-30T11:57:20Z",
         "stars": 14,
@@ -7966,7 +7966,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -8102,7 +8102,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -8209,7 +8209,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -8318,7 +8318,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -8423,7 +8423,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -8530,7 +8530,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -8637,7 +8637,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "github": {
         "pushed": "2026-11-29T04:15:18Z",
         "stars": 6,
@@ -8746,7 +8746,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "github": {
         "pushed": "2026-11-28T12:08:50Z",
         "stars": 7,
@@ -8852,7 +8852,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -8948,7 +8948,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -9048,7 +9048,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "github": {
         "pushed": "2026-12-17T22:06:55Z",
         "stars": 36,
@@ -9162,7 +9162,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "github": {
         "pushed": "2026-12-02T07:05:14Z",
         "stars": 7,
@@ -9229,7 +9229,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "github": {
         "pushed": "2026-11-28T12:07:38Z",
         "stars": 3,
@@ -9296,7 +9296,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "github": {
         "pushed": "2026-12-11T16:34:44Z",
         "stars": 393,
@@ -9365,7 +9365,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -9432,7 +9432,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -9499,7 +9499,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -9566,7 +9566,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -9633,7 +9633,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -9700,7 +9700,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -9816,7 +9816,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -9930,7 +9930,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -9997,7 +9997,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10066,7 +10066,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10133,7 +10133,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10200,7 +10200,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10267,7 +10267,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -10381,7 +10381,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -10493,7 +10493,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10560,7 +10560,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10627,7 +10627,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10694,7 +10694,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -10806,7 +10806,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10873,7 +10873,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10940,7 +10940,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -11007,7 +11007,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -11074,7 +11074,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "port",
         "stage": 5,
@@ -11154,7 +11154,7 @@
         "archived": false,
         "fork": false,
         "repo": "Archivist-Atlas/gta-vi-astral",
-        "checked": "2026-12-18T08:52:01+00:00"
+        "checked": "2026-12-19T18:52:02+00:00"
       }
     },
     "boxpcxs": {
@@ -11182,7 +11182,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -11221,7 +11221,7 @@
         "archived": false,
         "fork": false,
         "repo": "Tiny-Lane/boxpcxs",
-        "checked": "2026-12-18T08:52:01+00:00"
+        "checked": "2026-12-19T18:52:02+00:00"
       }
     },
     "ravana": {
@@ -11249,7 +11249,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -11330,12 +11330,12 @@
         ]
       },
       "github": {
-        "pushed": "2026-12-18T07:17:36Z",
+        "pushed": "2026-12-19T17:27:15Z",
         "stars": 5,
         "archived": false,
         "fork": false,
         "repo": "iamsandakelum/ravana",
-        "checked": "2026-12-18T08:52:01+00:00"
+        "checked": "2026-12-19T18:52:02+00:00"
       }
     },
     "scarlettlayer-19237bbe1e": {
@@ -11365,7 +11365,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -11404,7 +11404,7 @@
         "archived": false,
         "fork": false,
         "repo": "vampiiblood/scarlett-layer",
-        "checked": "2026-12-18T08:52:01+00:00"
+        "checked": "2026-12-19T18:52:02+00:00"
       }
     }
   },
@@ -11758,6 +11758,66 @@
       "first_seen": "2026-12-19T14:39:57+00:00"
     },
     {
+      "id": "c31e59a07cfeb3f41278",
+      "source": "GitHub PR",
+      "title": "perf(gpu): avoid range clones when a completed flight has nothing to close",
+      "when": "2026-12-19T12:16:35Z",
+      "url": "https://github.com/pablogonz12/ScarLight/pull/426",
+      "project": "pablogonz12/Scarlight",
+      "category": "开发动态",
+      "note": "PR open · 提案或合并记录，不等于实测突破",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-19T18:52:02+00:00"
+    },
+    {
+      "id": "de6a25612c598a9b3301",
+      "source": "GitHub PR",
+      "title": "perf: preserve stable buffer view watches on partial descriptor updates",
+      "when": "2026-12-19T12:15:44Z",
+      "url": "https://github.com/pablogonz12/ScarLight/pull/425",
+      "project": "pablogonz12/Scarlight",
+      "category": "开发动态",
+      "note": "PR open · 提案或合并记录，不等于实测突破",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-19T18:52:02+00:00"
+    },
+    {
+      "id": "67389a320211f49aa755",
+      "source": "GitHub PR",
+      "title": "Skip size ranking for single-choice submit queues (VODKA 0.8.1)",
+      "when": "2026-12-19T12:13:40Z",
+      "url": "https://github.com/pablogonz12/ScarLight/pull/424",
+      "project": "pablogonz12/Scarlight",
+      "category": "开发动态",
+      "note": "PR open · 提案或合并记录，不等于实测突破",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-19T18:52:02+00:00"
+    },
+    {
+      "id": "86a69ab8bed76104b391",
+      "source": "GitHub PR",
+      "title": "Trial: reduce sparse-mapping waits on RADV without changing normal launches",
+      "when": "2026-12-19T12:13:09Z",
+      "url": "https://github.com/pablogonz12/ScarLight/pull/423",
+      "project": "pablogonz12/Scarlight",
+      "category": "稳定性",
+      "note": "PR open · 提案或合并记录，不等于实测突破",
+      "analysis": "涉及运行稳定性；需要核对持续时长及是否发生崩溃。",
+      "first_seen": "2026-12-19T18:52:02+00:00"
+    },
+    {
+      "id": "91f379a961890629e3c1",
+      "source": "GitHub PR",
+      "title": "perf(startup): skip a redundant warm-manifest check on misses (VODKA 0.8.1)",
+      "when": "2026-12-19T12:12:59Z",
+      "url": "https://github.com/pablogonz12/ScarLight/pull/422",
+      "project": "pablogonz12/Scarlight",
+      "category": "开发动态",
+      "note": "PR open · 提案或合并记录，不等于实测突破",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-19T18:52:02+00:00"
+    },
+    {
       "id": "3b845ecea59e05e2faf0",
       "source": "GitHub PR",
       "title": "test(vx-gpu): cover console title memory and selection",
@@ -11768,6 +11828,18 @@
       "note": "PR open · 提案或合并记录，不等于实测突破",
       "analysis": "发现公开更新；尚未据此提高技术阶段。",
       "first_seen": "2026-12-19T14:39:57+00:00"
+    },
+    {
+      "id": "10a06e023986a1e3038f",
+      "source": "GitHub PR",
+      "title": "Restore the ScarLight project overview",
+      "when": "2026-12-19T12:03:52Z",
+      "url": "https://github.com/pablogonz12/ScarLight/pull/420",
+      "project": "pablogonz12/Scarlight",
+      "category": "开发动态",
+      "note": "PR open · 提案或合并记录，不等于实测突破",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-19T18:52:02+00:00"
     },
     {
       "id": "f0a878d5787db05a5f10",
@@ -12262,6 +12334,210 @@
       "first_seen": "2026-12-19T14:39:57+00:00"
     },
     {
+      "id": "f50cdac45b12666c6f10",
+      "source": "GitHub commit",
+      "title": "Brings in diagnostics from flicker-hunt (ee2d6bbc..f63489d8): kept frames name each texture by its title address, and RAVANA_CAPTURE_ONLY keeps only the textures it names by address or shape, with their raw bytes, over bursts of up to 1,200 frames; the calls list tells each barrier call's scopes and each cache action; RAVANA_FREEZE_SCALE holds the world by t",
+      "when": "2026-12-19T01:27:35Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/de460fa4ab7cbba56b29a91632631cc73a33e944",
+      "project": "iamsandakelum/ravana",
+      "category": "图形",
+      "note": "",
+      "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+      "first_seen": "2026-12-19T18:52:02+00:00"
+    },
+    {
+      "id": "81190e5db62b9af8f27e",
+      "source": "GitHub commit",
+      "title": "RAVANA_FREEZE_SCALE's row and module say that the game's clock still moves about a third of a millisecond a frame at scale 0: a check run of a213452d held the new scale with nothing written over it, and the clock moved 8 to 12 ms a second at 30 frames a second, as the earlier slot's run did at 15. The time of day stood.",
+      "when": "2026-12-19T01:19:04Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/f63489d8af708d47a52fec95ae16b4b1ea5eb0f4",
+      "project": "iamsandakelum/ravana",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-19T18:52:02+00:00"
+    },
+    {
+      "id": "f7287235067214c8a097",
+      "source": "GitHub commit",
+      "title": "RAVANA_FREEZE_SCALE holds the time scale the game sets only as two of its states start and end, where it held the one beside it, which the game sets every frame: in a 40-second hold it was written over 641 times and the game's clock still moved 4 to 9 ms a second. The timer update's read of the new scale and one of the game's writes of it are checked first. ",
+      "when": "2026-12-19T00:52:07Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/a213452d65f3894f688a2a96e48f944572950339",
+      "project": "iamsandakelum/ravana",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-19T18:52:02+00:00"
+    },
+    {
+      "id": "f1f3bd6fbf8d2b086906",
+      "source": "GitHub commit",
+      "title": "RAVANA_FREEZE_SCALE holds the world for RAVANA_FREEZE by the game's own time scale instead of its pause: one of the seven scales the timer update takes the least of each frame as the step of the game's clock is held at the value given, 0 to 1, and given back after the window, so at 0 nothing moves while every pass of play is drawn, the sun's shadow cascades ",
+      "when": "2026-12-18T23:10:37Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/99d881b5d7ef57494e5f30e3c0cfbc53ab1c3298",
+      "project": "iamsandakelum/ravana",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-19T18:52:02+00:00"
+    },
+    {
+      "id": "5735b21b38575cce70e4",
+      "source": "GitHub commit",
+      "title": "A kept frame's calls list tells each barrier call of the game's with the scopes passed to the card, each wait for earlier work, and each cache action, which records nothing with the game's scopes; and the calls RAVANA_CAPTURE_AT watches keep only the textures RAVANA_CAPTURE_ONLY names where it names any, so the outputs of a few passes can be followed call by",
+      "when": "2026-12-18T22:14:08Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/ef8e4651ff33e1fd6572e1c430743630badad45c",
+      "project": "iamsandakelum/ravana",
+      "category": "图形",
+      "note": "",
+      "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+      "first_seen": "2026-12-19T18:52:02+00:00"
+    },
+    {
+      "id": "1627fbb2b53bc786af7f",
+      "source": "GitHub commit",
+      "title": "RAVANA_CAPTURE_ONLY takes shapes too, f<format>-<width>x<height>, keeping every texture of that format and size, as the title addresses of a pass's textures differ from run to run. FLAGS.md: its row says so. Tests: addresses and shapes read, the rest left out; capture tests 11 passed.",
+      "when": "2026-12-18T20:58:15Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/b350b62cc37401837f360bd99f1a26f4e2afcd2e",
+      "project": "iamsandakelum/ravana",
+      "category": "图形",
+      "note": "",
+      "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+      "first_seen": "2026-12-19T18:52:02+00:00"
+    },
+    {
+      "id": "6a3ecb4261b40eca3af7",
+      "source": "GitHub commit",
+      "title": "Kept frames name each texture they keep by its title address, in the calls list's first-write lines and in the file names, so one texture is found again in every frame whatever order the lists first write in; with RAVANA_CAPTURE_ONLY naming title addresses, a kept frame keeps only those textures, as PNG files and their raw bytes in .bin files, and no calls l",
+      "when": "2026-12-18T20:27:43Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/ee2d6bbc49885f895c9a138f993b6b59b06de990",
+      "project": "iamsandakelum/ravana",
+      "category": "图形",
+      "note": "",
+      "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+      "first_seen": "2026-12-19T18:52:02+00:00"
+    },
+    {
+      "id": "c4b401079ae7a232bf7e",
+      "source": "GitHub commit",
+      "title": "Brings in RAVANA_FREEZE from world-freeze (c637e09e, e28ddafa): a diagnostic that holds the whole world still for a window, the game's own pause asked as its scripts ask it, after the timer's code is checked byte for byte, while frames keep being drawn and the upscaler's jitter goes on, so a burst shows what changes when nothing moves.",
+      "when": "2026-12-18T19:33:06Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/c9ddf992059c19a860d7a0d4d84cab306db0eabd",
+      "project": "iamsandakelum/ravana",
+      "category": "稳定性",
+      "note": "",
+      "analysis": "涉及运行稳定性；需要核对持续时长及是否发生崩溃。",
+      "first_seen": "2026-12-19T18:52:02+00:00"
+    },
+    {
+      "id": "8d73e2f7dfbb3ef64dd0",
+      "source": "GitHub commit",
+      "title": "FLAGS.md: RAVANA_FREEZE's row says what a frozen run of the market-street save showed: the game's clock, its frames and the time of day stood for the 24 seconds asked while the loop drew 32 to 34 frames a second, the upscaler's jitter kept its full spread and the streamed memory went on, so the burst showed the drawing's own changes alone; it asks for the pa",
+      "when": "2026-12-18T19:15:37Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/e28ddafa3751d71e3befe3933e391d561f9ca591",
+      "project": "iamsandakelum/ravana",
+      "category": "稳定性",
+      "note": "",
+      "analysis": "涉及运行稳定性；需要核对持续时长及是否发生崩溃。",
+      "first_seen": "2026-12-19T18:52:02+00:00"
+    },
+    {
+      "id": "1ee38bcc05e28105d1c9",
+      "source": "GitHub commit",
+      "title": "Brings in the flicker tool's map from flicker-map (627d1227): ravana-bench flicker --map writes flicker-map.png into each burst folder, red where a pixel spreads over the burst.",
+      "when": "2026-12-18T19:10:03Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/d4e05fc500ffea6a28921583e0064ddfcc8df76f",
+      "project": "iamsandakelum/ravana",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-19T18:52:02+00:00"
+    },
+    {
+      "id": "cd5b443a699649c7cd9b",
+      "source": "GitHub commit",
+      "title": "Each of the game's threads hands its binds and writes to the views' own thread through a ring only it writes and only that thread reads (RAVANA_VIEWS_APART_RING, on unless 0), with no lock and no fence, where every hand took its queue's lock, whose line the views' thread took back at every look of its 200 microseconds of looking, and then a full fence before",
+      "when": "2026-12-18T19:06:41Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/9999022d078aff4776abfb221e29522cfa162a23",
+      "project": "iamsandakelum/ravana",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-19T18:52:02+00:00"
+    },
+    {
+      "id": "08328969536aabce0b1b",
+      "source": "GitHub commit",
+      "title": "RAVANA_FREEZE=seconds,length holds the whole world still for that many seconds from that many seconds after the game opens its input, its frames still drawn, so a burst kept with RAVANA_CAPTURE_BURST and measured with ravana-bench flicker shows what flashes with nothing moving. Ravana writes the two request bytes the game's own pause function at 0x2226A50 wr",
+      "when": "2026-12-18T19:05:59Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/c637e09ebc0b366971f2e6811e69df9b9ea33f41",
+      "project": "iamsandakelum/ravana",
+      "category": "玩法",
+      "note": "",
+      "analysis": "涉及交互或任务；需要可重复的实机证据。",
+      "first_seen": "2026-12-19T18:52:02+00:00"
+    },
+    {
+      "id": "bc2c75b22d2bbd9f9ff8",
+      "source": "GitHub commit",
+      "title": "The registry of the game's shader-visible descriptor heaps is kept whole in 16 shards, each behind a lock on lines of memory of its own (RAVANA_HEAP_REGISTRY_SHARDED, on unless 0): a thread reads only the shard it was given in turn at its first look, and a heap made or let go changes every shard one after another, each held for writing, so once a heap is out",
+      "when": "2026-12-18T18:56:10Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/85572445a206c69caf7136c49bcb2a6ee1a43206",
+      "project": "iamsandakelum/ravana",
+      "category": "稳定性",
+      "note": "",
+      "analysis": "涉及运行稳定性；需要核对持续时长及是否发生崩溃。",
+      "first_seen": "2026-12-19T18:52:02+00:00"
+    },
+    {
+      "id": "10ad5f885c3754890bdb",
+      "source": "GitHub commit",
+      "title": "A placed view's pattern takes its place among those its thread holds from a hash of its words eight bytes at a time in four lanes that do not wait on one another (RAVANA_PATTERNS_HASH_WIDE, on unless 0), where one word after another took a chain of 30 multiplies, each waiting on the last. In the in-game profile of the busy streets on release-b4fe2bf9 descrip",
+      "when": "2026-12-18T18:46:14Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/b14062c737671a6fae61b7aa1aa9ed3c929b5e2b",
+      "project": "iamsandakelum/ravana",
+      "category": "性能",
+      "note": "",
+      "analysis": "涉及速度变化；需要核对游戏内 FPS、硬件及统计口径。",
+      "first_seen": "2026-12-19T18:52:02+00:00"
+    },
+    {
+      "id": "fdf2232b5488c6ccf21b",
+      "source": "GitHub commit",
+      "title": "The heap hooks read the game's bytes, words and pointers with one guarded load each (RAVANA_SAFE_LOADS, on unless 0), where every such read was ravana_safe_copy, a rep movsb that costs more to start than to move one to eight bytes. In the in-game profile of the busy streets on release-b4fe2bf9 the copies under heap::material_binding and its instances, a doze",
+      "when": "2026-12-18T18:42:05Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/36b8d8884997c3b2327bfdc44208e16410e7fa45",
+      "project": "iamsandakelum/ravana",
+      "category": "性能",
+      "note": "",
+      "analysis": "涉及速度变化；需要核对游戏内 FPS、硬件及统计口径。",
+      "first_seen": "2026-12-19T18:52:02+00:00"
+    },
+    {
+      "id": "ed49b8c51285a2dac588",
+      "source": "GitHub commit",
+      "title": "The game's announcements of at most 4 KiB of its fed graphics heap go on the announcing thread's own lane (RAVANA_FEED_LANES, on unless 0), where every announcement took the feed's lock to cut its copies. In the in-game profile of the busy streets on release-b4fe2bf9 the game's threads waited on that lock and woke one another for 7.5% of their time inside Ra",
+      "when": "2026-12-18T18:29:39Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/8166e5205cb3a86b3bbbf0303a2f8b83f9127767",
+      "project": "iamsandakelum/ravana",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-19T18:52:02+00:00"
+    },
+    {
+      "id": "d1b044d72ec58b6f0aa0",
+      "source": "GitHub commit",
+      "title": "ravana-bench flicker --map writes each burst folder's flicker-map.png: its first picture dimmed to a third of its grey, red where a pixel spreads over the burst, 12 levels of red a level of spread, so where a burst flashes shows; with --area the map covers the area. Test: a burst whose one column flashes by 100 levels maps red there and grey where it holds s",
+      "when": "2026-12-18T18:11:27Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/627d12273ed66fe39cafee01e03b4ec1dac96a35",
+      "project": "iamsandakelum/ravana",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-19T18:52:02+00:00"
+    },
+    {
       "id": "a25773e9618df0ae59f1",
       "source": "GitHub commit",
       "title": "chore: remove scratch test artifacts",
@@ -12284,6 +12560,162 @@
       "note": "",
       "analysis": "涉及速度变化；需要核对游戏内 FPS、硬件及统计口径。",
       "first_seen": "2026-12-19T14:39:57+00:00"
+    },
+    {
+      "id": "44e820bb88c13d86bd08",
+      "source": "GitHub commit",
+      "title": "FLAGS.md: RAVANA_CARD_WAIT_LIMIT's row tells the line a wait standing 5 seconds now gives, what every wait on the card and the threads it waits on stand at, in shorter sentences; RAVANA_STACKS's names ravana-bench stacks, which names Ravana's frames in those stacks from the PDB of the build that ran.",
+      "when": "2026-12-18T15:26:35Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/b4fe2bf99609e5753ee8de9dc2de6315366f3a93",
+      "project": "iamsandakelum/ravana",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-19T18:52:02+00:00"
+    },
+    {
+      "id": "16d756aef478d991058b",
+      "source": "GitHub commit",
+      "title": "A wait of Ravana's for the card that stands 5 seconds also tells, at most once a minute, what every wait on the card and the threads it waits on stand at (RAVANA_CARD_WAIT_LIMIT): the submit fences, with the value the card set each to, the highest signalled and numbered and the submission lock; each wait standing by thread and value, those whose signal is no",
+      "when": "2026-12-18T15:25:41Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/a7c97eee9e35a4aa6fcfd4ef4e363b10a6a6c7e6",
+      "project": "iamsandakelum/ravana",
+      "category": "稳定性",
+      "note": "",
+      "analysis": "涉及运行稳定性；需要核对持续时长及是否发生崩溃。",
+      "first_seen": "2026-12-19T18:52:02+00:00"
+    },
+    {
+      "id": "1177f27dd297b12159c1",
+      "source": "GitHub commit",
+      "title": "Past the releasing thread's bound a caller never waits for the card (RAVANA_RELEASE_NEVER_WAITS, on unless 0): it drops its own at once where the card has run the submission it waits for, else hands it to the thread all the same and raises the thread to normal priority, which sets itself below normal again once less than the bound waits. Two of 33 test runs ",
+      "when": "2026-12-18T15:19:44Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/d6e0e2202094b38fb70845fc1b66073c48c15143",
+      "project": "iamsandakelum/ravana",
+      "category": "玩法",
+      "note": "",
+      "analysis": "涉及交互或任务；需要可重复的实机证据。",
+      "first_seen": "2026-12-19T18:52:02+00:00"
+    },
+    {
+      "id": "07bbf6b0bd033ba548e0",
+      "source": "GitHub commit",
+      "title": "ravana-bench stacks <log> --pdb <file> [--threads <names>] [--all] names the runtime library's frames in the thread stacks a log gave (RAVANA_STALL_STACKS, RAVANA_STACKS) from the PDB of the build that ran, loaded alone, so neither the library nor the ravana.exe it was built into is needed: each frame's function with the functions inlined at that place befor",
+      "when": "2026-12-18T15:17:56Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/e8b21051e93e7fa33f68c60cabaa54b72406093c",
+      "project": "iamsandakelum/ravana",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-19T18:52:02+00:00"
+    },
+    {
+      "id": "0ce2e80ad444ce314530",
+      "source": "GitHub commit",
+      "title": "Brings in the README performance figures from main (fe4b4986): the city at a median of about 26 fps from a two-hour session with 0.9.0-beta1, about 11 GB of RAM.",
+      "when": "2026-12-18T14:12:48Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/08987e2672ab42b9a93f38c02b488481333a399e",
+      "project": "iamsandakelum/ravana",
+      "category": "性能",
+      "note": "",
+      "analysis": "涉及速度变化；需要核对游戏内 FPS、硬件及统计口径。",
+      "first_seen": "2026-12-19T18:52:02+00:00"
+    },
+    {
+      "id": "72523d72d621d97fd142",
+      "source": "GitHub commit",
+      "title": "The game's table fills and binds are counted on each of its threads and added to the line's totals 64 at a time (RAVANA_FILL_COUNTS_HELD, on unless 0), the line's speaker asked for only where a look finds none: every fill (descriptor::fills::filled, from the graphics and compute filling hooks), every bind taking or missing its note (noted) and every table to",
+      "when": "2026-12-18T14:09:17Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/8cdbb6323c30aac436ef0aaae1cbac48b29220f4",
+      "project": "iamsandakelum/ravana",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-19T18:52:02+00:00"
+    },
+    {
+      "id": "1925852e341d26346343",
+      "source": "GitHub commit",
+      "title": "A thread applying the game's list calls that finds no list in line looks for one for 30 microseconds before it sleeps (RAVANA_THIN_SPIN_US, 0 to 500, 0 sleeping at once), at most two threads at once, so a list the game hands over meanwhile goes to it with no wake. Every hand-over of a list not being applied woke a thread with notify_one, a WakeByAddressSingl",
+      "when": "2026-12-18T14:02:58Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/5c72fd7bad38926230edd4bcb5ac58912e10ee04",
+      "project": "iamsandakelum/ravana",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-19T18:52:02+00:00"
+    },
+    {
+      "id": "14fbe14ea5dcaed91895",
+      "source": "GitHub commit",
+      "title": "A list call setting 16 root constants or fewer keeps them among its own words written down (RAVANA_THIN_WORDS_IN_PLACE, on unless 0), in a size of 4 or of 16, where write_copied copied them into a vector of their own: an allocation on the game's thread at every SetGraphicsRoot32BitConstants and SetComputeRoot32BitConstants and a free on the list thread that ",
+      "when": "2026-12-18T14:00:10Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/84069417f7a673f356255813516e6e8ff43a7d95",
+      "project": "iamsandakelum/ravana",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-19T18:52:02+00:00"
+    },
+    {
+      "id": "c93ab72ff47896e5cbc6",
+      "source": "GitHub commit",
+      "title": "The helpers and the landing helpers are counted once, as they start: memory::wide::helpers() passed count() to the OnceLock's start as an argument, so every hand-over to a helper asked Windows for the logical processors again (std::thread::available_parallelism) before finding the helpers already made, and landers() did the same. The in-game profile of the b",
+      "when": "2026-12-18T13:48:32Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/a5355a5bd6b122d2cd16a9796c97648f82b369dd",
+      "project": "iamsandakelum/ravana",
+      "category": "玩法",
+      "note": "",
+      "analysis": "涉及交互或任务；需要可重复的实机证据。",
+      "first_seen": "2026-12-19T18:52:02+00:00"
+    },
+    {
+      "id": "e6c6fd52b69c42f3a1ff",
+      "source": "GitHub commit",
+      "title": "The descriptor copies' line times one copy in 16 on each thread, its time standing for 16 (RAVANA_COPY_TIMES_SAMPLED, on unless 0), where every CopyDescriptorsSimple read the clock twice for it: in the in-game profile of the busy streets Instant::now and elapsed under descriptor::copy::simple took 0.93% of the game's threads' time inside Ravana, more than th",
+      "when": "2026-12-18T13:46:04Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/4acc0c6e83580a2702a62fa7c463e82578fdf779",
+      "project": "iamsandakelum/ravana",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-19T18:52:02+00:00"
+    },
+    {
+      "id": "4908f501527bc547f4f8",
+      "source": "GitHub commit",
+      "title": "A pipeline keeps what the game's binds of it ask (RAVANA_PIPELINE_FACTS_KEPT, on unless 0): whether a stage of it is a bake shader is worked out once as it is made, where every SetPipelineState compared each stage's short hash with the nine bake shaders' (draw::bake::bakes_with, called from list::thin::pipeline_set, 1.6% of the game's threads' time inside Ra",
+      "when": "2026-12-18T13:43:19Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/bdfad3090bf24c14428ea56f325790359785afa7",
+      "project": "iamsandakelum/ravana",
+      "category": "图形",
+      "note": "",
+      "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+      "first_seen": "2026-12-19T18:52:02+00:00"
+    },
+    {
+      "id": "6c5ce9a01558bdcfcac1",
+      "source": "GitHub commit",
+      "title": "A list's first call after a hand-over or a reset takes a chunk with room for a whole chunk of calls (RAVANA_THIN_ROOM, on unless 0): a reset left the list's chunk with no room and a hand-over left it whatever spare the pool had, none when the pool was dry, and the game's thread grew it a step at a time, entries and words both, a reallocation and a copy at ev",
+      "when": "2026-12-18T13:35:46Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/e55a684b8ec8f555826bdddb7e363bbb340200af",
+      "project": "iamsandakelum/ravana",
+      "category": "玩法",
+      "note": "",
+      "analysis": "涉及交互或任务；需要可重复的实机证据。",
+      "first_seen": "2026-12-19T18:52:02+00:00"
+    },
+    {
+      "id": "4f604cebfeaa7a894ff0",
+      "source": "GitHub commit",
+      "title": "The README's performance figures come from a two-hour session with 0.9.0-beta1: 97 minutes of play, mostly in the city, with the Series S profile, DLSS Performance, hardware ray tracing and a 60 fps cap, menus and loading screens left out. Light scenes ran at about 36 fps, the city at a median of 26 and the busiest tenth at about 19; 29% of the time at 30 fp",
+      "when": "2026-12-18T13:24:16Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/fe4b49860dd7430b4ff3e1475e561253c8209aee",
+      "project": "iamsandakelum/ravana",
+      "category": "性能",
+      "note": "",
+      "analysis": "涉及速度变化；需要核对游戏内 FPS、硬件及统计口径。",
+      "first_seen": "2026-12-19T18:52:02+00:00"
     },
     {
       "id": "5315fdad1ba30c5dff49",
@@ -127330,27 +127762,27 @@
   "health": {
     "PortWatch": {
       "status": "ok",
-      "checked": "2026-12-19T14:39:57+00:00",
-      "upstream": "2026-12-19T12:17:29.590Z",
+      "checked": "2026-12-19T18:52:02+00:00",
+      "upstream": "2026-12-19T18:17:26.785Z",
       "count": 74
     },
     "PC Race": {
       "status": "ok",
-      "checked": "2026-12-19T14:39:57+00:00",
+      "checked": "2026-12-19T18:52:02+00:00",
       "upstream": "checked 00:17 UTC on 28 Nov",
       "count": 55
     },
     "GitHub": {
       "status": "partial",
-      "checked": "2026-12-19T14:39:57+00:00",
-      "count": 14,
-      "errors": 1,
+      "checked": "2026-12-19T18:52:02+00:00",
+      "count": 7,
+      "errors": 8,
       "scheduled": 15
     },
     "Discovery": {
       "status": "ok",
-      "checked": "2026-12-19T14:39:57+00:00",
-      "count": 80
+      "checked": "2026-12-19T18:52:02+00:00",
+      "count": 79
     }
   },
   "history": [
@@ -128457,6 +128889,22 @@
       "source_ok": 3,
       "leader_strict": 53,
       "ledger_count": 11494
+    },
+    {
+      "at": "2026-12-19T18:52:02+00:00",
+      "projects": 107,
+      "stages": [
+        0,
+        0,
+        1,
+        2,
+        15,
+        41,
+        1
+      ],
+      "source_ok": 3,
+      "leader_strict": 53,
+      "ledger_count": 11540
     }
   ],
   "candidates": [
@@ -128464,40 +128912,40 @@
       "name": "GTA6-PC-Port-Archive",
       "repo": "Guernica4u/GTA6-PC-Port-Archive",
       "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive",
-      "updated": "2026-12-19T14:11:54Z",
+      "updated": "2026-12-19T17:11:37Z",
       "description": "An archive of information about the Greater Toronto Area ",
       "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "status": "candidate"
     },
     {
       "name": "GTA6_PCPORT_INFO",
       "repo": "JoseArranzSanchez/GTA6_PCPORT_INFO",
       "url": "https://github.com/JoseArranzSanchez/GTA6_PCPORT_INFO",
-      "updated": "2026-12-19T11:52:21Z",
+      "updated": "2026-12-19T16:45:15Z",
       "description": "Research notes on the GTA VI Xbox → PC compatibility problem. No game files, no keys, no circumvention",
       "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "status": "candidate"
     },
     {
       "name": "project-leonida-gta-vi-port",
       "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
       "url": "https://github.com/aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
-      "updated": "2026-12-19T13:56:59Z",
+      "updated": "2026-12-19T18:13:26Z",
       "description": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC",
       "first_seen": "2026-11-26T23:57:14+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "status": "candidate"
     },
     {
       "name": "repoball",
       "repo": "Misjre/repoball",
       "url": "https://github.com/Misjre/repoball",
-      "updated": "2026-12-19T14:28:31Z",
+      "updated": "2026-12-19T18:43:15Z",
       "description": "GTA VI PC recompilation, translation layer & console emulator GitHub fork-lineage index",
       "first_seen": "2026-11-27T18:08:54+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "status": "candidate"
     },
     {
@@ -128507,7 +128955,7 @@
       "updated": "2026-12-19T12:25:36Z",
       "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
       "first_seen": "2026-11-27T18:08:54+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "status": "candidate"
     },
     {
@@ -128517,7 +128965,7 @@
       "updated": "2026-12-19T04:58:33Z",
       "description": "Find existing work before reversing your own: a cross-platform map of game decompilations, app reimplementations, firmware and analysis tools.",
       "first_seen": "2026-11-30T12:14:38+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "status": "candidate"
     },
     {
@@ -128527,7 +128975,7 @@
       "updated": "2026-12-19T13:04:06Z",
       "description": "",
       "first_seen": "2026-11-26T15:24:37+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "status": "candidate"
     },
     {
@@ -128537,17 +128985,17 @@
       "updated": "2026-12-19T11:05:34Z",
       "description": "Repo is mostly for myself to have a somewhat sorted list of all my starred repos",
       "first_seen": "2026-11-25T19:08:31+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "status": "candidate"
     },
     {
       "name": "portwatch-vi",
       "repo": "hubby121/portwatch-vi",
       "url": "https://github.com/hubby121/portwatch-vi",
-      "updated": "2026-12-19T11:59:47Z",
+      "updated": "2026-12-19T17:01:22Z",
       "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
       "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "status": "candidate"
     },
     {
@@ -128557,27 +129005,27 @@
       "updated": "2026-12-19T11:33:36Z",
       "description": "Open-source status archive for Project Leonida (GTA VI static recompilation): GPLv3 fork commits, malware IOCs, and local build dependencies. Cross-referenced with gtaleonida.net.",
       "first_seen": "2026-11-25T14:34:22+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "status": "candidate"
     },
     {
       "name": "gta6-pc-tracker",
       "repo": "NUXX-G/gta6-pc-tracker",
       "url": "https://github.com/NUXX-G/gta6-pc-tracker",
-      "updated": "2026-12-19T14:04:09Z",
+      "updated": "2026-12-19T18:17:44Z",
       "description": "Live status of unofficial GTA VI PC port projects / Estado de los ports no oficiales de GTA VI en PC",
       "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "status": "candidate"
     },
     {
       "name": "buildtracker-vi",
       "repo": "LazyMorgan/buildtracker-vi",
       "url": "https://github.com/LazyMorgan/buildtracker-vi",
-      "updated": "2026-12-19T13:03:35Z",
+      "updated": "2026-12-19T15:48:49Z",
       "description": "Build Tracker VI Open Code",
       "first_seen": "2026-12-05T09:07:22+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "status": "candidate"
     },
     {
@@ -128587,7 +129035,667 @@
       "updated": "2026-12-19T10:08:59Z",
       "description": "A curated list of my GitHub stars.",
       "first_seen": "2026-11-27T18:08:54+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "awesome-toolbox",
+      "repo": "chunma-san/awesome-toolbox",
+      "url": "https://github.com/chunma-san/awesome-toolbox",
+      "updated": "2026-12-19T17:40:13Z",
+      "description": "A categorized collection of apps, self-hosted services, developer tools and gaming utilities, with a searchable web catalog.",
+      "first_seen": "2026-11-25T04:13:24+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "portwatch-vi",
+      "repo": "Kilo-666/portwatch-vi",
+      "url": "https://github.com/Kilo-666/portwatch-vi",
+      "updated": "2026-12-19T15:01:29Z",
+      "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+      "first_seen": "2026-12-08T15:43:05+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "AITreasureBox",
+      "repo": "superiorlu/AITreasureBox",
+      "url": "https://github.com/superiorlu/AITreasureBox",
+      "updated": "2026-12-19T18:28:10Z",
+      "description": "🤖 Automatically collected AI repos, tools, websites, papers & tutorials. 实用AI百宝箱 💎",
+      "first_seen": "2026-11-25T04:13:24+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "awesome-game-security",
+      "repo": "gmh5225/awesome-game-security",
+      "url": "https://github.com/gmh5225/awesome-game-security",
+      "updated": "2026-12-19T18:47:29Z",
+      "description": "awesome game security [Welcome to PR]",
+      "first_seen": "2026-12-09T13:32:35+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-pc-tracker",
+      "repo": "lzxnbnb666/gta6-pc-tracker",
+      "url": "https://github.com/lzxnbnb666/gta6-pc-tracker",
+      "updated": "2026-12-19T15:07:20Z",
+      "description": "PortWatch VI: does GTA VI run on PC yet? A tracker of community recompilation and emulation efforts.",
+      "first_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "awesome-stars",
+      "repo": "Soebb/awesome-stars",
+      "url": "https://github.com/Soebb/awesome-stars",
+      "updated": "2026-12-19T03:52:30Z",
+      "description": "My favorite list of github repositories (mostly python)",
+      "first_seen": "2026-11-27T08:03:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "vicerpf",
+      "repo": "0x000NULL/vicerpf",
+      "url": "https://github.com/0x000NULL/vicerpf",
+      "updated": "2026-12-19T16:21:42Z",
+      "description": "vicerpf: OpenIV-style desktop app and toolkit for GTA VI (GTA 6) RPF9 archives. Browse, preview, search and replace files, then build and install mods. Also a CLI, TUI, Rust crate, Python module and MCP server.",
+      "first_seen": "2026-12-13T23:21:02+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "my-awesome-stars",
+      "repo": "ang3lo-azevedo/my-awesome-stars",
+      "url": "https://github.com/ang3lo-azevedo/my-awesome-stars",
+      "updated": "2026-12-19T05:40:22Z",
+      "description": " A curated list of my GitHub stars! ",
+      "first_seen": "2026-11-28T09:22:17+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-120fps-nobelen",
+      "repo": "sonofhouse7-lab/gta6-120fps-nobelen",
+      "url": "https://github.com/sonofhouse7-lab/gta6-120fps-nobelen",
+      "updated": "2026-12-19T16:41:17Z",
+      "description": "Configurable frame-rate targeting and render tuning for GTA6 — built for 120 FPS profiles.",
+      "first_seen": "2026-11-27T18:08:54+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-sadavenps5-gta-6",
+      "repo": "twalamin010-png/gta6-sadavenps5-gta-6",
+      "url": "https://github.com/twalamin010-png/gta6-sadavenps5-gta-6",
+      "updated": "2026-12-19T16:40:56Z",
+      "description": "Runtime tooling for GTA6-sadavenPS5-GTA-6, focused on structured feature implementation.",
+      "first_seen": "2026-11-27T18:08:54+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "awesome-github",
+      "repo": "AnEntrypoint/awesome-github",
+      "url": "https://github.com/AnEntrypoint/awesome-github",
+      "updated": "2026-12-19T17:06:30Z",
+      "description": "awesome projects on github",
+      "first_seen": "2026-11-25T04:13:24+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "awesome-stars",
+      "repo": "fscorrupt/awesome-stars",
+      "url": "https://github.com/fscorrupt/awesome-stars",
+      "updated": "2026-12-19T05:33:17Z",
+      "description": "My starred Repos",
+      "first_seen": "2026-12-16T14:57:55+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "toeeshchaudhary",
+      "repo": "toeeshchaudhary/toeeshchaudhary",
+      "url": "https://github.com/toeeshchaudhary/toeeshchaudhary",
+      "updated": "2026-12-19T10:11:10Z",
+      "description": "",
+      "first_seen": "2026-11-25T19:08:31+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "vicehook",
+      "repo": "0x000NULL/vicehook",
+      "url": "https://github.com/0x000NULL/vicehook",
+      "updated": "2026-12-19T18:45:28Z",
+      "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native console, call tracer, spawning SDK.",
+      "first_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "ControlTogether",
+      "repo": "Crypto90/ControlTogether",
+      "url": "https://github.com/Crypto90/ControlTogether",
+      "updated": "2026-12-19T17:21:36Z",
+      "description": "Play your games together, from anywhere. Share your PS5 or PS4, a game on your computer, or your Xbox: friends join with a link, in the app or a web browser, and play along with their own controllers. Voice chat, webcams, OBS overlay and Twitch streaming built in. Windows, macOS, Linux.",
+      "first_seen": "2026-11-28T01:27:23+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-vicebase",
+      "repo": "jeffreyjk1991/gta6-vicebase",
+      "url": "https://github.com/jeffreyjk1991/gta6-vicebase",
+      "updated": "2026-12-19T13:29:33Z",
+      "description": "",
+      "first_seen": "2026-11-29T03:38:53+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "SomethingTracker",
+      "repo": "mertozkalp/SomethingTracker",
+      "url": "https://github.com/mertozkalp/SomethingTracker",
+      "updated": "2026-12-19T07:58:01Z",
+      "description": "",
+      "first_seen": "2026-11-25T14:34:22+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "stelle",
+      "repo": "MntMrc/stelle",
+      "url": "https://github.com/MntMrc/stelle",
+      "updated": "2026-12-19T09:24:14Z",
+      "description": "awsome star",
+      "first_seen": "2026-12-03T18:00:45+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "VISE",
+      "repo": "letilav0/VISE",
+      "url": "https://github.com/letilav0/VISE",
+      "updated": "2026-12-19T18:46:11Z",
+      "description": "VI Script Extender: open C/C++ (.asi) and Luau modding framework for GTA VI",
+      "first_seen": "2026-12-05T17:56:46+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "fe3h-recomp",
+      "repo": "onerag90/fe3h-recomp",
+      "url": "https://github.com/onerag90/fe3h-recomp",
+      "updated": "2026-12-19T12:32:10Z",
+      "description": "Mirror. Issues, releases and downloads available at the link below. ",
+      "first_seen": "2026-12-09T13:32:35+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta-6-pc-port-launcher",
+      "repo": "LiquidSnailString/gta-6-pc-port-launcher",
+      "url": "https://github.com/LiquidSnailString/gta-6-pc-port-launcher",
+      "updated": "2026-12-19T18:24:23Z",
+      "description": "GTA 6 PC Port Launcher 2026 — open-source launcher, mod manager, save sync, settings editor. 60+ FPS on RX 580 / GTX 1060. Windows + Linux. MIT. Updated 19 December 2026.",
+      "first_seen": "2026-12-18T20:00:23+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "stars-list",
+      "repo": "shan-hee/stars-list",
+      "url": "https://github.com/shan-hee/stars-list",
+      "updated": "2026-12-19T03:59:56Z",
+      "description": "",
+      "first_seen": "2026-11-25T14:34:22+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "dsh-plugin",
+      "repo": "lingda-ai/dsh-plugin",
+      "url": "https://github.com/lingda-ai/dsh-plugin",
+      "updated": "2026-12-19T16:18:05Z",
+      "description": "",
+      "first_seen": "2026-11-27T18:08:54+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "my-ps5-payloads",
+      "repo": "tanushshukla/my-ps5-payloads",
+      "url": "https://github.com/tanushshukla/my-ps5-payloads",
+      "updated": "2026-12-19T18:36:30Z",
+      "description": "",
+      "first_seen": "2026-12-18T08:52:01+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta-6-turkce-yama",
+      "repo": "vicdum/gta-6-turkce-yama",
+      "url": "https://github.com/vicdum/gta-6-turkce-yama",
+      "updated": "2026-12-19T12:43:08Z",
+      "description": "GTA 6 Türkçe Yama (%100 Tamamlandı) — Grand Theft Auto VI ücretsiz, açık kaynaklı, sansürsüz Türkçe altyazı ve menü yaması · 450.175 benzersiz çeviri (PortWatch, VODKA, LARP, VIctory, ViceHook uyumlu, RPF/EXE bozmadan)",
+      "first_seen": "2026-12-16T03:50:06+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "dashboard-videos",
+      "repo": "ar4ft/dashboard-videos",
+      "url": "https://github.com/ar4ft/dashboard-videos",
+      "updated": "2026-12-19T15:20:47Z",
+      "description": "Video News MP4s for ar4ft/personal-dashboard, served via jsDelivr. Managed by video/make.py --host jsdelivr.",
+      "first_seen": "2026-11-26T15:24:37+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-ro",
+      "repo": "cipriansimion2584-cmyk/gta6-ro",
+      "url": "https://github.com/cipriansimion2584-cmyk/gta6-ro",
+      "updated": "2026-12-19T18:40:52Z",
+      "description": "GTA VI (PC) - Traducere offline in limba romana (VODKA, VODKA-RDNA, VIctory-Bogdy, LarpCity & MiniXS)",
+      "first_seen": "2026-12-16T03:50:06+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "dsh-plugin-market",
+      "repo": "losebird/dsh-plugin-market",
+      "url": "https://github.com/losebird/dsh-plugin-market",
+      "updated": "2026-12-19T13:14:28Z",
+      "description": "DeepSeek Harness plugins market｜DSH 插件市场",
+      "first_seen": "2026-12-12T03:30:08+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-saves",
+      "repo": "sizzlins/gta6-saves",
+      "url": "https://github.com/sizzlins/gta6-saves",
+      "updated": "2026-12-19T13:05:01Z",
+      "description": "Private GTA 6 (Xbox Series / LarpCity 7952987A) save backups",
+      "first_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "ocaso",
+      "repo": "Elgeryy1/ocaso",
+      "url": "https://github.com/Elgeryy1/ocaso",
+      "updated": "2026-12-19T18:02:16Z",
+      "description": "Easy launcher for GTA VI PC ports (LarpCity, VODKA, Darner, ReVIctory): one-click setup, a mod store, bring your Xbox/PS5 save, guided co-op. English and Spanish.",
+      "first_seen": "2026-12-11T10:15:48+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-ios-port",
+      "repo": "Dgiego38/gta6-ios-port",
+      "url": "https://github.com/Dgiego38/gta6-ios-port",
+      "updated": "2026-12-19T17:39:49Z",
+      "description": "",
+      "first_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "Archivist-Atlas",
+      "repo": "Archivist-Atlas/Archivist-Atlas",
+      "url": "https://github.com/Archivist-Atlas/Archivist-Atlas",
+      "updated": "2026-12-19T12:32:07Z",
+      "description": "Ma présentation",
+      "first_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "aly-abbas11",
+      "repo": "aly-abbas11/aly-abbas11",
+      "url": "https://github.com/aly-abbas11/aly-abbas11",
+      "updated": "2026-12-19T11:45:31Z",
+      "description": "",
+      "first_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "astraxo-gta6-save-editor",
+      "repo": "jazzbuzz/astraxo-gta6-save-editor",
+      "url": "https://github.com/jazzbuzz/astraxo-gta6-save-editor",
+      "updated": "2026-12-19T17:57:13Z",
+      "description": "Astra XO: GTA VI save editor for PS5. No jailbreak. Money, weapons, cars, clothing, unlocks and Save Swap, with backup and restore.",
+      "first_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-larp-mainline",
+      "repo": "phoenixclyde/gta6-larp-mainline",
+      "url": "https://github.com/phoenixclyde/gta6-larp-mainline",
+      "updated": "2026-12-19T18:29:29Z",
+      "description": "GTA6 (Xbox Series) runtime mainline: larpcity/larp latest main + AMD native-Windows defaults + LARP_WINDOW_AT; tracks VODKA / vodka-rdna / tequila / BedLarp backports. GPL-3.0; no game files.",
+      "first_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "LarpX",
+      "repo": "sunsetcomp/LarpX",
+      "url": "https://github.com/sunsetcomp/LarpX",
+      "updated": "2026-12-19T18:50:42Z",
+      "description": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and auto-updates. Please subscribe to our Fluxer community: https://fluxer.gg/lwgea7Sl",
+      "first_seen": "2026-12-16T14:57:55+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "GTA-6-Custom-Radio-Station",
+      "repo": "kunaiss/GTA-6-Custom-Radio-Station",
+      "url": "https://github.com/kunaiss/GTA-6-Custom-Radio-Station",
+      "updated": "2026-12-19T13:47:27Z",
+      "description": "Custom radio station mod that lets you upload your own music, you can play, pause, go to next song and the previous song, adjust the volume, name your station whatever you want and more!",
+      "first_seen": "2026-12-09T01:28:05+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "public-apis",
+      "repo": "marcelscruz/public-apis",
+      "url": "https://github.com/marcelscruz/public-apis",
+      "updated": "2026-12-19T15:29:47Z",
+      "description": "A collaborative list of public APIs for developers",
+      "first_seen": "2026-12-12T18:51:44+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "Compiler",
+      "repo": "ClockworkBlack/Compiler",
+      "url": "https://github.com/ClockworkBlack/Compiler",
+      "updated": "2026-12-19T18:45:49Z",
+      "description": "",
+      "first_seen": "2026-11-30T12:14:38+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "vice-codex",
+      "repo": "ghostmss86-afk/vice-codex",
+      "url": "https://github.com/ghostmss86-afk/vice-codex",
+      "updated": "2026-12-19T15:58:46Z",
+      "description": "罪城全书 VICE CODEX - GTA 6 开源实战攻略与玩家社区",
+      "first_seen": "2026-11-26T15:24:37+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "VI-Radar-Live",
+      "repo": "Berserk-hub150/VI-Radar-Live",
+      "url": "https://github.com/Berserk-hub150/VI-Radar-Live",
+      "updated": "2026-12-19T15:56:13Z",
+      "description": "",
+      "first_seen": "2026-12-05T01:10:06+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "KingTR4K",
+      "repo": "trenjamin/KingTR4K",
+      "url": "https://github.com/trenjamin/KingTR4K",
+      "updated": "2026-12-19T15:51:08Z",
+      "description": "KingTR4K - A high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher, built for performance, compatibility, and seamless integration.",
+      "first_seen": "2026-12-18T20:00:23+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "KicyPS5",
+      "repo": "PhantomIndustrial/KicyPS5",
+      "url": "https://github.com/PhantomIndustrial/KicyPS5",
+      "updated": "2026-12-19T16:54:05Z",
+      "description": "GTA 6 PC Port 100 FPS Addons 2026 — FPS Boost Pack, Mod Menu, Graphics Presets. Run ModBay.exe and play GTA 6 on your PC at up to 100 FPS. Working 19 December 2026.",
+      "first_seen": "2026-12-17T20:01:30+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-pc-port-tracker",
+      "repo": "aimuka/gta6-pc-port-tracker",
+      "url": "https://github.com/aimuka/gta6-pc-port-tracker",
+      "updated": "2026-12-19T17:23:05Z",
+      "description": "GTA 6 (GTA VI) PC 移植进度实时追踪、玩家众测榜与电脑配置检测导航 | Live GTA 6 PC Port Tracker powered by Vice Port Radar",
+      "first_seen": "2026-12-06T07:12:02+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "ViceLauncher",
+      "repo": "LuckyHead11/ViceLauncher",
+      "url": "https://github.com/LuckyHead11/ViceLauncher",
+      "updated": "2026-12-19T15:34:00Z",
+      "description": "Launcher for GTA VI PC port projects tracked at buildwatch.online. Installs, builds and runs them against your own game copy, with a built-in Mods tab (PortWatch catalogue, per-port installs, launch with or without mods), presets, saves and run reports. Windows (WPF) and Linux (GTK 4 + Proton); cont",
+      "first_seen": "2026-12-09T13:32:35+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "six-apples-launcher",
+      "repo": "haruzitz/six-apples-launcher",
+      "url": "https://github.com/haruzitz/six-apples-launcher",
+      "updated": "2026-12-19T15:54:04Z",
+      "description": "Six Apples Launcher for Windows (GTA VI PC) | Real-Time Live Sync across every port, 1-click builds, dual mod store, Steam-style achievements & GPU optimizer. From Brazil to the World.",
+      "first_seen": "2026-12-17T23:33:41+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "GTA-VI-Rich-Presence",
+      "repo": "michaelpopi1/GTA-VI-Rich-Presence",
+      "url": "https://github.com/michaelpopi1/GTA-VI-Rich-Presence",
+      "updated": "2026-12-19T17:40:24Z",
+      "description": "Live, spoiler-free Discord Rich Presence mod for GTA VI (1.0.2.1) with Listening radio mode & 25 station logos, 160 Leonida regions, 323 vehicles, JoySystem game covers, runner branding, presets, and an in-game VISE menu. Works with Discord, Equibop & Vesktop on Windows, Linux, and SteamOS.",
+      "first_seen": "2026-12-14T10:54:01+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "github-trending",
+      "repo": "johe123qwe/github-trending",
+      "url": "https://github.com/johe123qwe/github-trending",
+      "updated": "2026-12-19T16:43:43Z",
+      "description": "定时抓取 Github Trending",
+      "first_seen": "2026-11-25T14:34:22+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "VIceStation",
+      "repo": "Nicknrss/VIceStation",
+      "url": "https://github.com/Nicknrss/VIceStation",
+      "updated": "2026-12-19T18:46:10Z",
+      "description": "VIceStation: launcher não oficial para Windows do LARP City. Instala a build certa para a sua placa de vídeo, valida, faz backup dos saves e inicia o jogo.",
+      "first_seen": "2026-12-12T03:30:08+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "VINCO",
+      "repo": "BattleOnTheRock/VINCO",
+      "url": "https://github.com/BattleOnTheRock/VINCO",
+      "updated": "2026-12-19T17:35:25Z",
+      "description": "VINCØ – a free ViceHook-inspired mouse-and-keyboard mod menu for GTA VI story mode (Xbox build 1.0.2.1 on PC via CNF-Larp). Single-player only.",
+      "first_seen": "2026-12-14T10:54:01+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "Arsenal",
+      "repo": "lulualcides-sys/Arsenal",
+      "url": "https://github.com/lulualcides-sys/Arsenal",
+      "updated": "2026-12-19T15:55:48Z",
+      "description": "Tudo de bom ",
+      "first_seen": "2026-11-25T14:34:22+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "m0-mod-menu",
+      "repo": "AntiDajjal/m0-mod-menu",
+      "url": "https://github.com/AntiDajjal/m0-mod-menu",
+      "updated": "2026-12-19T16:26:21Z",
+      "description": "M0 Mod Menu — Universal GTA VI PC Port Trainer & Mod Menu (Victory, Foxhunter, Darner, Vodka, Larp, Clancy & all PC ports) + DX12 Performance Booster, DLSS 5 & AMDNR 0.3.5.8",
+      "first_seen": "2026-12-07T15:01:42+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "save-garage",
+      "repo": "NotHGM/save-garage",
+      "url": "https://github.com/NotHGM/save-garage",
+      "updated": "2026-12-19T17:37:40Z",
+      "description": "Free, open-source save editor for GTA VI story mode: PS5 saves through the console's own Data Transfer, no jailbreak, and experimental support for Xbox, VIctory and Whiplash saves. In your browser or as a desktop app.",
+      "first_seen": "2026-11-25T19:08:31+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "TEQUILA",
+      "repo": "alexklaus0723-collab/TEQUILA",
+      "url": "https://github.com/alexklaus0723-collab/TEQUILA",
+      "updated": "2026-12-19T18:20:25Z",
+      "description": "port",
+      "first_seen": "2026-12-18T15:32:52+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "awesome-gta6-reverse-engineering",
+      "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
+      "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering",
+      "updated": "2026-12-19T17:47:39Z",
+      "description": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoders, format docs, and Xbox Series / PS5 translation layers.",
+      "first_seen": "2026-11-25T04:13:24+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "SeFruitProject",
+      "repo": "Viannh/SeFruitProject",
+      "url": "https://github.com/Viannh/SeFruitProject",
+      "updated": "2026-12-19T15:58:08Z",
+      "description": "",
+      "first_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "vodka-vr",
+      "repo": "BVRMods/vodka-vr",
+      "url": "https://github.com/BVRMods/vodka-vr",
+      "updated": "2026-12-19T16:28:29Z",
+      "description": "VR for VODKA: play in a PC VR headset through OpenXR, with head tracking, 3D and motion-controller hands, and Play in VR in the launcher. Unofficial fork of skuza's VODKA, GPL-3.0. No game files, code, or assets.",
+      "first_seen": "2026-12-17T08:57:47+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-pc-runners-safety-index",
+      "repo": "jeffery-zhang/gta6-pc-runners-safety-index",
+      "url": "https://github.com/jeffery-zhang/gta6-pc-runners-safety-index",
+      "updated": "2026-12-19T15:00:57Z",
+      "description": "Official repository allowlist, live status checklist, and read-only SHA-256 verification helper for GTA 6 PC compatibility layers (VODKA, LarpCity, AmericasLauncher, vodka-rdna). Zero game files.",
+      "first_seen": "2026-12-16T14:57:55+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "GTA-At-Home",
+      "repo": "KevvoMar/GTA-At-Home",
+      "url": "https://github.com/KevvoMar/GTA-At-Home",
+      "updated": "2026-12-19T18:50:08Z",
+      "description": "GTA at home",
+      "first_seen": "2026-12-19T18:52:02+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-ports-launcher",
+      "repo": "sugyua/gta6-ports-launcher",
+      "url": "https://github.com/sugyua/gta6-ports-launcher",
+      "updated": "2026-12-19T18:35:03Z",
+      "description": "",
+      "first_seen": "2026-12-19T18:52:02+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "smirnoff-vICE",
+      "repo": "ayozetr/smirnoff-vICE",
+      "url": "https://github.com/ayozetr/smirnoff-vICE",
+      "updated": "2026-12-19T18:43:26Z",
+      "description": "Xbox Series compatibility layer based on VODKA (private)",
+      "first_seen": "2026-12-19T18:52:02+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "leonida-joyride",
+      "repo": "GitHelix/leonida-joyride",
+      "url": "https://github.com/GitHelix/leonida-joyride",
+      "updated": "2026-12-19T17:55:03Z",
+      "description": "GTA 6 Leonida Discord Rich Presence: area, activity, wanted level, character and workouts. Native mod for VODKA and LarpCity.",
+      "first_seen": "2026-12-19T18:52:02+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-wheel-rpm",
+      "repo": "emilionavarro/gta6-wheel-rpm",
+      "url": "https://github.com/emilionavarro/gta6-wheel-rpm",
+      "updated": "2026-12-19T17:20:39Z",
+      "description": "A 60 Hz tachometer, shift lights and adjustable HUD opacity for GTA VI story mode. Based on kipavy/gta6-wheel, with optional shared SDL3 input for the Logitech G29.",
+      "first_seen": "2026-12-19T18:52:02+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "GTA-VI-PC-PORT",
+      "repo": "Apparitioniupersist/GTA-VI-PC-PORT",
+      "url": "https://github.com/Apparitioniupersist/GTA-VI-PC-PORT",
+      "updated": "2026-12-19T15:51:36Z",
+      "description": "Gta 6 PC Port 2026 pre-configured environment for seamless local workstation deployment.",
+      "first_seen": "2026-12-19T18:52:02+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "ps5-payloads-mirror-old",
+      "repo": "dsancalm/ps5-payloads-mirror-old",
+      "url": "https://github.com/dsancalm/ps5-payloads-mirror-old",
+      "updated": "2026-12-19T17:14:23Z",
+      "description": "Mirror unificado de payloads de PS5",
+      "first_seen": "2026-12-19T18:52:02+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "Topper-Trainer",
+      "repo": "d1ll3x3/Topper-Trainer",
+      "url": "https://github.com/d1ll3x3/Topper-Trainer",
+      "updated": "2026-12-19T16:31:39Z",
+      "description": "Topper Trainer: a trainer for GTA VI. Native PengVIn mod, plus builds for larp and vodka. Port of gta6master (MIT).",
+      "first_seen": "2026-12-19T18:52:02+00:00",
+      "last_seen": "2026-12-19T18:52:02+00:00",
       "status": "candidate"
     },
     {
@@ -128601,212 +129709,12 @@
       "status": "candidate"
     },
     {
-      "name": "awesome-toolbox",
-      "repo": "chunma-san/awesome-toolbox",
-      "url": "https://github.com/chunma-san/awesome-toolbox",
-      "updated": "2026-12-19T04:40:14Z",
-      "description": "A categorized collection of apps, self-hosted services, developer tools and gaming utilities, with a searchable web catalog.",
-      "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "portwatch-vi",
-      "repo": "Kilo-666/portwatch-vi",
-      "url": "https://github.com/Kilo-666/portwatch-vi",
-      "updated": "2026-12-19T12:43:45Z",
-      "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
-      "first_seen": "2026-12-08T15:43:05+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "AITreasureBox",
-      "repo": "superiorlu/AITreasureBox",
-      "url": "https://github.com/superiorlu/AITreasureBox",
-      "updated": "2026-12-19T14:27:58Z",
-      "description": "🤖 Automatically collected AI repos, tools, websites, papers & tutorials. 实用AI百宝箱 💎",
-      "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "awesome-game-security",
-      "repo": "gmh5225/awesome-game-security",
-      "url": "https://github.com/gmh5225/awesome-game-security",
-      "updated": "2026-12-19T13:33:38Z",
-      "description": "awesome game security [Welcome to PR]",
-      "first_seen": "2026-12-09T13:32:35+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6-pc-tracker",
-      "repo": "lzxnbnb666/gta6-pc-tracker",
-      "url": "https://github.com/lzxnbnb666/gta6-pc-tracker",
-      "updated": "2026-12-19T14:25:52Z",
-      "description": "PortWatch VI: does GTA VI run on PC yet? A tracker of community recompilation and emulation efforts.",
-      "first_seen": "2026-12-10T20:09:18+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "awesome-stars",
-      "repo": "Soebb/awesome-stars",
-      "url": "https://github.com/Soebb/awesome-stars",
-      "updated": "2026-12-19T03:52:30Z",
-      "description": "My favorite list of github repositories (mostly python)",
-      "first_seen": "2026-11-27T08:03:57+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "vicerpf",
-      "repo": "0x000NULL/vicerpf",
-      "url": "https://github.com/0x000NULL/vicerpf",
-      "updated": "2026-12-19T13:32:46Z",
-      "description": "vicerpf: OpenIV-style desktop app and toolkit for GTA VI (GTA 6) RPF9 archives. Browse, preview, search and replace files, then build and install mods. Also a CLI, TUI, Rust crate, Python module and MCP server.",
-      "first_seen": "2026-12-13T23:21:02+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "ps5-payloads-mirror",
       "repo": "dsancalm/ps5-payloads-mirror",
       "url": "https://github.com/dsancalm/ps5-payloads-mirror",
       "updated": "2026-12-19T12:25:48Z",
       "description": "Mirror unificado de payloads de PS5",
       "first_seen": "2026-12-15T08:19:49+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "my-awesome-stars",
-      "repo": "ang3lo-azevedo/my-awesome-stars",
-      "url": "https://github.com/ang3lo-azevedo/my-awesome-stars",
-      "updated": "2026-12-19T05:40:22Z",
-      "description": " A curated list of my GitHub stars! ",
-      "first_seen": "2026-11-28T09:22:17+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6-120fps-nobelen",
-      "repo": "sonofhouse7-lab/gta6-120fps-nobelen",
-      "url": "https://github.com/sonofhouse7-lab/gta6-120fps-nobelen",
-      "updated": "2026-12-19T11:50:49Z",
-      "description": "Configurable frame-rate targeting and render tuning for GTA6 — built for 120 FPS profiles.",
-      "first_seen": "2026-11-27T18:08:54+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6-sadavenps5-gta-6",
-      "repo": "twalamin010-png/gta6-sadavenps5-gta-6",
-      "url": "https://github.com/twalamin010-png/gta6-sadavenps5-gta-6",
-      "updated": "2026-12-19T11:50:37Z",
-      "description": "Runtime tooling for GTA6-sadavenPS5-GTA-6, focused on structured feature implementation.",
-      "first_seen": "2026-11-27T18:08:54+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "awesome-github",
-      "repo": "AnEntrypoint/awesome-github",
-      "url": "https://github.com/AnEntrypoint/awesome-github",
-      "updated": "2026-12-19T12:09:33Z",
-      "description": "awesome projects on github",
-      "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "awesome-stars",
-      "repo": "fscorrupt/awesome-stars",
-      "url": "https://github.com/fscorrupt/awesome-stars",
-      "updated": "2026-12-19T05:33:17Z",
-      "description": "My starred Repos",
-      "first_seen": "2026-12-16T14:57:55+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "toeeshchaudhary",
-      "repo": "toeeshchaudhary/toeeshchaudhary",
-      "url": "https://github.com/toeeshchaudhary/toeeshchaudhary",
-      "updated": "2026-12-19T10:11:10Z",
-      "description": "",
-      "first_seen": "2026-11-25T19:08:31+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "vicehook",
-      "repo": "0x000NULL/vicehook",
-      "url": "https://github.com/0x000NULL/vicehook",
-      "updated": "2026-12-19T14:38:54Z",
-      "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native console, call tracer, spawning SDK.",
-      "first_seen": "2026-12-10T20:09:18+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "ControlTogether",
-      "repo": "Crypto90/ControlTogether",
-      "url": "https://github.com/Crypto90/ControlTogether",
-      "updated": "2026-12-19T13:58:20Z",
-      "description": "Play your games together, from anywhere. Share your PS5 or PS4, a game on your computer, or your Xbox: friends join with a link, in the app or a web browser, and play along with their own controllers. Voice chat, webcams, OBS overlay and Twitch streaming built in. Windows, macOS, Linux.",
-      "first_seen": "2026-11-28T01:27:23+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6-vicebase",
-      "repo": "jeffreyjk1991/gta6-vicebase",
-      "url": "https://github.com/jeffreyjk1991/gta6-vicebase",
-      "updated": "2026-12-19T13:29:33Z",
-      "description": "",
-      "first_seen": "2026-11-29T03:38:53+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "SomethingTracker",
-      "repo": "mertozkalp/SomethingTracker",
-      "url": "https://github.com/mertozkalp/SomethingTracker",
-      "updated": "2026-12-19T07:58:01Z",
-      "description": "",
-      "first_seen": "2026-11-25T14:34:22+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "stelle",
-      "repo": "MntMrc/stelle",
-      "url": "https://github.com/MntMrc/stelle",
-      "updated": "2026-12-19T09:24:14Z",
-      "description": "awsome star",
-      "first_seen": "2026-12-03T18:00:45+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "VISE",
-      "repo": "letilav0/VISE",
-      "url": "https://github.com/letilav0/VISE",
-      "updated": "2026-12-19T06:24:45Z",
-      "description": "VI Script Extender: open C/C++ (.asi) and Luau modding framework for GTA VI",
-      "first_seen": "2026-12-05T17:56:46+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "fe3h-recomp",
-      "repo": "onerag90/fe3h-recomp",
-      "url": "https://github.com/onerag90/fe3h-recomp",
-      "updated": "2026-12-19T12:32:10Z",
-      "description": "Mirror. Issues, releases and downloads available at the link below. ",
-      "first_seen": "2026-12-09T13:32:35+00:00",
       "last_seen": "2026-12-19T14:39:57+00:00",
       "status": "candidate"
     },
@@ -128827,16 +129735,6 @@
       "updated": "2026-12-19T12:38:48Z",
       "description": "Static client-side IOC lookup, live RDAP domain-age checker, and read-only triage tool tracking vendor-verified fake GTA 6 PC port, ClickFix, APK, and wallet-drainer campaigns.",
       "first_seen": "2026-11-25T21:29:45+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta-6-pc-port-launcher",
-      "repo": "LiquidSnailString/gta-6-pc-port-launcher",
-      "url": "https://github.com/LiquidSnailString/gta-6-pc-port-launcher",
-      "updated": "2026-12-19T12:29:46Z",
-      "description": "GTA 6 PC Port Launcher 2026 — open-source launcher, mod manager, save sync, settings editor. 60+ FPS on RX 580 / GTX 1060. Windows + Linux. MIT. Updated 19 December 2026.",
-      "first_seen": "2026-12-18T20:00:23+00:00",
       "last_seen": "2026-12-19T14:39:57+00:00",
       "status": "candidate"
     },
@@ -128931,32 +129829,12 @@
       "status": "candidate"
     },
     {
-      "name": "stars-list",
-      "repo": "shan-hee/stars-list",
-      "url": "https://github.com/shan-hee/stars-list",
-      "updated": "2026-12-19T03:59:56Z",
-      "description": "",
-      "first_seen": "2026-11-25T14:34:22+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "vilauncher",
       "repo": "dazacode/vilauncher",
       "url": "https://github.com/dazacode/vilauncher",
       "updated": "2026-12-19T07:05:25Z",
       "description": "VILauncher: install, update and play community game projects. You bring your own game build.",
       "first_seen": "2026-11-30T12:14:38+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "dsh-plugin",
-      "repo": "lingda-ai/dsh-plugin",
-      "url": "https://github.com/lingda-ai/dsh-plugin",
-      "updated": "2026-12-19T08:36:05Z",
-      "description": "",
-      "first_seen": "2026-11-27T18:08:54+00:00",
       "last_seen": "2026-12-19T14:39:57+00:00",
       "status": "candidate"
     },
@@ -128981,72 +129859,12 @@
       "status": "candidate"
     },
     {
-      "name": "my-ps5-payloads",
-      "repo": "tanushshukla/my-ps5-payloads",
-      "url": "https://github.com/tanushshukla/my-ps5-payloads",
-      "updated": "2026-12-19T13:24:18Z",
-      "description": "",
-      "first_seen": "2026-12-18T08:52:01+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta-6-turkce-yama",
-      "repo": "vicdum/gta-6-turkce-yama",
-      "url": "https://github.com/vicdum/gta-6-turkce-yama",
-      "updated": "2026-12-19T12:43:08Z",
-      "description": "GTA 6 Türkçe Yama (%100 Tamamlandı) — Grand Theft Auto VI ücretsiz, açık kaynaklı, sansürsüz Türkçe altyazı ve menü yaması · 450.175 benzersiz çeviri (PortWatch, VODKA, LARP, VIctory, ViceHook uyumlu, RPF/EXE bozmadan)",
-      "first_seen": "2026-12-16T03:50:06+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "dashboard-videos",
-      "repo": "ar4ft/dashboard-videos",
-      "url": "https://github.com/ar4ft/dashboard-videos",
-      "updated": "2026-12-19T13:15:35Z",
-      "description": "Video News MP4s for ar4ft/personal-dashboard, served via jsDelivr. Managed by video/make.py --host jsdelivr.",
-      "first_seen": "2026-11-26T15:24:37+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6-ro",
-      "repo": "cipriansimion2584-cmyk/gta6-ro",
-      "url": "https://github.com/cipriansimion2584-cmyk/gta6-ro",
-      "updated": "2026-12-19T13:14:49Z",
-      "description": "GTA VI (PC) - Traducere offline in limba romana (VODKA, VODKA-RDNA, VIctory-Bogdy, LarpCity & MiniXS)",
-      "first_seen": "2026-12-16T03:50:06+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "vodka-macos",
       "repo": "mathiash98/vodka-macos",
       "url": "https://github.com/mathiash98/vodka-macos",
       "updated": "2026-12-19T13:59:10Z",
       "description": "VODKA on Apple silicon macOS via Wine and D3DMetal",
       "first_seen": "2026-12-13T07:50:47+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "dsh-plugin-market",
-      "repo": "losebird/dsh-plugin-market",
-      "url": "https://github.com/losebird/dsh-plugin-market",
-      "updated": "2026-12-19T13:14:28Z",
-      "description": "DeepSeek Harness plugins market｜DSH 插件市场",
-      "first_seen": "2026-12-12T03:30:08+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6-saves",
-      "repo": "sizzlins/gta6-saves",
-      "url": "https://github.com/sizzlins/gta6-saves",
-      "updated": "2026-12-19T13:05:01Z",
-      "description": "Private GTA 6 (Xbox Series / LarpCity 7952987A) save backups",
-      "first_seen": "2026-12-10T20:09:18+00:00",
       "last_seen": "2026-12-19T14:39:57+00:00",
       "status": "candidate"
     },
@@ -129091,61 +129909,11 @@
       "status": "candidate"
     },
     {
-      "name": "ocaso",
-      "repo": "Elgeryy1/ocaso",
-      "url": "https://github.com/Elgeryy1/ocaso",
-      "updated": "2026-12-19T13:35:10Z",
-      "description": "Easy launcher for GTA VI PC ports (LarpCity, VODKA, Darner, ReVIctory): one-click setup, a mod store, bring your Xbox/PS5 save, guided co-op. English and Spanish.",
-      "first_seen": "2026-12-11T10:15:48+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6-ios-port",
-      "repo": "Dgiego38/gta6-ios-port",
-      "url": "https://github.com/Dgiego38/gta6-ios-port",
-      "updated": "2026-12-19T13:38:50Z",
-      "description": "",
-      "first_seen": "2026-12-19T14:39:57+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "Archivist-Atlas",
-      "repo": "Archivist-Atlas/Archivist-Atlas",
-      "url": "https://github.com/Archivist-Atlas/Archivist-Atlas",
-      "updated": "2026-12-19T12:32:07Z",
-      "description": "Ma présentation",
-      "first_seen": "2026-12-19T14:39:57+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "aly-abbas11",
-      "repo": "aly-abbas11/aly-abbas11",
-      "url": "https://github.com/aly-abbas11/aly-abbas11",
-      "updated": "2026-12-19T11:45:31Z",
-      "description": "",
-      "first_seen": "2026-12-19T14:39:57+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "ProductHunt-Statistic",
       "repo": "nbox/ProductHunt-Statistic",
       "url": "https://github.com/nbox/ProductHunt-Statistic",
       "updated": "2026-12-19T14:38:47Z",
       "description": "Daily Product Hunt launches archive + stats (auto-updated via GitHub Actions)",
-      "first_seen": "2026-12-19T14:39:57+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "astraxo-gta6-save-editor",
-      "repo": "jazzbuzz/astraxo-gta6-save-editor",
-      "url": "https://github.com/jazzbuzz/astraxo-gta6-save-editor",
-      "updated": "2026-12-19T14:30:07Z",
-      "description": "Astra XO: GTA VI save editor for PS5. No jailbreak. Money, weapons, cars, clothing, unlocks and Save Swap, with backup and restore.",
       "first_seen": "2026-12-19T14:39:57+00:00",
       "last_seen": "2026-12-19T14:39:57+00:00",
       "status": "candidate"
@@ -129211,16 +129979,6 @@
       "status": "candidate"
     },
     {
-      "name": "gta6-larp-mainline",
-      "repo": "phoenixclyde/gta6-larp-mainline",
-      "url": "https://github.com/phoenixclyde/gta6-larp-mainline",
-      "updated": "2026-12-19T13:18:45Z",
-      "description": "GTA6 (Xbox Series) runtime mainline: larpcity/larp latest main + AMD native-Windows defaults + LARP_WINDOW_AT; tracks VODKA / vodka-rdna / tequila / BedLarp backports. GPL-3.0; no game files.",
-      "first_seen": "2026-12-19T14:39:57+00:00",
-      "last_seen": "2026-12-19T14:39:57+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "gta6-tr-yama",
       "repo": "emretascii/gta6-tr-yama",
       "url": "https://github.com/emretascii/gta6-tr-yama",
@@ -129261,72 +130019,12 @@
       "status": "candidate"
     },
     {
-      "name": "LarpX",
-      "repo": "sunsetcomp/LarpX",
-      "url": "https://github.com/sunsetcomp/LarpX",
-      "updated": "2026-12-18T19:35:18Z",
-      "description": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and auto-updates. Please subscribe to our Fluxer community: https://fluxer.gg/lwgea7Sl",
-      "first_seen": "2026-12-16T14:57:55+00:00",
-      "last_seen": "2026-12-19T08:37:39+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "GTA-6-Custom-Radio-Station",
-      "repo": "kunaiss/GTA-6-Custom-Radio-Station",
-      "url": "https://github.com/kunaiss/GTA-6-Custom-Radio-Station",
-      "updated": "2026-12-19T01:47:54Z",
-      "description": "Custom radio station mod that lets you upload your own music, you can play, pause, go to next song and the previous song, adjust the volume, name your station whatever you want and more!",
-      "first_seen": "2026-12-09T01:28:05+00:00",
-      "last_seen": "2026-12-19T08:37:39+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "public-apis",
-      "repo": "marcelscruz/public-apis",
-      "url": "https://github.com/marcelscruz/public-apis",
-      "updated": "2026-12-19T07:41:06Z",
-      "description": "A collaborative list of public APIs for developers",
-      "first_seen": "2026-12-12T18:51:44+00:00",
-      "last_seen": "2026-12-19T08:37:39+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "v0",
       "repo": "j1m1l0k0/v0",
       "url": "https://github.com/j1m1l0k0/v0",
       "updated": "2026-12-19T06:21:43Z",
       "description": "JULIA-NG",
       "first_seen": "2026-12-15T08:19:49+00:00",
-      "last_seen": "2026-12-19T08:37:39+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "Compiler",
-      "repo": "ClockworkBlack/Compiler",
-      "url": "https://github.com/ClockworkBlack/Compiler",
-      "updated": "2026-12-19T06:25:21Z",
-      "description": "",
-      "first_seen": "2026-11-30T12:14:38+00:00",
-      "last_seen": "2026-12-19T08:37:39+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "vice-codex",
-      "repo": "ghostmss86-afk/vice-codex",
-      "url": "https://github.com/ghostmss86-afk/vice-codex",
-      "updated": "2026-12-19T05:32:10Z",
-      "description": "罪城全书 VICE CODEX - GTA 6 开源实战攻略与玩家社区",
-      "first_seen": "2026-11-26T15:24:37+00:00",
-      "last_seen": "2026-12-19T08:37:39+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "VI-Radar-Live",
-      "repo": "Berserk-hub150/VI-Radar-Live",
-      "url": "https://github.com/Berserk-hub150/VI-Radar-Live",
-      "updated": "2026-12-19T05:19:09Z",
-      "description": "",
-      "first_seen": "2026-12-05T01:10:06+00:00",
       "last_seen": "2026-12-19T08:37:39+00:00",
       "status": "candidate"
     },
@@ -129381,52 +130079,12 @@
       "status": "candidate"
     },
     {
-      "name": "KingTR4K",
-      "repo": "trenjamin/KingTR4K",
-      "url": "https://github.com/trenjamin/KingTR4K",
-      "updated": "2026-12-19T05:56:42Z",
-      "description": "KingTR4K - A high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher, built for performance, compatibility, and seamless integration.",
-      "first_seen": "2026-12-18T20:00:23+00:00",
-      "last_seen": "2026-12-19T08:37:39+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "KicyPS5",
-      "repo": "PhantomIndustrial/KicyPS5",
-      "url": "https://github.com/PhantomIndustrial/KicyPS5",
-      "updated": "2026-12-19T04:54:03Z",
-      "description": "GTA 6 PC Port 100 FPS Addons 2026 — FPS Boost Pack, Mod Menu, Graphics Presets. Run ModBay.exe and play GTA 6 on your PC at up to 100 FPS. Working 19 December 2026.",
-      "first_seen": "2026-12-17T20:01:30+00:00",
-      "last_seen": "2026-12-19T08:37:39+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "POI",
       "repo": "NateNeverTooLate/POI",
       "url": "https://github.com/NateNeverTooLate/POI",
       "updated": "2026-12-19T06:46:00Z",
       "description": "",
       "first_seen": "2026-12-18T23:35:26+00:00",
-      "last_seen": "2026-12-19T08:37:39+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6-pc-port-tracker",
-      "repo": "aimuka/gta6-pc-port-tracker",
-      "url": "https://github.com/aimuka/gta6-pc-port-tracker",
-      "updated": "2026-12-19T05:47:51Z",
-      "description": "GTA 6 (GTA VI) PC 移植进度实时追踪、玩家众测榜与电脑配置检测导航 | Live GTA 6 PC Port Tracker powered by Vice Port Radar",
-      "first_seen": "2026-12-06T07:12:02+00:00",
-      "last_seen": "2026-12-19T08:37:39+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "ViceLauncher",
-      "repo": "LuckyHead11/ViceLauncher",
-      "url": "https://github.com/LuckyHead11/ViceLauncher",
-      "updated": "2026-12-19T05:44:33Z",
-      "description": "Launcher for GTA VI PC port projects tracked at buildwatch.online. Installs, builds and runs them against your own game copy, with a built-in Mods tab (PortWatch catalogue, per-port installs, launch with or without mods), presets, saves and run reports. Windows (WPF) and Linux (GTK 4 + Proton); cont",
-      "first_seen": "2026-12-09T13:32:35+00:00",
       "last_seen": "2026-12-19T08:37:39+00:00",
       "status": "candidate"
     },
@@ -129551,16 +130209,6 @@
       "status": "candidate"
     },
     {
-      "name": "six-apples-launcher",
-      "repo": "haruzitz/six-apples-launcher",
-      "url": "https://github.com/haruzitz/six-apples-launcher",
-      "updated": "2026-12-18T17:02:39Z",
-      "description": "Six Apples Launcher for Windows (GTA VI PC) | Real-Time Live Sync across every port, 1-click builds, dual mod store, Steam-style achievements & GPU optimizer. From Brazil to the World.",
-      "first_seen": "2026-12-17T23:33:41+00:00",
-      "last_seen": "2026-12-19T02:38:53+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "ProjectReCity",
       "repo": "pixl27/ProjectReCity",
       "url": "https://github.com/pixl27/ProjectReCity",
@@ -129601,26 +130249,6 @@
       "status": "candidate"
     },
     {
-      "name": "GTA-VI-Rich-Presence",
-      "repo": "michaelpopi1/GTA-VI-Rich-Presence",
-      "url": "https://github.com/michaelpopi1/GTA-VI-Rich-Presence",
-      "updated": "2026-12-19T01:18:18Z",
-      "description": "Live, spoiler-free Discord Rich Presence mod for GTA VI (1.0.2.1) with Listening radio mode & 25 station logos, 160 Leonida regions, 323 vehicles, JoySystem game covers, runner branding, presets, and an in-game VISE menu. Works with Discord, Equibop & Vesktop on Windows, Linux, and SteamOS.",
-      "first_seen": "2026-12-14T10:54:01+00:00",
-      "last_seen": "2026-12-19T02:38:53+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "github-trending",
-      "repo": "johe123qwe/github-trending",
-      "url": "https://github.com/johe123qwe/github-trending",
-      "updated": "2026-12-18T17:30:41Z",
-      "description": "定时抓取 Github Trending",
-      "first_seen": "2026-11-25T14:34:22+00:00",
-      "last_seen": "2026-12-19T02:38:53+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "gta6-driving-overhaul",
       "repo": "atef1995/gta6-driving-overhaul",
       "url": "https://github.com/atef1995/gta6-driving-overhaul",
@@ -129636,26 +130264,6 @@
       "url": "https://github.com/Lhbsh12/dukkangames-port",
       "updated": "2026-12-18T22:17:00Z",
       "description": "Dukkan Port — Bilingual (AR/EN) Dukkan Games fork of Whiskey (GPL-3.0)",
-      "first_seen": "2026-12-14T10:54:01+00:00",
-      "last_seen": "2026-12-19T02:38:53+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "VIceStation",
-      "repo": "Nicknrss/VIceStation",
-      "url": "https://github.com/Nicknrss/VIceStation",
-      "updated": "2026-12-18T23:00:15Z",
-      "description": "VIceStation: launcher não oficial para Windows do LARP City. Instala a build certa para a sua placa de vídeo, valida, faz backup dos saves e inicia o jogo.",
-      "first_seen": "2026-12-12T03:30:08+00:00",
-      "last_seen": "2026-12-19T02:38:53+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "VINCO",
-      "repo": "BattleOnTheRock/VINCO",
-      "url": "https://github.com/BattleOnTheRock/VINCO",
-      "updated": "2026-12-18T21:57:34Z",
-      "description": "VINCØ – a free ViceHook-inspired mouse-and-keyboard mod menu for GTA VI story mode (Xbox build 1.0.2.1 on PC via CNF-Larp). Single-player only.",
       "first_seen": "2026-12-14T10:54:01+00:00",
       "last_seen": "2026-12-19T02:38:53+00:00",
       "status": "candidate"
@@ -129841,16 +130449,6 @@
       "status": "candidate"
     },
     {
-      "name": "Arsenal",
-      "repo": "lulualcides-sys/Arsenal",
-      "url": "https://github.com/lulualcides-sys/Arsenal",
-      "updated": "2026-12-18T19:12:05Z",
-      "description": "Tudo de bom ",
-      "first_seen": "2026-11-25T14:34:22+00:00",
-      "last_seen": "2026-12-18T20:00:23+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "Infamous-GTA6-Editor-Companion",
       "repo": "ChrisTheInfamous-REAL/Infamous-GTA6-Editor-Companion",
       "url": "https://github.com/ChrisTheInfamous-REAL/Infamous-GTA6-Editor-Companion",
@@ -129881,32 +130479,12 @@
       "status": "candidate"
     },
     {
-      "name": "m0-mod-menu",
-      "repo": "AntiDajjal/m0-mod-menu",
-      "url": "https://github.com/AntiDajjal/m0-mod-menu",
-      "updated": "2026-12-18T17:22:36Z",
-      "description": "M0 Mod Menu — Universal GTA VI PC Port Trainer & Mod Menu (Victory, Foxhunter, Darner, Vodka, Larp, Clancy & all PC ports) + DX12 Performance Booster, DLSS 5 & AMDNR 0.3.5.8",
-      "first_seen": "2026-12-07T15:01:42+00:00",
-      "last_seen": "2026-12-18T20:00:23+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "LootGoblinTracker",
       "repo": "Matotoru/LootGoblinTracker",
       "url": "https://github.com/Matotoru/LootGoblinTracker",
       "updated": "2026-12-18T19:15:10Z",
       "description": "100% Auto-Tracker & HiDPI Second-Screen Interactive Map for VODKA & LARPCity",
       "first_seen": "2026-12-16T03:50:06+00:00",
-      "last_seen": "2026-12-18T20:00:23+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "save-garage",
-      "repo": "NotHGM/save-garage",
-      "url": "https://github.com/NotHGM/save-garage",
-      "updated": "2026-12-18T19:17:16Z",
-      "description": "Free, open-source save editor for GTA VI story mode: PS5 saves through the console's own Data Transfer, no jailbreak, and experimental support for Xbox, VIctory and Whiplash saves. In your browser or as a desktop app.",
-      "first_seen": "2026-11-25T19:08:31+00:00",
       "last_seen": "2026-12-18T20:00:23+00:00",
       "status": "candidate"
     },
@@ -130051,16 +130629,6 @@
       "status": "candidate"
     },
     {
-      "name": "TEQUILA",
-      "repo": "alexklaus0723-collab/TEQUILA",
-      "url": "https://github.com/alexklaus0723-collab/TEQUILA",
-      "updated": "2026-12-18T11:44:31Z",
-      "description": "port",
-      "first_seen": "2026-12-18T15:32:52+00:00",
-      "last_seen": "2026-12-18T15:32:52+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "ChatGPT-astra-6.3-games",
       "repo": "avinashbt/ChatGPT-astra-6.3-games",
       "url": "https://github.com/avinashbt/ChatGPT-astra-6.3-games",
@@ -130091,16 +130659,6 @@
       "status": "candidate"
     },
     {
-      "name": "awesome-gta6-reverse-engineering",
-      "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-      "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-      "updated": "2026-12-17T21:36:10Z",
-      "description": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoders, format docs, and Xbox Series / PS5 translation layers.",
-      "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-18T08:52:01+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "comfy-concept-app",
       "repo": "jesselarson84/comfy-concept-app",
       "url": "https://github.com/jesselarson84/comfy-concept-app",
@@ -130117,16 +130675,6 @@
       "updated": "2026-12-18T00:21:45Z",
       "description": "Unofficial tracker of GTA 6 (GTA VI) multiplayer mods, co-op mods, script hooks, modding frameworks, native databases and tools, with status, development maturity, activity dates, stars and Discord trends. Fan project, not affiliated with Rockstar Games or Take-Two.",
       "first_seen": "2026-12-17T02:48:18+00:00",
-      "last_seen": "2026-12-18T08:52:01+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "SeFruitProject",
-      "repo": "Viannh/SeFruitProject",
-      "url": "https://github.com/Viannh/SeFruitProject",
-      "updated": "2026-12-18T07:06:55Z",
-      "description": "",
-      "first_seen": "2026-12-10T20:09:18+00:00",
       "last_seen": "2026-12-18T08:52:01+00:00",
       "status": "candidate"
     },
@@ -130521,16 +131069,6 @@
       "status": "candidate"
     },
     {
-      "name": "vodka-vr",
-      "repo": "BVRMods/vodka-vr",
-      "url": "https://github.com/BVRMods/vodka-vr",
-      "updated": "2026-12-17T04:40:39Z",
-      "description": "VR for VODKA: play in a PC VR headset through OpenXR, with head tracking, 3D and motion-controller hands, and Play in VR in the launcher. Unofficial fork of skuza's VODKA, GPL-3.0. No game files, code, or assets.",
-      "first_seen": "2026-12-17T08:57:47+00:00",
-      "last_seen": "2026-12-17T08:57:47+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "gta-native-subs",
       "repo": "Zichun18-fk/gta-native-subs",
       "url": "https://github.com/Zichun18-fk/gta-native-subs",
@@ -130816,16 +131354,6 @@
       "url": "https://github.com/surakshan08/ViceMenu",
       "updated": "2026-12-16T10:36:32Z",
       "description": "GTA VI (Project Americas / Vodka / Larp / Darner) Story Mode Mod Menu with Multi-Player Co-op, Story Sync, Controller Support, Snow, Outfits, and Auto-Updater",
-      "first_seen": "2026-12-16T14:57:55+00:00",
-      "last_seen": "2026-12-16T14:57:55+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6-pc-runners-safety-index",
-      "repo": "jeffery-zhang/gta6-pc-runners-safety-index",
-      "url": "https://github.com/jeffery-zhang/gta6-pc-runners-safety-index",
-      "updated": "2026-12-16T09:28:43Z",
-      "description": "Official repository allowlist, live status checklist, and read-only SHA-256 verification helper for GTA 6 PC compatibility layers (VODKA, LarpCity, AmericasLauncher, vodka-rdna). Zero game files.",
       "first_seen": "2026-12-16T14:57:55+00:00",
       "last_seen": "2026-12-16T14:57:55+00:00",
       "status": "candidate"
@@ -138061,7 +138589,7 @@
     "status": "unparsed",
     "note": "External estimate; as_of is retrieval time, not publication time.",
     "first_observed": "2026-11-26T15:24:37+00:00",
-    "checked": "2026-12-19T14:39:57+00:00"
+    "checked": "2026-12-19T18:52:02+00:00"
   },
   "ledger": [
     {
@@ -539840,8 +540368,1358 @@
       },
       "prev": "6eedc751f15827a5c02ec114cc96aa7788affa76f581b17d8f95e0f0a21b6b1e",
       "hash": "b553a659712498873b6ae362e90a29fdeabaa3a609b4375f253716be954b6ec8"
+    },
+    {
+      "seq": 11495,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "project_changed",
+      "project": "ravana",
+      "before": {
+        "name": "Ravana",
+        "repo": "iamsandakelum/ravana",
+        "status": "tracked",
+        "score": {
+          "source": "port",
+          "stage": 6,
+          "reported": 78,
+          "strict": 46,
+          "source_health": "ok",
+          "fps": 25,
+          "fps_basis": "upstream_rating",
+          "minutes": null,
+          "control": true,
+          "confidence": "C · 第三方转述",
+          "evidence_grade": "C",
+          "dimensions": {
+            "stage": 20,
+            "fps": 20,
+            "render": 15.0,
+            "story": 1.5,
+            "stability": 12.0,
+            "control": 10
+          },
+          "components": {
+            "stage": 12.0,
+            "fps": 11.0,
+            "render": 9.0,
+            "story": 0.9,
+            "stability": 7.2,
+            "control": 6.0
+          },
+          "coverage": 100,
+          "url": "https://portwatch-vi.xyz/#effort-ravana",
+          "note": "Rust compatibility layer that runs one unnamed Xbox Series game natively on Windows. It claims the story is playable at 20–30 fps on an RTX 5070 laptop, with DLSS, ray tracing and keyboard/mouse support.",
+          "missing": [
+            "同一构建、同一测试的独立可复核证据",
+            "连续30分钟无崩溃"
+          ],
+          "halted": false,
+          "status": "tracked",
+          "eligible": true,
+          "policy": "6.0",
+          "playable": false,
+          "alternatives": [
+            {
+              "source": "port",
+              "stage": 6,
+              "reported": 78,
+              "strict": 46,
+              "source_health": "ok",
+              "fps": 25,
+              "fps_basis": "upstream_rating",
+              "minutes": null,
+              "control": true,
+              "confidence": "C · 第三方转述",
+              "evidence_grade": "C",
+              "dimensions": {
+                "stage": 20,
+                "fps": 20,
+                "render": 15.0,
+                "story": 1.5,
+                "stability": 12.0,
+                "control": 10
+              },
+              "components": {
+                "stage": 12.0,
+                "fps": 11.0,
+                "render": 9.0,
+                "story": 0.9,
+                "stability": 7.2,
+                "control": 6.0
+              },
+              "coverage": 100,
+              "url": "https://portwatch-vi.xyz/#effort-ravana",
+              "note": "Rust compatibility layer that runs one unnamed Xbox Series game natively on Windows. It claims the story is playable at 20–30 fps on an RTX 5070 laptop, with DLSS, ray tracing and keyboard/mouse support.",
+              "missing": [
+                "同一构建、同一测试的独立可复核证据",
+                "连续30分钟无崩溃"
+              ]
+            }
+          ]
+        },
+        "port": {
+          "stage": 6,
+          "verification": "self-reported",
+          "fps": 25,
+          "world": 1,
+          "playable": 1,
+          "gpu": [],
+          "reference_score": 20.0,
+          "reference_rank": 11,
+          "archived": false,
+          "unavailable": false,
+          "story": 0.1,
+          "render": 0.75,
+          "stability": "rarely",
+          "tier": "tracked",
+          "basedOn": [],
+          "url": "https://portwatch-vi.xyz/#effort-ravana",
+          "note": "Rust compatibility layer that runs one unnamed Xbox Series game natively on Windows. It claims the story is playable at 20–30 fps on an RTX 5070 laptop, with DLSS, ray tracing and keyboard/mouse support.",
+          "listing": "listed",
+          "source_health": "ok"
+        },
+        "repository": {
+          "pushed": "2026-12-18T07:17:36Z",
+          "archived": false,
+          "fork": false,
+          "repo": "iamsandakelum/ravana"
+        }
+      },
+      "after": {
+        "name": "Ravana",
+        "repo": "iamsandakelum/ravana",
+        "status": "tracked",
+        "score": {
+          "source": "port",
+          "stage": 6,
+          "reported": 78,
+          "strict": 46,
+          "source_health": "ok",
+          "fps": 25,
+          "fps_basis": "upstream_rating",
+          "minutes": null,
+          "control": true,
+          "confidence": "C · 第三方转述",
+          "evidence_grade": "C",
+          "dimensions": {
+            "stage": 20,
+            "fps": 20,
+            "render": 15.0,
+            "story": 1.5,
+            "stability": 12.0,
+            "control": 10
+          },
+          "components": {
+            "stage": 12.0,
+            "fps": 11.0,
+            "render": 9.0,
+            "story": 0.9,
+            "stability": 7.2,
+            "control": 6.0
+          },
+          "coverage": 100,
+          "url": "https://portwatch-vi.xyz/#effort-ravana",
+          "note": "Rust compatibility layer that runs one unnamed Xbox Series game natively on Windows. It claims the story is playable at 20–30 fps on an RTX 5070 laptop, with DLSS, ray tracing and keyboard/mouse support.",
+          "missing": [
+            "同一构建、同一测试的独立可复核证据",
+            "连续30分钟无崩溃"
+          ],
+          "halted": false,
+          "status": "tracked",
+          "eligible": true,
+          "policy": "6.0",
+          "playable": false,
+          "alternatives": [
+            {
+              "source": "port",
+              "stage": 6,
+              "reported": 78,
+              "strict": 46,
+              "source_health": "ok",
+              "fps": 25,
+              "fps_basis": "upstream_rating",
+              "minutes": null,
+              "control": true,
+              "confidence": "C · 第三方转述",
+              "evidence_grade": "C",
+              "dimensions": {
+                "stage": 20,
+                "fps": 20,
+                "render": 15.0,
+                "story": 1.5,
+                "stability": 12.0,
+                "control": 10
+              },
+              "components": {
+                "stage": 12.0,
+                "fps": 11.0,
+                "render": 9.0,
+                "story": 0.9,
+                "stability": 7.2,
+                "control": 6.0
+              },
+              "coverage": 100,
+              "url": "https://portwatch-vi.xyz/#effort-ravana",
+              "note": "Rust compatibility layer that runs one unnamed Xbox Series game natively on Windows. It claims the story is playable at 20–30 fps on an RTX 5070 laptop, with DLSS, ray tracing and keyboard/mouse support.",
+              "missing": [
+                "同一构建、同一测试的独立可复核证据",
+                "连续30分钟无崩溃"
+              ]
+            }
+          ]
+        },
+        "port": {
+          "stage": 6,
+          "verification": "self-reported",
+          "fps": 25,
+          "world": 1,
+          "playable": 1,
+          "gpu": [],
+          "reference_score": 20.0,
+          "reference_rank": 11,
+          "archived": false,
+          "unavailable": false,
+          "story": 0.1,
+          "render": 0.75,
+          "stability": "rarely",
+          "tier": "tracked",
+          "basedOn": [],
+          "url": "https://portwatch-vi.xyz/#effort-ravana",
+          "note": "Rust compatibility layer that runs one unnamed Xbox Series game natively on Windows. It claims the story is playable at 20–30 fps on an RTX 5070 laptop, with DLSS, ray tracing and keyboard/mouse support.",
+          "listing": "listed",
+          "source_health": "ok"
+        },
+        "repository": {
+          "pushed": "2026-12-19T17:27:15Z",
+          "archived": false,
+          "fork": false,
+          "repo": "iamsandakelum/ravana"
+        }
+      },
+      "prev": "b553a659712498873b6ae362e90a29fdeabaa3a609b4375f253716be954b6ec8",
+      "hash": "a307b4aa361bddb632d329d9f42cb06fdf0b7438f99ad1db6883fc8a06fb7c0b"
+    },
+    {
+      "seq": 11496,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "project_changed",
+      "project": "scarlight",
+      "before": {
+        "name": "Scarlight",
+        "repo": "pablogonz12/Scarlight",
+        "status": "tracked",
+        "score": {
+          "source": "race",
+          "stage": 5,
+          "reported": 15,
+          "strict": 9,
+          "source_health": "ok",
+          "fps": null,
+          "fps_basis": null,
+          "minutes": null,
+          "control": false,
+          "confidence": "C · 第三方转述",
+          "evidence_grade": "C",
+          "dimensions": {
+            "stage": 15,
+            "fps": null,
+            "render": null,
+            "story": null,
+            "stability": null,
+            "control": null
+          },
+          "components": {
+            "stage": 9.0
+          },
+          "coverage": 20,
+          "url": "https://vuyp.github.io/gta6-pc-race/",
+          "note": "Scarlight Steam compatibility tool for Linux based on VIctory and victory-fork, through Mesa's open-source drivers Tested on Linux · AMD Stage 5 of 7: Recognisable picture Its README, rewritten on 25 November as a Steam compatibility tool for Linux, reports a title it does not name with its world shown only partly, lit and textured in places and dark in much of the scene, at 1.5 to 3 frames a second in a fixed test scene and as little as 0.1 in busy ones o",
+          "missing": [
+            "同一构建、同一测试的独立可复核证据",
+            "持续游戏内20 FPS",
+            "连续30分钟无崩溃",
+            "可控角色"
+          ],
+          "halted": false,
+          "status": "tracked",
+          "eligible": true,
+          "policy": "6.0",
+          "playable": false,
+          "alternatives": [
+            {
+              "source": "race",
+              "stage": 5,
+              "reported": 15,
+              "strict": 9,
+              "source_health": "ok",
+              "fps": null,
+              "fps_basis": null,
+              "minutes": null,
+              "control": false,
+              "confidence": "C · 第三方转述",
+              "evidence_grade": "C",
+              "dimensions": {
+                "stage": 15,
+                "fps": null,
+                "render": null,
+                "story": null,
+                "stability": null,
+                "control": null
+              },
+              "components": {
+                "stage": 9.0
+              },
+              "coverage": 20,
+              "url": "https://vuyp.github.io/gta6-pc-race/",
+              "note": "Scarlight Steam compatibility tool for Linux based on VIctory and victory-fork, through Mesa's open-source drivers Tested on Linux · AMD Stage 5 of 7: Recognisable picture Its README, rewritten on 25 November as a Steam compatibility tool for Linux, reports a title it does not name with its world shown only partly, lit and textured in places and dark in much of the scene, at 1.5 to 3 frames a second in a fixed test scene and as little as 0.1 in busy ones o",
+              "missing": [
+                "同一构建、同一测试的独立可复核证据",
+                "持续游戏内20 FPS",
+                "连续30分钟无崩溃",
+                "可控角色"
+              ]
+            }
+          ]
+        },
+        "race": {
+          "stage": 5,
+          "reference_rank": 39,
+          "url": "https://vuyp.github.io/gta6-pc-race/",
+          "verification": "第三方汇总",
+          "note": "Scarlight Steam compatibility tool for Linux based on VIctory and victory-fork, through Mesa's open-source drivers Tested on Linux · AMD Stage 5 of 7: Recognisable picture Its README, rewritten on 25 November as a Steam compatibility tool for Linux, reports a title it does not name with its world shown only partly, lit and textured in places and dark in much of the scene, at 1.5 to 3 frames a second in a fixed test scene and as little as 0.1 in busy ones o",
+          "metrics": {
+            "fps": null,
+            "fps_basis": null,
+            "control": null,
+            "minutes": null,
+            "note": "Conservative extraction; not a joint-test verification."
+          },
+          "halted": false,
+          "unavailable": false,
+          "listing": "listed",
+          "source_health": "ok"
+        },
+        "repository": {
+          "pushed": "2026-12-17T23:36:52Z",
+          "archived": false,
+          "fork": false,
+          "repo": "pablogonz12/ScarLight"
+        }
+      },
+      "after": {
+        "name": "Scarlight",
+        "repo": "pablogonz12/Scarlight",
+        "status": "tracked",
+        "score": {
+          "source": "race",
+          "stage": 5,
+          "reported": 15,
+          "strict": 9,
+          "source_health": "ok",
+          "fps": null,
+          "fps_basis": null,
+          "minutes": null,
+          "control": false,
+          "confidence": "C · 第三方转述",
+          "evidence_grade": "C",
+          "dimensions": {
+            "stage": 15,
+            "fps": null,
+            "render": null,
+            "story": null,
+            "stability": null,
+            "control": null
+          },
+          "components": {
+            "stage": 9.0
+          },
+          "coverage": 20,
+          "url": "https://vuyp.github.io/gta6-pc-race/",
+          "note": "Scarlight Steam compatibility tool for Linux based on VIctory and victory-fork, through Mesa's open-source drivers Tested on Linux · AMD Stage 5 of 7: Recognisable picture Its README, rewritten on 25 November as a Steam compatibility tool for Linux, reports a title it does not name with its world shown only partly, lit and textured in places and dark in much of the scene, at 1.5 to 3 frames a second in a fixed test scene and as little as 0.1 in busy ones o",
+          "missing": [
+            "同一构建、同一测试的独立可复核证据",
+            "持续游戏内20 FPS",
+            "连续30分钟无崩溃",
+            "可控角色"
+          ],
+          "halted": false,
+          "status": "tracked",
+          "eligible": true,
+          "policy": "6.0",
+          "playable": false,
+          "alternatives": [
+            {
+              "source": "race",
+              "stage": 5,
+              "reported": 15,
+              "strict": 9,
+              "source_health": "ok",
+              "fps": null,
+              "fps_basis": null,
+              "minutes": null,
+              "control": false,
+              "confidence": "C · 第三方转述",
+              "evidence_grade": "C",
+              "dimensions": {
+                "stage": 15,
+                "fps": null,
+                "render": null,
+                "story": null,
+                "stability": null,
+                "control": null
+              },
+              "components": {
+                "stage": 9.0
+              },
+              "coverage": 20,
+              "url": "https://vuyp.github.io/gta6-pc-race/",
+              "note": "Scarlight Steam compatibility tool for Linux based on VIctory and victory-fork, through Mesa's open-source drivers Tested on Linux · AMD Stage 5 of 7: Recognisable picture Its README, rewritten on 25 November as a Steam compatibility tool for Linux, reports a title it does not name with its world shown only partly, lit and textured in places and dark in much of the scene, at 1.5 to 3 frames a second in a fixed test scene and as little as 0.1 in busy ones o",
+              "missing": [
+                "同一构建、同一测试的独立可复核证据",
+                "持续游戏内20 FPS",
+                "连续30分钟无崩溃",
+                "可控角色"
+              ]
+            }
+          ]
+        },
+        "race": {
+          "stage": 5,
+          "reference_rank": 39,
+          "url": "https://vuyp.github.io/gta6-pc-race/",
+          "verification": "第三方汇总",
+          "note": "Scarlight Steam compatibility tool for Linux based on VIctory and victory-fork, through Mesa's open-source drivers Tested on Linux · AMD Stage 5 of 7: Recognisable picture Its README, rewritten on 25 November as a Steam compatibility tool for Linux, reports a title it does not name with its world shown only partly, lit and textured in places and dark in much of the scene, at 1.5 to 3 frames a second in a fixed test scene and as little as 0.1 in busy ones o",
+          "metrics": {
+            "fps": null,
+            "fps_basis": null,
+            "control": null,
+            "minutes": null,
+            "note": "Conservative extraction; not a joint-test verification."
+          },
+          "halted": false,
+          "unavailable": false,
+          "listing": "listed",
+          "source_health": "ok"
+        },
+        "repository": {
+          "pushed": "2026-12-19T12:54:54Z",
+          "archived": false,
+          "fork": false,
+          "repo": "pablogonz12/ScarLight"
+        }
+      },
+      "prev": "a307b4aa361bddb632d329d9f42cb06fdf0b7438f99ad1db6883fc8a06fb7c0b",
+      "hash": "5d2270c6c6f0bb91b9e5d0d23063a2722b7dab6b4a716b9f7c7968992eef52a3"
+    },
+    {
+      "seq": 11497,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "candidate",
+      "project": "KevvoMar/GTA-At-Home",
+      "before": null,
+      "after": {
+        "name": "GTA-At-Home",
+        "repo": "KevvoMar/GTA-At-Home",
+        "url": "https://github.com/KevvoMar/GTA-At-Home",
+        "updated": "2026-12-19T18:50:08Z",
+        "description": "GTA at home",
+        "first_seen": "2026-12-19T18:52:02+00:00",
+        "last_seen": "2026-12-19T18:52:02+00:00",
+        "status": "candidate"
+      },
+      "prev": "5d2270c6c6f0bb91b9e5d0d23063a2722b7dab6b4a716b9f7c7968992eef52a3",
+      "hash": "107217df4a0e4aebc4c88060eac374b265c18a7d265d9977ff27b34729d135bf"
+    },
+    {
+      "seq": 11498,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "candidate",
+      "project": "sugyua/gta6-ports-launcher",
+      "before": null,
+      "after": {
+        "name": "gta6-ports-launcher",
+        "repo": "sugyua/gta6-ports-launcher",
+        "url": "https://github.com/sugyua/gta6-ports-launcher",
+        "updated": "2026-12-19T18:35:03Z",
+        "description": "",
+        "first_seen": "2026-12-19T18:52:02+00:00",
+        "last_seen": "2026-12-19T18:52:02+00:00",
+        "status": "candidate"
+      },
+      "prev": "107217df4a0e4aebc4c88060eac374b265c18a7d265d9977ff27b34729d135bf",
+      "hash": "154a8917327e458dbf200ca1aa89c759cb0670e255b858d35080c459cf30def7"
+    },
+    {
+      "seq": 11499,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "candidate",
+      "project": "ayozetr/smirnoff-vICE",
+      "before": null,
+      "after": {
+        "name": "smirnoff-vICE",
+        "repo": "ayozetr/smirnoff-vICE",
+        "url": "https://github.com/ayozetr/smirnoff-vICE",
+        "updated": "2026-12-19T18:43:26Z",
+        "description": "Xbox Series compatibility layer based on VODKA (private)",
+        "first_seen": "2026-12-19T18:52:02+00:00",
+        "last_seen": "2026-12-19T18:52:02+00:00",
+        "status": "candidate"
+      },
+      "prev": "154a8917327e458dbf200ca1aa89c759cb0670e255b858d35080c459cf30def7",
+      "hash": "764856d834308d09791177b805b71ad38be5349883ca7baa9df1aef4a83d8344"
+    },
+    {
+      "seq": 11500,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "candidate",
+      "project": "GitHelix/leonida-joyride",
+      "before": null,
+      "after": {
+        "name": "leonida-joyride",
+        "repo": "GitHelix/leonida-joyride",
+        "url": "https://github.com/GitHelix/leonida-joyride",
+        "updated": "2026-12-19T17:55:03Z",
+        "description": "GTA 6 Leonida Discord Rich Presence: area, activity, wanted level, character and workouts. Native mod for VODKA and LarpCity.",
+        "first_seen": "2026-12-19T18:52:02+00:00",
+        "last_seen": "2026-12-19T18:52:02+00:00",
+        "status": "candidate"
+      },
+      "prev": "764856d834308d09791177b805b71ad38be5349883ca7baa9df1aef4a83d8344",
+      "hash": "f9496dd02ed98e8d357c036098cdeb91f3c4324c65926d1a1263022ab4b27492"
+    },
+    {
+      "seq": 11501,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "candidate",
+      "project": "emilionavarro/gta6-wheel-rpm",
+      "before": null,
+      "after": {
+        "name": "gta6-wheel-rpm",
+        "repo": "emilionavarro/gta6-wheel-rpm",
+        "url": "https://github.com/emilionavarro/gta6-wheel-rpm",
+        "updated": "2026-12-19T17:20:39Z",
+        "description": "A 60 Hz tachometer, shift lights and adjustable HUD opacity for GTA VI story mode. Based on kipavy/gta6-wheel, with optional shared SDL3 input for the Logitech G29.",
+        "first_seen": "2026-12-19T18:52:02+00:00",
+        "last_seen": "2026-12-19T18:52:02+00:00",
+        "status": "candidate"
+      },
+      "prev": "f9496dd02ed98e8d357c036098cdeb91f3c4324c65926d1a1263022ab4b27492",
+      "hash": "e98424f7d50125b51ad8a59e6923477b9be178c2cf6d717ccced2780a2a39fef"
+    },
+    {
+      "seq": 11502,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "candidate",
+      "project": "Apparitioniupersist/GTA-VI-PC-PORT",
+      "before": null,
+      "after": {
+        "name": "GTA-VI-PC-PORT",
+        "repo": "Apparitioniupersist/GTA-VI-PC-PORT",
+        "url": "https://github.com/Apparitioniupersist/GTA-VI-PC-PORT",
+        "updated": "2026-12-19T15:51:36Z",
+        "description": "Gta 6 PC Port 2026 pre-configured environment for seamless local workstation deployment.",
+        "first_seen": "2026-12-19T18:52:02+00:00",
+        "last_seen": "2026-12-19T18:52:02+00:00",
+        "status": "candidate"
+      },
+      "prev": "e98424f7d50125b51ad8a59e6923477b9be178c2cf6d717ccced2780a2a39fef",
+      "hash": "919396876654876a09f3f52b60492c4ea1ab40b6baacb56f13a4ad376398e7f7"
+    },
+    {
+      "seq": 11503,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "candidate",
+      "project": "dsancalm/ps5-payloads-mirror-old",
+      "before": null,
+      "after": {
+        "name": "ps5-payloads-mirror-old",
+        "repo": "dsancalm/ps5-payloads-mirror-old",
+        "url": "https://github.com/dsancalm/ps5-payloads-mirror-old",
+        "updated": "2026-12-19T17:14:23Z",
+        "description": "Mirror unificado de payloads de PS5",
+        "first_seen": "2026-12-19T18:52:02+00:00",
+        "last_seen": "2026-12-19T18:52:02+00:00",
+        "status": "candidate"
+      },
+      "prev": "919396876654876a09f3f52b60492c4ea1ab40b6baacb56f13a4ad376398e7f7",
+      "hash": "b80fc430785beec3da4a4995db419c6e3bc6289a67a3212478feb72249433716"
+    },
+    {
+      "seq": 11504,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "candidate",
+      "project": "d1ll3x3/Topper-Trainer",
+      "before": null,
+      "after": {
+        "name": "Topper-Trainer",
+        "repo": "d1ll3x3/Topper-Trainer",
+        "url": "https://github.com/d1ll3x3/Topper-Trainer",
+        "updated": "2026-12-19T16:31:39Z",
+        "description": "Topper Trainer: a trainer for GTA VI. Native PengVIn mod, plus builds for larp and vodka. Port of gta6master (MIT).",
+        "first_seen": "2026-12-19T18:52:02+00:00",
+        "last_seen": "2026-12-19T18:52:02+00:00",
+        "status": "candidate"
+      },
+      "prev": "b80fc430785beec3da4a4995db419c6e3bc6289a67a3212478feb72249433716",
+      "hash": "07c4699f8879b8a8f37cf16e470b4e2bad4f6d772cd599c3207329b25b819de4"
+    },
+    {
+      "seq": 11505,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "f50cdac45b12666c6f10",
+        "source": "GitHub commit",
+        "title": "Brings in diagnostics from flicker-hunt (ee2d6bbc..f63489d8): kept frames name each texture by its title address, and RAVANA_CAPTURE_ONLY keeps only the textures it names by address or shape, with their raw bytes, over bursts of up to 1,200 frames; the calls list tells each barrier call's scopes and each cache action; RAVANA_FREEZE_SCALE holds the world by t",
+        "when": "2026-12-19T01:27:35Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/de460fa4ab7cbba56b29a91632631cc73a33e944",
+        "project": "iamsandakelum/ravana",
+        "category": "图形",
+        "note": "",
+        "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+        "first_seen": "2026-12-19T18:52:02+00:00"
+      },
+      "prev": "07c4699f8879b8a8f37cf16e470b4e2bad4f6d772cd599c3207329b25b819de4",
+      "hash": "257d14875c39b2ecc00a8fa4383afc1faa7854949446f7d05328f543d12c6f60"
+    },
+    {
+      "seq": 11506,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "81190e5db62b9af8f27e",
+        "source": "GitHub commit",
+        "title": "RAVANA_FREEZE_SCALE's row and module say that the game's clock still moves about a third of a millisecond a frame at scale 0: a check run of a213452d held the new scale with nothing written over it, and the clock moved 8 to 12 ms a second at 30 frames a second, as the earlier slot's run did at 15. The time of day stood.",
+        "when": "2026-12-19T01:19:04Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/f63489d8af708d47a52fec95ae16b4b1ea5eb0f4",
+        "project": "iamsandakelum/ravana",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-19T18:52:02+00:00"
+      },
+      "prev": "257d14875c39b2ecc00a8fa4383afc1faa7854949446f7d05328f543d12c6f60",
+      "hash": "1b6237392a813b0d9137a78b4a4a0cfb2d8f2327be8bdf3b565aacaeab62fafa"
+    },
+    {
+      "seq": 11507,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "f7287235067214c8a097",
+        "source": "GitHub commit",
+        "title": "RAVANA_FREEZE_SCALE holds the time scale the game sets only as two of its states start and end, where it held the one beside it, which the game sets every frame: in a 40-second hold it was written over 641 times and the game's clock still moved 4 to 9 ms a second. The timer update's read of the new scale and one of the game's writes of it are checked first. ",
+        "when": "2026-12-19T00:52:07Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/a213452d65f3894f688a2a96e48f944572950339",
+        "project": "iamsandakelum/ravana",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-19T18:52:02+00:00"
+      },
+      "prev": "1b6237392a813b0d9137a78b4a4a0cfb2d8f2327be8bdf3b565aacaeab62fafa",
+      "hash": "9fc3b551a9575db7d89bd7db23e10f73942c36bdf0c6dcfb15999750a1b935ca"
+    },
+    {
+      "seq": 11508,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "f1f3bd6fbf8d2b086906",
+        "source": "GitHub commit",
+        "title": "RAVANA_FREEZE_SCALE holds the world for RAVANA_FREEZE by the game's own time scale instead of its pause: one of the seven scales the timer update takes the least of each frame as the step of the game's clock is held at the value given, 0 to 1, and given back after the window, so at 0 nothing moves while every pass of play is drawn, the sun's shadow cascades ",
+        "when": "2026-12-18T23:10:37Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/99d881b5d7ef57494e5f30e3c0cfbc53ab1c3298",
+        "project": "iamsandakelum/ravana",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-19T18:52:02+00:00"
+      },
+      "prev": "9fc3b551a9575db7d89bd7db23e10f73942c36bdf0c6dcfb15999750a1b935ca",
+      "hash": "1c80b0afa962db03927a34f364df87bc26049e8c77168010b8640d48cc485593"
+    },
+    {
+      "seq": 11509,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "5735b21b38575cce70e4",
+        "source": "GitHub commit",
+        "title": "A kept frame's calls list tells each barrier call of the game's with the scopes passed to the card, each wait for earlier work, and each cache action, which records nothing with the game's scopes; and the calls RAVANA_CAPTURE_AT watches keep only the textures RAVANA_CAPTURE_ONLY names where it names any, so the outputs of a few passes can be followed call by",
+        "when": "2026-12-18T22:14:08Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/ef8e4651ff33e1fd6572e1c430743630badad45c",
+        "project": "iamsandakelum/ravana",
+        "category": "图形",
+        "note": "",
+        "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+        "first_seen": "2026-12-19T18:52:02+00:00"
+      },
+      "prev": "1c80b0afa962db03927a34f364df87bc26049e8c77168010b8640d48cc485593",
+      "hash": "02f9683a33ccfc1024e5ff5533cf740ce79ab2b0a6b80df9af06d3f1ee7e6328"
+    },
+    {
+      "seq": 11510,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "1627fbb2b53bc786af7f",
+        "source": "GitHub commit",
+        "title": "RAVANA_CAPTURE_ONLY takes shapes too, f<format>-<width>x<height>, keeping every texture of that format and size, as the title addresses of a pass's textures differ from run to run. FLAGS.md: its row says so. Tests: addresses and shapes read, the rest left out; capture tests 11 passed.",
+        "when": "2026-12-18T20:58:15Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/b350b62cc37401837f360bd99f1a26f4e2afcd2e",
+        "project": "iamsandakelum/ravana",
+        "category": "图形",
+        "note": "",
+        "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+        "first_seen": "2026-12-19T18:52:02+00:00"
+      },
+      "prev": "02f9683a33ccfc1024e5ff5533cf740ce79ab2b0a6b80df9af06d3f1ee7e6328",
+      "hash": "f91a3cd39e23b60aaf5924dd5f25a639cacbc82c82d8a76e074ffd4b6c265c3c"
+    },
+    {
+      "seq": 11511,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "6a3ecb4261b40eca3af7",
+        "source": "GitHub commit",
+        "title": "Kept frames name each texture they keep by its title address, in the calls list's first-write lines and in the file names, so one texture is found again in every frame whatever order the lists first write in; with RAVANA_CAPTURE_ONLY naming title addresses, a kept frame keeps only those textures, as PNG files and their raw bytes in .bin files, and no calls l",
+        "when": "2026-12-18T20:27:43Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/ee2d6bbc49885f895c9a138f993b6b59b06de990",
+        "project": "iamsandakelum/ravana",
+        "category": "图形",
+        "note": "",
+        "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+        "first_seen": "2026-12-19T18:52:02+00:00"
+      },
+      "prev": "f91a3cd39e23b60aaf5924dd5f25a639cacbc82c82d8a76e074ffd4b6c265c3c",
+      "hash": "d1a63fd03f617c2eeff3de8d40c61827f2862a98057d18cf29a697055aba81dd"
+    },
+    {
+      "seq": 11512,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "c4b401079ae7a232bf7e",
+        "source": "GitHub commit",
+        "title": "Brings in RAVANA_FREEZE from world-freeze (c637e09e, e28ddafa): a diagnostic that holds the whole world still for a window, the game's own pause asked as its scripts ask it, after the timer's code is checked byte for byte, while frames keep being drawn and the upscaler's jitter goes on, so a burst shows what changes when nothing moves.",
+        "when": "2026-12-18T19:33:06Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/c9ddf992059c19a860d7a0d4d84cab306db0eabd",
+        "project": "iamsandakelum/ravana",
+        "category": "稳定性",
+        "note": "",
+        "analysis": "涉及运行稳定性；需要核对持续时长及是否发生崩溃。",
+        "first_seen": "2026-12-19T18:52:02+00:00"
+      },
+      "prev": "d1a63fd03f617c2eeff3de8d40c61827f2862a98057d18cf29a697055aba81dd",
+      "hash": "8c3061626efb016e527f316f85d082d847d5d18bcaa0f8111626d5c210a97e59"
+    },
+    {
+      "seq": 11513,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "8d73e2f7dfbb3ef64dd0",
+        "source": "GitHub commit",
+        "title": "FLAGS.md: RAVANA_FREEZE's row says what a frozen run of the market-street save showed: the game's clock, its frames and the time of day stood for the 24 seconds asked while the loop drew 32 to 34 frames a second, the upscaler's jitter kept its full spread and the streamed memory went on, so the burst showed the drawing's own changes alone; it asks for the pa",
+        "when": "2026-12-18T19:15:37Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/e28ddafa3751d71e3befe3933e391d561f9ca591",
+        "project": "iamsandakelum/ravana",
+        "category": "稳定性",
+        "note": "",
+        "analysis": "涉及运行稳定性；需要核对持续时长及是否发生崩溃。",
+        "first_seen": "2026-12-19T18:52:02+00:00"
+      },
+      "prev": "8c3061626efb016e527f316f85d082d847d5d18bcaa0f8111626d5c210a97e59",
+      "hash": "451941c6f24e3042a6c36e56b439bbca44a76ba79dc5c3d201caf31f6e3916d1"
+    },
+    {
+      "seq": 11514,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "1ee38bcc05e28105d1c9",
+        "source": "GitHub commit",
+        "title": "Brings in the flicker tool's map from flicker-map (627d1227): ravana-bench flicker --map writes flicker-map.png into each burst folder, red where a pixel spreads over the burst.",
+        "when": "2026-12-18T19:10:03Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/d4e05fc500ffea6a28921583e0064ddfcc8df76f",
+        "project": "iamsandakelum/ravana",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-19T18:52:02+00:00"
+      },
+      "prev": "451941c6f24e3042a6c36e56b439bbca44a76ba79dc5c3d201caf31f6e3916d1",
+      "hash": "a45e8d3a340bca1439431c46ebdc6da407fcb4e9cdce49ee5f7f2a033c087fa4"
+    },
+    {
+      "seq": 11515,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "cd5b443a699649c7cd9b",
+        "source": "GitHub commit",
+        "title": "Each of the game's threads hands its binds and writes to the views' own thread through a ring only it writes and only that thread reads (RAVANA_VIEWS_APART_RING, on unless 0), with no lock and no fence, where every hand took its queue's lock, whose line the views' thread took back at every look of its 200 microseconds of looking, and then a full fence before",
+        "when": "2026-12-18T19:06:41Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/9999022d078aff4776abfb221e29522cfa162a23",
+        "project": "iamsandakelum/ravana",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-19T18:52:02+00:00"
+      },
+      "prev": "a45e8d3a340bca1439431c46ebdc6da407fcb4e9cdce49ee5f7f2a033c087fa4",
+      "hash": "d243223aafa324dd54a284bab3bc720e8c6d84bd80202ec0c97e65cfb65e0a4b"
+    },
+    {
+      "seq": 11516,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "08328969536aabce0b1b",
+        "source": "GitHub commit",
+        "title": "RAVANA_FREEZE=seconds,length holds the whole world still for that many seconds from that many seconds after the game opens its input, its frames still drawn, so a burst kept with RAVANA_CAPTURE_BURST and measured with ravana-bench flicker shows what flashes with nothing moving. Ravana writes the two request bytes the game's own pause function at 0x2226A50 wr",
+        "when": "2026-12-18T19:05:59Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/c637e09ebc0b366971f2e6811e69df9b9ea33f41",
+        "project": "iamsandakelum/ravana",
+        "category": "玩法",
+        "note": "",
+        "analysis": "涉及交互或任务；需要可重复的实机证据。",
+        "first_seen": "2026-12-19T18:52:02+00:00"
+      },
+      "prev": "d243223aafa324dd54a284bab3bc720e8c6d84bd80202ec0c97e65cfb65e0a4b",
+      "hash": "289782bf32d3a31adb37e25dc9bd6f8cb3291f313d869b4b4261ec6f72eb7eb4"
+    },
+    {
+      "seq": 11517,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "bc2c75b22d2bbd9f9ff8",
+        "source": "GitHub commit",
+        "title": "The registry of the game's shader-visible descriptor heaps is kept whole in 16 shards, each behind a lock on lines of memory of its own (RAVANA_HEAP_REGISTRY_SHARDED, on unless 0): a thread reads only the shard it was given in turn at its first look, and a heap made or let go changes every shard one after another, each held for writing, so once a heap is out",
+        "when": "2026-12-18T18:56:10Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/85572445a206c69caf7136c49bcb2a6ee1a43206",
+        "project": "iamsandakelum/ravana",
+        "category": "稳定性",
+        "note": "",
+        "analysis": "涉及运行稳定性；需要核对持续时长及是否发生崩溃。",
+        "first_seen": "2026-12-19T18:52:02+00:00"
+      },
+      "prev": "289782bf32d3a31adb37e25dc9bd6f8cb3291f313d869b4b4261ec6f72eb7eb4",
+      "hash": "7f6d7cc1478a3cf1151af7466560d0f5e3bc6e4c5390746dd743116dd450463d"
+    },
+    {
+      "seq": 11518,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "10ad5f885c3754890bdb",
+        "source": "GitHub commit",
+        "title": "A placed view's pattern takes its place among those its thread holds from a hash of its words eight bytes at a time in four lanes that do not wait on one another (RAVANA_PATTERNS_HASH_WIDE, on unless 0), where one word after another took a chain of 30 multiplies, each waiting on the last. In the in-game profile of the busy streets on release-b4fe2bf9 descrip",
+        "when": "2026-12-18T18:46:14Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/b14062c737671a6fae61b7aa1aa9ed3c929b5e2b",
+        "project": "iamsandakelum/ravana",
+        "category": "性能",
+        "note": "",
+        "analysis": "涉及速度变化；需要核对游戏内 FPS、硬件及统计口径。",
+        "first_seen": "2026-12-19T18:52:02+00:00"
+      },
+      "prev": "7f6d7cc1478a3cf1151af7466560d0f5e3bc6e4c5390746dd743116dd450463d",
+      "hash": "3766e43885bcb1adb5f0d39b0c94d2fb35405313d7c065bba28823decf0c0615"
+    },
+    {
+      "seq": 11519,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "fdf2232b5488c6ccf21b",
+        "source": "GitHub commit",
+        "title": "The heap hooks read the game's bytes, words and pointers with one guarded load each (RAVANA_SAFE_LOADS, on unless 0), where every such read was ravana_safe_copy, a rep movsb that costs more to start than to move one to eight bytes. In the in-game profile of the busy streets on release-b4fe2bf9 the copies under heap::material_binding and its instances, a doze",
+        "when": "2026-12-18T18:42:05Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/36b8d8884997c3b2327bfdc44208e16410e7fa45",
+        "project": "iamsandakelum/ravana",
+        "category": "性能",
+        "note": "",
+        "analysis": "涉及速度变化；需要核对游戏内 FPS、硬件及统计口径。",
+        "first_seen": "2026-12-19T18:52:02+00:00"
+      },
+      "prev": "3766e43885bcb1adb5f0d39b0c94d2fb35405313d7c065bba28823decf0c0615",
+      "hash": "0f678c5b9c83b4171c665751146fab1117c7221bdbc67aab0311164f800d6832"
+    },
+    {
+      "seq": 11520,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "ed49b8c51285a2dac588",
+        "source": "GitHub commit",
+        "title": "The game's announcements of at most 4 KiB of its fed graphics heap go on the announcing thread's own lane (RAVANA_FEED_LANES, on unless 0), where every announcement took the feed's lock to cut its copies. In the in-game profile of the busy streets on release-b4fe2bf9 the game's threads waited on that lock and woke one another for 7.5% of their time inside Ra",
+        "when": "2026-12-18T18:29:39Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/8166e5205cb3a86b3bbbf0303a2f8b83f9127767",
+        "project": "iamsandakelum/ravana",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-19T18:52:02+00:00"
+      },
+      "prev": "0f678c5b9c83b4171c665751146fab1117c7221bdbc67aab0311164f800d6832",
+      "hash": "dcc8cdde636e3c847d73c82e034a766b3e30316dbffa37db711b217343b13043"
+    },
+    {
+      "seq": 11521,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "d1b044d72ec58b6f0aa0",
+        "source": "GitHub commit",
+        "title": "ravana-bench flicker --map writes each burst folder's flicker-map.png: its first picture dimmed to a third of its grey, red where a pixel spreads over the burst, 12 levels of red a level of spread, so where a burst flashes shows; with --area the map covers the area. Test: a burst whose one column flashes by 100 levels maps red there and grey where it holds s",
+        "when": "2026-12-18T18:11:27Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/627d12273ed66fe39cafee01e03b4ec1dac96a35",
+        "project": "iamsandakelum/ravana",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-19T18:52:02+00:00"
+      },
+      "prev": "dcc8cdde636e3c847d73c82e034a766b3e30316dbffa37db711b217343b13043",
+      "hash": "f7d699a5fd3c3e09f7468b9aedb4a392084a64fce4521080aa31709df9dcc0ba"
+    },
+    {
+      "seq": 11522,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "44e820bb88c13d86bd08",
+        "source": "GitHub commit",
+        "title": "FLAGS.md: RAVANA_CARD_WAIT_LIMIT's row tells the line a wait standing 5 seconds now gives, what every wait on the card and the threads it waits on stand at, in shorter sentences; RAVANA_STACKS's names ravana-bench stacks, which names Ravana's frames in those stacks from the PDB of the build that ran.",
+        "when": "2026-12-18T15:26:35Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/b4fe2bf99609e5753ee8de9dc2de6315366f3a93",
+        "project": "iamsandakelum/ravana",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-19T18:52:02+00:00"
+      },
+      "prev": "f7d699a5fd3c3e09f7468b9aedb4a392084a64fce4521080aa31709df9dcc0ba",
+      "hash": "8aedfca076dddbfe6d4f7b9319ab8a485e31a28761107e51f649d39cc0e05e2e"
+    },
+    {
+      "seq": 11523,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "16d756aef478d991058b",
+        "source": "GitHub commit",
+        "title": "A wait of Ravana's for the card that stands 5 seconds also tells, at most once a minute, what every wait on the card and the threads it waits on stand at (RAVANA_CARD_WAIT_LIMIT): the submit fences, with the value the card set each to, the highest signalled and numbered and the submission lock; each wait standing by thread and value, those whose signal is no",
+        "when": "2026-12-18T15:25:41Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/a7c97eee9e35a4aa6fcfd4ef4e363b10a6a6c7e6",
+        "project": "iamsandakelum/ravana",
+        "category": "稳定性",
+        "note": "",
+        "analysis": "涉及运行稳定性；需要核对持续时长及是否发生崩溃。",
+        "first_seen": "2026-12-19T18:52:02+00:00"
+      },
+      "prev": "8aedfca076dddbfe6d4f7b9319ab8a485e31a28761107e51f649d39cc0e05e2e",
+      "hash": "95c144ce72873a094348fe4bdf63690477fd974b967ba1e4727d5f114dcd6cd6"
+    },
+    {
+      "seq": 11524,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "1177f27dd297b12159c1",
+        "source": "GitHub commit",
+        "title": "Past the releasing thread's bound a caller never waits for the card (RAVANA_RELEASE_NEVER_WAITS, on unless 0): it drops its own at once where the card has run the submission it waits for, else hands it to the thread all the same and raises the thread to normal priority, which sets itself below normal again once less than the bound waits. Two of 33 test runs ",
+        "when": "2026-12-18T15:19:44Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/d6e0e2202094b38fb70845fc1b66073c48c15143",
+        "project": "iamsandakelum/ravana",
+        "category": "玩法",
+        "note": "",
+        "analysis": "涉及交互或任务；需要可重复的实机证据。",
+        "first_seen": "2026-12-19T18:52:02+00:00"
+      },
+      "prev": "95c144ce72873a094348fe4bdf63690477fd974b967ba1e4727d5f114dcd6cd6",
+      "hash": "37d384fdcd097cf4447635a6c120371f66e6add4814b14123149a2db50bf04a0"
+    },
+    {
+      "seq": 11525,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "07bbf6b0bd033ba548e0",
+        "source": "GitHub commit",
+        "title": "ravana-bench stacks <log> --pdb <file> [--threads <names>] [--all] names the runtime library's frames in the thread stacks a log gave (RAVANA_STALL_STACKS, RAVANA_STACKS) from the PDB of the build that ran, loaded alone, so neither the library nor the ravana.exe it was built into is needed: each frame's function with the functions inlined at that place befor",
+        "when": "2026-12-18T15:17:56Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/e8b21051e93e7fa33f68c60cabaa54b72406093c",
+        "project": "iamsandakelum/ravana",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-19T18:52:02+00:00"
+      },
+      "prev": "37d384fdcd097cf4447635a6c120371f66e6add4814b14123149a2db50bf04a0",
+      "hash": "e3ad1cfee063ec2e92d975c9b4e6b3720472a4d91feeb422a8d39e6b3cdf6425"
+    },
+    {
+      "seq": 11526,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "0ce2e80ad444ce314530",
+        "source": "GitHub commit",
+        "title": "Brings in the README performance figures from main (fe4b4986): the city at a median of about 26 fps from a two-hour session with 0.9.0-beta1, about 11 GB of RAM.",
+        "when": "2026-12-18T14:12:48Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/08987e2672ab42b9a93f38c02b488481333a399e",
+        "project": "iamsandakelum/ravana",
+        "category": "性能",
+        "note": "",
+        "analysis": "涉及速度变化；需要核对游戏内 FPS、硬件及统计口径。",
+        "first_seen": "2026-12-19T18:52:02+00:00"
+      },
+      "prev": "e3ad1cfee063ec2e92d975c9b4e6b3720472a4d91feeb422a8d39e6b3cdf6425",
+      "hash": "95ef737a2786f688555c36fc2947fdf77da92bcd2eb7593600b4a4b7a27d2dfb"
+    },
+    {
+      "seq": 11527,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "72523d72d621d97fd142",
+        "source": "GitHub commit",
+        "title": "The game's table fills and binds are counted on each of its threads and added to the line's totals 64 at a time (RAVANA_FILL_COUNTS_HELD, on unless 0), the line's speaker asked for only where a look finds none: every fill (descriptor::fills::filled, from the graphics and compute filling hooks), every bind taking or missing its note (noted) and every table to",
+        "when": "2026-12-18T14:09:17Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/8cdbb6323c30aac436ef0aaae1cbac48b29220f4",
+        "project": "iamsandakelum/ravana",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-19T18:52:02+00:00"
+      },
+      "prev": "95ef737a2786f688555c36fc2947fdf77da92bcd2eb7593600b4a4b7a27d2dfb",
+      "hash": "fd572925b66163e83e5dc999df2039e78007129d894a3d4b8b40cbb373bd9afb"
+    },
+    {
+      "seq": 11528,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "1925852e341d26346343",
+        "source": "GitHub commit",
+        "title": "A thread applying the game's list calls that finds no list in line looks for one for 30 microseconds before it sleeps (RAVANA_THIN_SPIN_US, 0 to 500, 0 sleeping at once), at most two threads at once, so a list the game hands over meanwhile goes to it with no wake. Every hand-over of a list not being applied woke a thread with notify_one, a WakeByAddressSingl",
+        "when": "2026-12-18T14:02:58Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/5c72fd7bad38926230edd4bcb5ac58912e10ee04",
+        "project": "iamsandakelum/ravana",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-19T18:52:02+00:00"
+      },
+      "prev": "fd572925b66163e83e5dc999df2039e78007129d894a3d4b8b40cbb373bd9afb",
+      "hash": "53371f640254db9dfdf430e8fe5c7545fc0f94567fd48c5203df834b0a09d419"
+    },
+    {
+      "seq": 11529,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "14fbe14ea5dcaed91895",
+        "source": "GitHub commit",
+        "title": "A list call setting 16 root constants or fewer keeps them among its own words written down (RAVANA_THIN_WORDS_IN_PLACE, on unless 0), in a size of 4 or of 16, where write_copied copied them into a vector of their own: an allocation on the game's thread at every SetGraphicsRoot32BitConstants and SetComputeRoot32BitConstants and a free on the list thread that ",
+        "when": "2026-12-18T14:00:10Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/84069417f7a673f356255813516e6e8ff43a7d95",
+        "project": "iamsandakelum/ravana",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-19T18:52:02+00:00"
+      },
+      "prev": "53371f640254db9dfdf430e8fe5c7545fc0f94567fd48c5203df834b0a09d419",
+      "hash": "757e9df2f70b8b812b8694824c981ebbced3a47873558ea6c2e8916f2d9eba71"
+    },
+    {
+      "seq": 11530,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "c93ab72ff47896e5cbc6",
+        "source": "GitHub commit",
+        "title": "The helpers and the landing helpers are counted once, as they start: memory::wide::helpers() passed count() to the OnceLock's start as an argument, so every hand-over to a helper asked Windows for the logical processors again (std::thread::available_parallelism) before finding the helpers already made, and landers() did the same. The in-game profile of the b",
+        "when": "2026-12-18T13:48:32Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/a5355a5bd6b122d2cd16a9796c97648f82b369dd",
+        "project": "iamsandakelum/ravana",
+        "category": "玩法",
+        "note": "",
+        "analysis": "涉及交互或任务；需要可重复的实机证据。",
+        "first_seen": "2026-12-19T18:52:02+00:00"
+      },
+      "prev": "757e9df2f70b8b812b8694824c981ebbced3a47873558ea6c2e8916f2d9eba71",
+      "hash": "e81000a80c34dc94ac0c18d61538e08c3be0a408f6a4ec9a659ce01e53e96471"
+    },
+    {
+      "seq": 11531,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "e6c6fd52b69c42f3a1ff",
+        "source": "GitHub commit",
+        "title": "The descriptor copies' line times one copy in 16 on each thread, its time standing for 16 (RAVANA_COPY_TIMES_SAMPLED, on unless 0), where every CopyDescriptorsSimple read the clock twice for it: in the in-game profile of the busy streets Instant::now and elapsed under descriptor::copy::simple took 0.93% of the game's threads' time inside Ravana, more than th",
+        "when": "2026-12-18T13:46:04Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/4acc0c6e83580a2702a62fa7c463e82578fdf779",
+        "project": "iamsandakelum/ravana",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-19T18:52:02+00:00"
+      },
+      "prev": "e81000a80c34dc94ac0c18d61538e08c3be0a408f6a4ec9a659ce01e53e96471",
+      "hash": "74d3ce9b3c6dfbac55dbb357b2ca37326ba89af004f121b8dbf7e16829f25bdf"
+    },
+    {
+      "seq": 11532,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "4908f501527bc547f4f8",
+        "source": "GitHub commit",
+        "title": "A pipeline keeps what the game's binds of it ask (RAVANA_PIPELINE_FACTS_KEPT, on unless 0): whether a stage of it is a bake shader is worked out once as it is made, where every SetPipelineState compared each stage's short hash with the nine bake shaders' (draw::bake::bakes_with, called from list::thin::pipeline_set, 1.6% of the game's threads' time inside Ra",
+        "when": "2026-12-18T13:43:19Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/bdfad3090bf24c14428ea56f325790359785afa7",
+        "project": "iamsandakelum/ravana",
+        "category": "图形",
+        "note": "",
+        "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+        "first_seen": "2026-12-19T18:52:02+00:00"
+      },
+      "prev": "74d3ce9b3c6dfbac55dbb357b2ca37326ba89af004f121b8dbf7e16829f25bdf",
+      "hash": "188180d44f4460f83143783c9412c0d3a3533da302765cea32d240aaca1daed9"
+    },
+    {
+      "seq": 11533,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "6c5ce9a01558bdcfcac1",
+        "source": "GitHub commit",
+        "title": "A list's first call after a hand-over or a reset takes a chunk with room for a whole chunk of calls (RAVANA_THIN_ROOM, on unless 0): a reset left the list's chunk with no room and a hand-over left it whatever spare the pool had, none when the pool was dry, and the game's thread grew it a step at a time, entries and words both, a reallocation and a copy at ev",
+        "when": "2026-12-18T13:35:46Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/e55a684b8ec8f555826bdddb7e363bbb340200af",
+        "project": "iamsandakelum/ravana",
+        "category": "玩法",
+        "note": "",
+        "analysis": "涉及交互或任务；需要可重复的实机证据。",
+        "first_seen": "2026-12-19T18:52:02+00:00"
+      },
+      "prev": "188180d44f4460f83143783c9412c0d3a3533da302765cea32d240aaca1daed9",
+      "hash": "dada83ffc7f63d1ac5db289d2344b7b49d2183f39405856dc7ca6ba5b0ee2f2f"
+    },
+    {
+      "seq": 11534,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "4f604cebfeaa7a894ff0",
+        "source": "GitHub commit",
+        "title": "The README's performance figures come from a two-hour session with 0.9.0-beta1: 97 minutes of play, mostly in the city, with the Series S profile, DLSS Performance, hardware ray tracing and a 60 fps cap, menus and loading screens left out. Light scenes ran at about 36 fps, the city at a median of 26 and the busiest tenth at about 19; 29% of the time at 30 fp",
+        "when": "2026-12-18T13:24:16Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/fe4b49860dd7430b4ff3e1475e561253c8209aee",
+        "project": "iamsandakelum/ravana",
+        "category": "性能",
+        "note": "",
+        "analysis": "涉及速度变化；需要核对游戏内 FPS、硬件及统计口径。",
+        "first_seen": "2026-12-19T18:52:02+00:00"
+      },
+      "prev": "dada83ffc7f63d1ac5db289d2344b7b49d2183f39405856dc7ca6ba5b0ee2f2f",
+      "hash": "f88d1852445ecf23acebc63b08901dd353a2f61c2a8186ba5634dd47ff8839e4"
+    },
+    {
+      "seq": 11535,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "event",
+      "project": "pablogonz12/Scarlight",
+      "before": null,
+      "after": {
+        "id": "c31e59a07cfeb3f41278",
+        "source": "GitHub PR",
+        "title": "perf(gpu): avoid range clones when a completed flight has nothing to close",
+        "when": "2026-12-19T12:16:35Z",
+        "url": "https://github.com/pablogonz12/ScarLight/pull/426",
+        "project": "pablogonz12/Scarlight",
+        "category": "开发动态",
+        "note": "PR open · 提案或合并记录，不等于实测突破",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-19T18:52:02+00:00"
+      },
+      "prev": "f88d1852445ecf23acebc63b08901dd353a2f61c2a8186ba5634dd47ff8839e4",
+      "hash": "d69ed4155f98f5694830cd54d2d59fafaa67af0d6dd95616ae6b7a574c14805c"
+    },
+    {
+      "seq": 11536,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "event",
+      "project": "pablogonz12/Scarlight",
+      "before": null,
+      "after": {
+        "id": "de6a25612c598a9b3301",
+        "source": "GitHub PR",
+        "title": "perf: preserve stable buffer view watches on partial descriptor updates",
+        "when": "2026-12-19T12:15:44Z",
+        "url": "https://github.com/pablogonz12/ScarLight/pull/425",
+        "project": "pablogonz12/Scarlight",
+        "category": "开发动态",
+        "note": "PR open · 提案或合并记录，不等于实测突破",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-19T18:52:02+00:00"
+      },
+      "prev": "d69ed4155f98f5694830cd54d2d59fafaa67af0d6dd95616ae6b7a574c14805c",
+      "hash": "0e3798925472044c490d41dfc20cd3e1a837a21a8ae7bbae0f245afbc003bee5"
+    },
+    {
+      "seq": 11537,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "event",
+      "project": "pablogonz12/Scarlight",
+      "before": null,
+      "after": {
+        "id": "67389a320211f49aa755",
+        "source": "GitHub PR",
+        "title": "Skip size ranking for single-choice submit queues (VODKA 0.8.1)",
+        "when": "2026-12-19T12:13:40Z",
+        "url": "https://github.com/pablogonz12/ScarLight/pull/424",
+        "project": "pablogonz12/Scarlight",
+        "category": "开发动态",
+        "note": "PR open · 提案或合并记录，不等于实测突破",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-19T18:52:02+00:00"
+      },
+      "prev": "0e3798925472044c490d41dfc20cd3e1a837a21a8ae7bbae0f245afbc003bee5",
+      "hash": "2fede46bc4314ace40f6c9e7cf01ebb50c39078bb292873bd0a0cb8cddd1c246"
+    },
+    {
+      "seq": 11538,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "event",
+      "project": "pablogonz12/Scarlight",
+      "before": null,
+      "after": {
+        "id": "86a69ab8bed76104b391",
+        "source": "GitHub PR",
+        "title": "Trial: reduce sparse-mapping waits on RADV without changing normal launches",
+        "when": "2026-12-19T12:13:09Z",
+        "url": "https://github.com/pablogonz12/ScarLight/pull/423",
+        "project": "pablogonz12/Scarlight",
+        "category": "稳定性",
+        "note": "PR open · 提案或合并记录，不等于实测突破",
+        "analysis": "涉及运行稳定性；需要核对持续时长及是否发生崩溃。",
+        "first_seen": "2026-12-19T18:52:02+00:00"
+      },
+      "prev": "2fede46bc4314ace40f6c9e7cf01ebb50c39078bb292873bd0a0cb8cddd1c246",
+      "hash": "9077c42c2ebc11d591386d369bb8130fa12848c5573c2184f0e70ef946994eb0"
+    },
+    {
+      "seq": 11539,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "event",
+      "project": "pablogonz12/Scarlight",
+      "before": null,
+      "after": {
+        "id": "91f379a961890629e3c1",
+        "source": "GitHub PR",
+        "title": "perf(startup): skip a redundant warm-manifest check on misses (VODKA 0.8.1)",
+        "when": "2026-12-19T12:12:59Z",
+        "url": "https://github.com/pablogonz12/ScarLight/pull/422",
+        "project": "pablogonz12/Scarlight",
+        "category": "开发动态",
+        "note": "PR open · 提案或合并记录，不等于实测突破",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-19T18:52:02+00:00"
+      },
+      "prev": "9077c42c2ebc11d591386d369bb8130fa12848c5573c2184f0e70ef946994eb0",
+      "hash": "d020fd9ce4aff5bbe150adfea5d2832575b39309dee9fa3dfe805bad9f381be3"
+    },
+    {
+      "seq": 11540,
+      "at": "2026-12-19T18:52:02+00:00",
+      "kind": "event",
+      "project": "pablogonz12/Scarlight",
+      "before": null,
+      "after": {
+        "id": "10a06e023986a1e3038f",
+        "source": "GitHub PR",
+        "title": "Restore the ScarLight project overview",
+        "when": "2026-12-19T12:03:52Z",
+        "url": "https://github.com/pablogonz12/ScarLight/pull/420",
+        "project": "pablogonz12/Scarlight",
+        "category": "开发动态",
+        "note": "PR open · 提案或合并记录，不等于实测突破",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-19T18:52:02+00:00"
+      },
+      "prev": "d020fd9ce4aff5bbe150adfea5d2832575b39309dee9fa3dfe805bad9f381be3",
+      "hash": "da40c20c9d115ec810076985c7475a13dfe793048d78b482a554da8c852ca37c"
     }
   ],
   "audit_policy": "6.0",
-  "repo_cursor": 94
+  "repo_cursor": 109
 }
