@@ -1,6 +1,6 @@
 {
   "mode": "自动扫描结果（可能部分失败）",
-  "checked": "2026-12-22T08:00:26+00:00",
+  "checked": "2026-12-22T15:47:17+00:00",
   "projects": {
     "victoryfork": {
       "name": "victory-fork",
@@ -164,7 +164,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "github": {
         "pushed": "2026-11-28T13:25:51Z",
         "stars": 3392,
@@ -174,7 +174,7 @@
         "checked": "2026-12-01T02:35:26+00:00"
       },
       "github_error": "Repository metadata: HTTP Error 451: Unknown",
-      "github_error_at": "2026-12-20T19:58:24+00:00"
+      "github_error_at": "2026-12-22T15:47:17+00:00"
     },
     "anyxboxx": {
       "name": "AnyXboxX",
@@ -299,7 +299,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "github": {
         "pushed": "2026-12-01T02:01:36Z",
         "stars": 598,
@@ -309,7 +309,7 @@
         "checked": "2026-12-01T02:35:26+00:00"
       },
       "github_error": "Repository metadata: HTTP Error 451: Unknown",
-      "github_error_at": "2026-12-20T19:58:24+00:00"
+      "github_error_at": "2026-12-22T15:47:17+00:00"
     },
     "ztrx": {
       "name": "ztrx",
@@ -475,7 +475,7 @@
           }
         ]
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "github": {
         "pushed": "2026-11-25T01:12:15Z",
         "stars": 1465,
@@ -485,7 +485,7 @@
         "checked": "2026-11-25T14:34:22+00:00"
       },
       "github_error": "Repository metadata: HTTP Error 404: Not Found",
-      "github_error_at": "2026-12-20T23:21:24+00:00"
+      "github_error_at": "2026-12-22T15:47:17+00:00"
     },
     "vitoriabr": {
       "name": "VItoriaBr",
@@ -703,7 +703,7 @@
           }
         ]
       },
-      "last_seen": "2026-12-22T08:00:26+00:00"
+      "last_seen": "2026-12-22T15:47:17+00:00"
     },
     "suri": {
       "name": "suri",
@@ -867,7 +867,7 @@
           }
         ]
       },
-      "last_seen": "2026-12-22T08:00:26+00:00"
+      "last_seen": "2026-12-22T15:47:17+00:00"
     },
     "cgbj": {
       "name": "CGBJ",
@@ -1031,7 +1031,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00"
+      "last_seen": "2026-12-22T15:47:17+00:00"
     },
     "victory": {
       "name": "VIctory",
@@ -1194,7 +1194,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "github": {
         "pushed": "2026-11-25T23:27:48Z",
         "stars": 14621,
@@ -1204,7 +1204,7 @@
         "checked": "2026-12-01T02:35:26+00:00"
       },
       "github_error": "Repository metadata: HTTP Error 451: Unknown",
-      "github_error_at": "2026-12-20T23:21:24+00:00"
+      "github_error_at": "2026-12-22T15:47:17+00:00"
     },
     "scarlight": {
       "name": "Scarlight",
@@ -1304,14 +1304,14 @@
           }
         ]
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "github": {
         "pushed": "2026-12-19T12:54:54Z",
         "stars": 32,
         "archived": false,
         "fork": false,
         "repo": "pablogonz12/ScarLight",
-        "checked": "2026-12-20T23:21:24+00:00"
+        "checked": "2026-12-22T15:47:17+00:00"
       }
     },
     "fivestarrecomp": {
@@ -1467,7 +1467,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "github": {
         "pushed": "2026-12-01T01:27:40Z",
         "stars": 233,
@@ -1477,7 +1477,7 @@
         "checked": "2026-12-01T02:35:26+00:00"
       },
       "github_error": "Repository metadata: HTTP Error 404: Not Found",
-      "github_error_at": "2026-12-20T23:21:24+00:00"
+      "github_error_at": "2026-12-22T15:47:17+00:00"
     },
     "xcl": {
       "name": "XCL",
@@ -1635,7 +1635,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "github": {
         "pushed": "2026-12-01T02:30:09Z",
         "stars": 8934,
@@ -1645,7 +1645,7 @@
         "checked": "2026-12-01T02:35:26+00:00"
       },
       "github_error": "Repository metadata: HTTP Error 451: Unknown",
-      "github_error_at": "2026-12-20T23:21:24+00:00"
+      "github_error_at": "2026-12-22T15:47:17+00:00"
     },
     "openscarlettcommunityedition": {
       "name": "OpenScarlett (Community Edition)",
@@ -1770,14 +1770,14 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "github": {
         "pushed": "2026-11-25T09:45:19Z",
         "stars": 105,
         "archived": false,
         "fork": false,
         "repo": "OpenCommunityEdition/OpenScarlett",
-        "checked": "2026-12-20T23:21:24+00:00"
+        "checked": "2026-12-22T15:47:17+00:00"
       }
     },
     "percyscarlett": {
@@ -1935,7 +1935,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "github": {
         "pushed": "2026-11-29T15:28:54Z",
         "stars": 62,
@@ -2102,7 +2102,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "github": {
         "pushed": "2026-12-01T01:25:37Z",
         "stars": 2083,
@@ -2237,7 +2237,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "github": {
         "pushed": "2026-11-26T16:17:31Z",
         "stars": 107,
@@ -2404,7 +2404,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "github": {
         "pushed": "2026-12-01T02:12:13Z",
         "stars": 416,
@@ -2571,7 +2571,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "github": {
         "pushed": "2026-11-24T01:09:59Z",
         "stars": 47,
@@ -2679,7 +2679,7 @@
           }
         ]
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "github": {
         "pushed": "2026-11-26T00:43:02Z",
         "stars": 13,
@@ -2842,7 +2842,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "github_error": "Repository metadata: HTTP Error 404: Not Found",
       "github_error_at": "2026-12-20T23:21:24+00:00"
     },
@@ -2944,7 +2944,7 @@
           }
         ]
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "github_error": "HTTP Error 404: Not Found",
       "github_error_at": "2026-12-20T23:21:24+00:00"
     },
@@ -3103,7 +3103,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "github": {
         "pushed": "2026-11-28T17:49:11Z",
         "stars": 20,
@@ -3233,7 +3233,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "github": {
         "pushed": "2026-11-25T13:47:56Z",
         "stars": 1808,
@@ -3270,7 +3270,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "race": {
         "stage": 6,
         "reference_rank": 11,
@@ -3441,7 +3441,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -3508,7 +3508,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -3638,7 +3638,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -3774,7 +3774,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -3841,7 +3841,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -3908,7 +3908,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -3975,7 +3975,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -4036,7 +4036,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -4105,7 +4105,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -4172,7 +4172,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -4241,7 +4241,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -4312,7 +4312,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "port",
         "stage": 1,
@@ -4422,7 +4422,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -4491,7 +4491,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -4564,7 +4564,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "race": {
         "stage": 6,
         "reference_rank": 16,
@@ -4701,7 +4701,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "race": {
         "stage": 5,
         "reference_rank": 48,
@@ -4860,7 +4860,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -4969,7 +4969,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -5078,7 +5078,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -5183,7 +5183,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -5292,7 +5292,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -5399,7 +5399,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -5506,7 +5506,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "race",
         "stage": 5,
@@ -5613,7 +5613,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "race",
         "stage": 5,
@@ -5720,7 +5720,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "github": {
         "pushed": "2026-11-30T03:06:17Z",
         "stars": 4,
@@ -5885,7 +5885,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "race": {
         "stage": 6,
         "reference_rank": 36,
@@ -6057,7 +6057,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "race": {
         "stage": 6,
         "reference_rank": 34,
@@ -6214,7 +6214,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -6321,7 +6321,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -6428,7 +6428,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -6535,7 +6535,7 @@
         "listing": "not_listed_in_latest_successful_scan",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -6675,7 +6675,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -6782,7 +6782,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -6889,7 +6889,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -7060,7 +7060,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -7218,7 +7218,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "github": {
         "pushed": "2026-11-29T12:04:43Z",
         "stars": 460,
@@ -7335,7 +7335,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "race": {
         "stage": 6,
         "reference_rank": 7,
@@ -7473,7 +7473,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -7578,7 +7578,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -7685,7 +7685,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "github": {
         "pushed": "2026-11-29T22:54:50Z",
         "stars": 10190,
@@ -7859,7 +7859,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "github": {
         "pushed": "2026-11-30T11:57:20Z",
         "stars": 14,
@@ -7966,7 +7966,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -8102,7 +8102,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -8209,7 +8209,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -8318,7 +8318,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -8423,7 +8423,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -8530,7 +8530,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -8637,7 +8637,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "github": {
         "pushed": "2026-11-29T04:15:18Z",
         "stars": 6,
@@ -8746,7 +8746,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "github": {
         "pushed": "2026-11-28T12:08:50Z",
         "stars": 7,
@@ -8852,7 +8852,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -8948,7 +8948,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -9048,7 +9048,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "github": {
         "pushed": "2026-12-17T22:06:55Z",
         "stars": 37,
@@ -9162,7 +9162,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "github": {
         "pushed": "2026-12-02T07:05:14Z",
         "stars": 7,
@@ -9229,7 +9229,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "github": {
         "pushed": "2026-11-28T12:07:38Z",
         "stars": 3,
@@ -9296,7 +9296,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "github": {
         "pushed": "2026-12-11T16:34:44Z",
         "stars": 393,
@@ -9365,7 +9365,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -9432,7 +9432,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -9499,7 +9499,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -9566,7 +9566,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -9633,7 +9633,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -9700,7 +9700,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -9816,7 +9816,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -9930,7 +9930,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -9997,7 +9997,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10066,7 +10066,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10133,7 +10133,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10200,7 +10200,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10267,7 +10267,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -10381,7 +10381,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -10493,7 +10493,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10560,7 +10560,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10627,7 +10627,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10694,7 +10694,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -10806,7 +10806,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10873,7 +10873,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10940,7 +10940,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10979,7 +10979,7 @@
         "archived": false,
         "fork": false,
         "repo": "HyperExtendedReality/strata",
-        "checked": "2026-12-20T19:58:24+00:00"
+        "checked": "2026-12-22T15:47:17+00:00"
       }
     },
     "vividia": {
@@ -11007,7 +11007,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -11041,12 +11041,12 @@
         "alternatives": []
       },
       "github": {
-        "pushed": "2026-12-20T14:38:14Z",
+        "pushed": "2026-12-21T16:35:09Z",
         "stars": 11,
         "archived": false,
         "fork": false,
         "repo": "RedLightDOWN/VIvidia",
-        "checked": "2026-12-20T19:58:24+00:00"
+        "checked": "2026-12-22T15:47:17+00:00"
       }
     },
     "gtaviastralastral": {
@@ -11074,7 +11074,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "port",
         "stage": 5,
@@ -11154,7 +11154,7 @@
         "archived": false,
         "fork": false,
         "repo": "Archivist-Atlas/gta-vi-astral",
-        "checked": "2026-12-20T19:58:24+00:00"
+        "checked": "2026-12-22T15:47:17+00:00"
       }
     },
     "boxpcxs": {
@@ -11182,7 +11182,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -11221,7 +11221,7 @@
         "archived": false,
         "fork": false,
         "repo": "Tiny-Lane/boxpcxs",
-        "checked": "2026-12-20T19:58:24+00:00"
+        "checked": "2026-12-22T15:47:17+00:00"
       }
     },
     "ravana": {
@@ -11249,7 +11249,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -11330,12 +11330,12 @@
         ]
       },
       "github": {
-        "pushed": "2026-12-20T13:27:30Z",
+        "pushed": "2026-12-21T17:21:52Z",
         "stars": 5,
         "archived": false,
         "fork": false,
         "repo": "iamsandakelum/ravana",
-        "checked": "2026-12-20T19:58:24+00:00"
+        "checked": "2026-12-22T15:47:17+00:00"
       }
     },
     "scarlettlayer-19237bbe1e": {
@@ -11365,7 +11365,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -11404,7 +11404,7 @@
         "archived": false,
         "fork": false,
         "repo": "vampiiblood/scarlett-layer",
-        "checked": "2026-12-20T19:58:24+00:00"
+        "checked": "2026-12-22T15:47:17+00:00"
       }
     },
     "gtavirecomp-a15c181714": {
@@ -11432,7 +11432,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -11466,16 +11466,124 @@
         "alternatives": []
       },
       "github": {
-        "pushed": "2026-12-20T16:48:15Z",
+        "pushed": "2026-12-22T13:50:36Z",
         "stars": 105,
         "archived": false,
         "fork": false,
         "repo": "JamesCicada/Cal",
-        "checked": "2026-12-20T19:58:24+00:00"
+        "checked": "2026-12-22T15:47:17+00:00"
       }
     }
   },
   "events": [
+    {
+      "id": "7473b10c3f634d4dc08e",
+      "source": "GitHub commit",
+      "title": "fix(launcher-rs): use supersampled RGBA Play/Stop icons and drop tiny-skia shadow artifacts",
+      "when": "2026-12-22T13:50:34Z",
+      "url": "https://github.com/JamesCicada/Cal/commit/dec597ad46de7c1c6a1d07c27559d5e24280768b",
+      "project": "JamesCicada/Cal",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
+      "id": "a2f2a22f818fd2a930a4",
+      "source": "GitHub commit",
+      "title": "style(launcher-rs): add canvas vector Play/Stop icons, gradient Play button, and UI polish",
+      "when": "2026-12-22T13:20:34Z",
+      "url": "https://github.com/JamesCicada/Cal/commit/ccab8aa2d7f2e4e9aac737fdfdb34480c1144374",
+      "project": "JamesCicada/Cal",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
+      "id": "47933e4a7845c2b560ae",
+      "source": "GitHub commit",
+      "title": "fix(launcher-rs): pass run --execute and prepare-shaders subcommands to cal.exe",
+      "when": "2026-12-22T13:11:51Z",
+      "url": "https://github.com/JamesCicada/Cal/commit/0ec0963fbe621201e10380928fdc63e801eddd9e",
+      "project": "JamesCicada/Cal",
+      "category": "图形",
+      "note": "",
+      "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
+      "id": "3e478762ca99dc1fc02d",
+      "source": "GitHub commit",
+      "title": "feat(launcher-rs): add pure-Rust iced (tiny-skia) Cal launcher (~15 MB RAM, 0 MB VRAM)",
+      "when": "2026-12-22T13:04:36Z",
+      "url": "https://github.com/JamesCicada/Cal/commit/a1e3b86e34aca3169b17ed0d4556ccbaf2c704e1",
+      "project": "JamesCicada/Cal",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
+      "id": "01e6a363ec3325de8c29",
+      "source": "GitHub commit",
+      "title": "ci: handle runner DXC shader hashes in CI checks and Release",
+      "when": "2026-12-22T12:53:39Z",
+      "url": "https://github.com/JamesCicada/Cal/commit/aec83ee30100e26394efa7166d9d4cbf891be2fd",
+      "project": "JamesCicada/Cal",
+      "category": "图形",
+      "note": "",
+      "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
+      "id": "8168d60c254c041aa136",
+      "source": "GitHub commit",
+      "title": "ci: set TEMP/TMP to runner.temp in Windows checks",
+      "when": "2026-12-22T12:37:53Z",
+      "url": "https://github.com/JamesCicada/Cal/commit/4c22e2fd5f551aacf3f9f0345ff067bd9409f043",
+      "project": "JamesCicada/Cal",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
+      "id": "18aab33b86e395e6130e",
+      "source": "GitHub commit",
+      "title": "ci: fix GitHub Actions checks, headless GPU tests, Cal packaging tests, and LF shader pack hash",
+      "when": "2026-12-22T12:26:41Z",
+      "url": "https://github.com/JamesCicada/Cal/commit/11ec8ce0e4085bbf71456c16cb23e7863d9562bd",
+      "project": "JamesCicada/Cal",
+      "category": "图形",
+      "note": "",
+      "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
+      "id": "ceaa1b197ddfb4ecdeb5",
+      "source": "GitHub commit",
+      "title": "docs: add 0.9.1 section to CHANGELOG.md",
+      "when": "2026-12-22T11:00:40Z",
+      "url": "https://github.com/JamesCicada/Cal/commit/a3d436c101367b4255beb668ec38b1f41ca56db5",
+      "project": "JamesCicada/Cal",
+      "category": "稳定性",
+      "note": "",
+      "analysis": "涉及运行稳定性；需要核对持续时长及是否发生崩溃。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
+      "id": "c8fb691897d14d28ffd8",
+      "source": "GitHub commit",
+      "title": "larp-gpu: enable copy-slab budget/bins by default, port #4266 pricing and #4269 budget fit",
+      "when": "2026-12-22T11:00:00Z",
+      "url": "https://github.com/JamesCicada/Cal/commit/e37ed6e772b3680b8664a6193066565ac31f6470",
+      "project": "JamesCicada/Cal",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
     {
       "id": "24edc63b1ee3e4cb55b8",
       "source": "GitHub PR",
@@ -11571,6 +11679,30 @@
       "note": "PR open · 提案或合并记录，不等于实测突破",
       "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
       "first_seen": "2026-12-22T08:00:26+00:00"
+    },
+    {
+      "id": "3bebfcb8dfe76880e071",
+      "source": "GitHub commit",
+      "title": "chore(release): bump version to 0.9.1",
+      "when": "2026-12-22T04:07:14Z",
+      "url": "https://github.com/JamesCicada/Cal/commit/e8ac8e4e9cbb05f1b10bde5da4f8332f1e56987a",
+      "project": "JamesCicada/Cal",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
+      "id": "b03bb9ef3d87433ebccc",
+      "source": "GitHub commit",
+      "title": "feat(mods): add prebuilt cal_exit.asi VISE pause-menu Exit Game plugin",
+      "when": "2026-12-22T03:58:18Z",
+      "url": "https://github.com/JamesCicada/Cal/commit/7dc6fc24dba1b875be40e2f7996c97a0d9c2daae",
+      "project": "JamesCicada/Cal",
+      "category": "启动",
+      "note": "",
+      "analysis": "涉及启动或界面；不能证明进入可操控世界。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
     },
     {
       "id": "c301c3e67ffed81c9d76",
@@ -11729,6 +11861,30 @@
       "first_seen": "2026-12-22T08:00:26+00:00"
     },
     {
+      "id": "01112d89bc1aa573f074",
+      "source": "GitHub commit",
+      "title": "feat(brand): rename executables to cal.exe and cal-launcher.exe and fix dusk theme validation",
+      "when": "2026-12-21T21:36:12Z",
+      "url": "https://github.com/JamesCicada/Cal/commit/ea17158b8357a7c76a7dcace14fd84cd91b826ae",
+      "project": "JamesCicada/Cal",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
+      "id": "f167f87c012e8fe7d72b",
+      "source": "GitHub commit",
+      "title": "perf(gpu,mem): port draw fast path (#2864), burst buffer trim (#2800), and WDDM residency tiers (#4614)",
+      "when": "2026-12-21T20:05:59Z",
+      "url": "https://github.com/JamesCicada/Cal/commit/d235cdf924cc175eb2c3e38aa0c4793640434ed3",
+      "project": "JamesCicada/Cal",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
       "id": "30093ebdf547b4ce8bb5",
       "source": "GitHub PR",
       "title": "Runtime: let a live --evidence-out record fold the audio and input documents the same run produces (Issue #924)",
@@ -11801,6 +11957,18 @@
       "first_seen": "2026-12-22T08:00:26+00:00"
     },
     {
+      "id": "b89d1f932729395389f7",
+      "source": "GitHub commit",
+      "title": "chore(release): pin 0.9.0 shader hash and build setup.exe in CI",
+      "when": "2026-12-21T17:50:03Z",
+      "url": "https://github.com/JamesCicada/Cal/commit/da13052cd0eb2b4493c659a46df9a0777d4cb255",
+      "project": "JamesCicada/Cal",
+      "category": "图形",
+      "note": "",
+      "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
       "id": "67a7189aef2a3540fec5",
       "source": "GitHub PR",
       "title": "Issue #928: validate resolve calls with a device-free resolve plan",
@@ -11825,6 +11993,18 @@
       "first_seen": "2026-12-22T08:00:26+00:00"
     },
     {
+      "id": "26c7bfe2779ccfa577ce",
+      "source": "GitHub commit",
+      "title": "chore: merge VODKA v0.9.0-rc.4 into Cal 0.9.0",
+      "when": "2026-12-21T17:39:38Z",
+      "url": "https://github.com/JamesCicada/Cal/commit/39a00fc46ef421d5ce83216ac41774e1dd7c9a9f",
+      "project": "JamesCicada/Cal",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
       "id": "1a2dabafdd734cd83544",
       "source": "GitHub PR",
       "title": "Stage 4: gate frame-log reports and wire the bridge into CI (Issue #951)",
@@ -11847,6 +12027,42 @@
       "note": "",
       "analysis": "发现公开更新；尚未据此提高技术阶段。",
       "first_seen": "2026-12-22T08:00:26+00:00"
+    },
+    {
+      "id": "d77607d5ce4f1b58344a",
+      "source": "GitHub commit",
+      "title": "docs(pages): remove ps5-archive note",
+      "when": "2026-12-21T17:24:02Z",
+      "url": "https://github.com/JamesCicada/Cal/commit/75fc237fdc5600e32d52bf47b73b1ad9467f98ef",
+      "project": "JamesCicada/Cal",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
+      "id": "37f64c8018e5b48d9cf7",
+      "source": "GitHub commit",
+      "title": "chore(release): bump version to 0.8.5",
+      "when": "2026-12-21T17:22:58Z",
+      "url": "https://github.com/JamesCicada/Cal/commit/688e8180d939ba38b680b9c0fc46d95facef57e5",
+      "project": "JamesCicada/Cal",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
+      "id": "328e9b1e8d7a970cd391",
+      "source": "GitHub commit",
+      "title": "feat(overlay): replace VODKA V mark with Cal C mark",
+      "when": "2026-12-21T17:17:37Z",
+      "url": "https://github.com/JamesCicada/Cal/commit/577f8bff141ebfe9dca3dd79f8fca1e1f1fdb092",
+      "project": "JamesCicada/Cal",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
     },
     {
       "id": "4c7ce404fb3a1e02df70",
@@ -11945,6 +12161,18 @@
       "first_seen": "2026-12-22T08:00:26+00:00"
     },
     {
+      "id": "cbc60bef2ef1c580e038",
+      "source": "GitHub commit",
+      "title": "fix: match RTX/GTX/GeForce GPU names for NVIDIA shader heap prompt",
+      "when": "2026-12-21T16:35:09Z",
+      "url": "https://github.com/RedLightDOWN/VIvidia/commit/139717d15d6d097fee9c59cf86a9357eb78ecc25",
+      "project": "RedLightDOWN/VIvidia",
+      "category": "图形",
+      "note": "",
+      "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
       "id": "7317bc7dbf9f996300a6",
       "source": "GitHub PR",
       "title": "Memory: register VRAM slab spare-heap probe with bounded trim and counted registrations",
@@ -11969,6 +12197,30 @@
       "first_seen": "2026-12-22T08:00:26+00:00"
     },
     {
+      "id": "5bc34ccb729935a4bb36",
+      "source": "GitHub commit",
+      "title": "fix: VIvidia 4.5.1 (pack shader-replace, launcher NV shader heap prompt, CI clippy & wait_card)",
+      "when": "2026-12-21T16:26:56Z",
+      "url": "https://github.com/RedLightDOWN/VIvidia/commit/6e21cc5d9a0a6d4d3ba1c374471a75a345c4b51a",
+      "project": "RedLightDOWN/VIvidia",
+      "category": "图形",
+      "note": "",
+      "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
+      "id": "220c4ae0616e32ceb0d4",
+      "source": "GitHub commit",
+      "title": "On foot, while none of the camera's looks is live, any input of the game that reads the right stick has the mouse (RAVANA_MINIGAME_STICK), where only the listed minigames' inputs and the wheel's selection had it. Scripts' minigames read the stick through inputs of their own: a breathing exercise turned the camera's look off and the mouse kept turning a camer",
+      "when": "2026-12-21T16:22:12Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/ba0dc1fbdfaaffe9dbd7a27b2dec4d2db7475e91",
+      "project": "iamsandakelum/ravana",
+      "category": "玩法",
+      "note": "",
+      "analysis": "涉及交互或任务；需要可重复的实机证据。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
       "id": "ecc8fb860d33f9c1ccd4",
       "source": "GitHub PR",
       "title": "audio: feed the guest XAudio2 output path into the live AV-sync recorder (Issue #933)",
@@ -11991,6 +12243,18 @@
       "note": "",
       "analysis": "发现公开更新；尚未据此提高技术阶段。",
       "first_seen": "2026-12-22T08:00:26+00:00"
+    },
+    {
+      "id": "d67e45cb9e9fb528934d",
+      "source": "GitHub commit",
+      "title": "chore(launcher): replace app icon with Cal neon flamingo icon",
+      "when": "2026-12-21T15:57:45Z",
+      "url": "https://github.com/JamesCicada/Cal/commit/3ddb282276b6efc586298ed103c110b0b2f92ae1",
+      "project": "JamesCicada/Cal",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
     },
     {
       "id": "2b4b11899f0d3741f219",
@@ -12063,6 +12327,18 @@
       "note": "",
       "analysis": "发现公开更新；尚未据此提高技术阶段。",
       "first_seen": "2026-12-22T08:00:26+00:00"
+    },
+    {
+      "id": "0d19c79d6742184f6e4b",
+      "source": "GitHub commit",
+      "title": "feat(overlay,mem,pages): rebrand overlays to CAL, add F10 Exit Game, port mip trim (#3427), and update Pages",
+      "when": "2026-12-21T15:48:30Z",
+      "url": "https://github.com/JamesCicada/Cal/commit/49012284aba73af56f4db151895bc020a1ebf74a",
+      "project": "JamesCicada/Cal",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
     },
     {
       "id": "5dc7ee15cb43898b29fc",
@@ -12185,6 +12461,30 @@
       "first_seen": "2026-12-22T08:00:26+00:00"
     },
     {
+      "id": "3bba2d274daea241fddb",
+      "source": "GitHub commit",
+      "title": "Version 0.9.0-beta2.",
+      "when": "2026-12-21T13:52:10Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/c7bb1212e57780176bc93e7e0e84c848798f764f",
+      "project": "iamsandakelum/ravana",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
+      "id": "cda183f25d209f398807",
+      "source": "GitHub commit",
+      "title": "The docs of level, Named and begin_for name private items without links, and UNASKED's names TESTED, which only tests have, without one: the documentation check refused all five.",
+      "when": "2026-12-21T13:52:07Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/04e9e920524adaf82ceeb65d981ed68ab2f0ac3a",
+      "project": "iamsandakelum/ravana",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
       "id": "5381e724b77064a560a5",
       "source": "GitHub commit",
       "title": "Sync runtime, launcher, security, CI, and clippy fixes",
@@ -12233,6 +12533,30 @@
       "first_seen": "2026-12-22T08:00:26+00:00"
     },
     {
+      "id": "ec6e9777d19482ab6310",
+      "source": "GitHub commit",
+      "title": "RAVANA_STEP_CAP, a diagnostic off unless 1, holds every timeline's step to a thirtieth of a second, as RAVANA_TITLE_PACE holds them while a movie card plays, whether a card plays or not.",
+      "when": "2026-12-21T09:53:22Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/10ab56c03b6a0a88325e7eabec7c54636dfa88c4",
+      "project": "iamsandakelum/ravana",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
+      "id": "9392d75832341985152d",
+      "source": "GitHub commit",
+      "title": "A movie card the game's scenes show stops holding the timelines once it has stood at one frame, its last or any other, for 90 game frames (RAVANA_TITLE_PACE). Before, only a card at its last frame let them go.",
+      "when": "2026-12-21T09:44:52Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/7a1e5d65eb4315c2e0cd2a621592403c569223b0",
+      "project": "iamsandakelum/ravana",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
       "id": "f9d6f392669298d47674",
       "source": "GitHub commit",
       "title": "count unknown command families in AcpHal shim (#953) (#969)",
@@ -12245,6 +12569,210 @@
       "first_seen": "2026-12-22T08:00:26+00:00"
     },
     {
+      "id": "8f74d4804d2f1a90e722",
+      "source": "GitHub commit",
+      "title": "chore(release): bump version to 0.9.0-rc.4 and update changelog",
+      "when": "2026-12-21T09:20:57Z",
+      "url": "https://github.com/JamesCicada/Cal/commit/2c103816123d2fb1e4d79acba11674e3e5d9d4dc",
+      "project": "JamesCicada/Cal",
+      "category": "稳定性",
+      "note": "",
+      "analysis": "涉及运行稳定性；需要核对持续时长及是否发生崩溃。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
+      "id": "df75e607e0294055f28e",
+      "source": "GitHub commit",
+      "title": "fix(gpu): scope RDNA 2 RT post-build staging and zero staging prefix (#4979)",
+      "when": "2026-12-21T09:20:19Z",
+      "url": "https://github.com/JamesCicada/Cal/commit/d3f3e83000ab20658693ff0cbfff06ff261fe794",
+      "project": "JamesCicada/Cal",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
+      "id": "0b6d0b2a6c72e29ab4fb",
+      "source": "GitHub commit",
+      "title": "test: fix CRLF source checks and rain disabled-tracing test race (#4966, credit @fromthemoonx)",
+      "when": "2026-12-21T09:15:04Z",
+      "url": "https://github.com/JamesCicada/Cal/commit/50a58278814dffd7609b1ba5c43c0ccd0bf58fe9",
+      "project": "JamesCicada/Cal",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
+      "id": "0d662ed79fe23310d9c3",
+      "source": "GitHub commit",
+      "title": "fix(gpu): warm indirect clamp pipeline in bounded startup hold for multi-file NVIDIA caches (#4984, credit @fromthemoonx)",
+      "when": "2026-12-21T09:03:49Z",
+      "url": "https://github.com/JamesCicada/Cal/commit/0a38d9b1b29a93aa2feb72d68e0597f45b7bcc54",
+      "project": "JamesCicada/Cal",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
+      "id": "fdd7123aa18ffb08f212",
+      "source": "GitHub commit",
+      "title": "The game's barriers are passed with their textures' layouts by default (RAVANA_TITLE_BARRIERS=2); 0 and 1 stay as switches.",
+      "when": "2026-12-21T09:02:10Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/8d18763bd20c1759b0efbdb9efd72244c87bfcbc",
+      "project": "iamsandakelum/ravana",
+      "category": "图形",
+      "note": "",
+      "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
+      "id": "4308571cd9166fe3bc38",
+      "source": "GitHub commit",
+      "title": "fix(launcher): refit maximized window on work-area and display changes (#4972, credit @luciforge-sh #4980)",
+      "when": "2026-12-21T08:59:03Z",
+      "url": "https://github.com/JamesCicada/Cal/commit/92e401b84f70b02e06f2b0d8d0e574f24fe6baa6",
+      "project": "JamesCicada/Cal",
+      "category": "稳定性",
+      "note": "",
+      "analysis": "涉及运行稳定性；需要核对持续时长及是否发生崩溃。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
+      "id": "316e07d824332cfcc228",
+      "source": "GitHub commit",
+      "title": "fix(launcher): clamp maximized captionless window to monitor work area (#4972)",
+      "when": "2026-12-21T08:30:42Z",
+      "url": "https://github.com/JamesCicada/Cal/commit/c5da06e4322b5b2cb1a7205112910fc12f75bde3",
+      "project": "JamesCicada/Cal",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
+      "id": "a6919a1c4d90ad4746e3",
+      "source": "GitHub commit",
+      "title": "With RAVANA_TITLE_BARRIERS=2, a list's lead-in moves a laid copy to the layout the list's first barrier of the game's states for it, where that is not where the game's own barriers left it. In a session, the game's barriers left the scene's depth (a depth texture with a stencil plane, 960x544) in the direct queue's generic read, and a later one stated it in ",
+      "when": "2026-12-21T08:13:09Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/f63a92c3ffabf18c719bbabffc963f17af00e987",
+      "project": "iamsandakelum/ravana",
+      "category": "图形",
+      "note": "",
+      "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
+      "id": "60fa68ab8c2d4a9392c1",
+      "source": "GitHub commit",
+      "title": "perf(gpu): add inline card-copy counters, O(1) prelude scaling test, and smoke baseline",
+      "when": "2026-12-21T08:09:18Z",
+      "url": "https://github.com/JamesCicada/Cal/commit/1cc6e72cc97c54cbebf51132130739351e1904a8",
+      "project": "JamesCicada/Cal",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
+      "id": "cf4d7af5ee5e5f7c2f01",
+      "source": "GitHub commit",
+      "title": "A global barrier takes depth writes before only with depth accesses after. The runtime refuses the pair with any access after, or with vertex, constant, index or argument reads after, and then fails the whole list at its close. With RAVANA_TITLE_BARRIERS=1, a release of the depth a pass wrote was kept as a wait with any access after, and the first list holdi",
+      "when": "2026-12-21T07:43:46Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/6b505a4cb8436f32f993574fcd8d0143937d2e60",
+      "project": "iamsandakelum/ravana",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
+      "id": "dafda9dc6c087e28a64a",
+      "source": "GitHub commit",
+      "title": "chore(release): bump version to 0.9.0-rc.3 and update changelog",
+      "when": "2026-12-21T07:26:48Z",
+      "url": "https://github.com/JamesCicada/Cal/commit/b0c053da7b81931509e30a712cb88161e4160186",
+      "project": "JamesCicada/Cal",
+      "category": "稳定性",
+      "note": "",
+      "analysis": "涉及运行稳定性；需要核对持续时长及是否发生崩溃。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
+      "id": "209f4e1c8db5f3aa12c4",
+      "source": "GitHub commit",
+      "title": "With RAVANA_TITLE_BARRIERS=1 an entry of the game's barriers whose sync after is none, the release ending a pass's use of a texture, waits for the work of its own stages before all work after it, with any access, rather than being dropped as ordering nothing (RAVANA_TITLE_RELEASES, on unless 0); the acquire before the texture's next use, its sync before none",
+      "when": "2026-12-21T07:20:24Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/270ccb7ed1f785dfe2a6a1527c5f9ec7fdd15221",
+      "project": "iamsandakelum/ravana",
+      "category": "图形",
+      "note": "",
+      "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
+      "id": "3f504514ba174ce8b562",
+      "source": "GitHub commit",
+      "title": "fix(gpu): hoist fed frame-heap CBV snapshots into batched list preludes",
+      "when": "2026-12-21T05:42:19Z",
+      "url": "https://github.com/JamesCicada/Cal/commit/85f93228d0bec4bf53c4ffeeece52ae1da865bec",
+      "project": "JamesCicada/Cal",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
+      "id": "53fc8bf3cebf34bd790c",
+      "source": "GitHub commit",
+      "title": "feat: VIvidia 4.5.0 (async residency, 8GB VRAM guard, 62-setting 4-tab launcher & anti-flicker UI)",
+      "when": "2026-12-21T04:25:08Z",
+      "url": "https://github.com/RedLightDOWN/VIvidia/commit/246012b378ab63d9d33f31d4d9049848345ebf36",
+      "project": "RedLightDOWN/VIvidia",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
+      "id": "a8e7d553fbd8ffcc1a0b",
+      "source": "GitHub commit",
+      "title": "Each of the game's barrier groups is one wait for every unordered access by default (RAVANA_TITLE_BARRIERS=0); its scopes are passed only with 1 and its textures' layouts with 2. At 1, in the afternoon light a mission sets, the sun's shadow map lost the trees, palms and bushes in its two nearest cascades every third frame, so their shadows flickered on and o",
+      "when": "2026-12-21T04:21:22Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/2839c2c25f07bdc981c28e543326f0f24a6d13b3",
+      "project": "iamsandakelum/ravana",
+      "category": "性能",
+      "note": "",
+      "analysis": "涉及速度变化；需要核对游戏内 FPS、硬件及统计口径。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
+      "id": "bb107b6c42e10b0ded1d",
+      "source": "GitHub commit",
+      "title": "The quad-mask pixel stage reads its mask at its own row again, and the variant test expects its one user word: reading it at a row hidden from the driver (f541cf64) did not stop the vegetation's sun shadows flickering every third frame in the user's session, so it is taken back. The capture diagnostics stay.",
+      "when": "2026-12-21T03:44:57Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/25995f8d6c22cf096d1534e2000b16032d97f62c",
+      "project": "iamsandakelum/ravana",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
+      "id": "3ba7b7e0b1a2381b6560",
+      "source": "GitHub commit",
+      "title": "fix(tests): lock GLOBALS across advisor banner tests and allow clippy args on snapshot encoder",
+      "when": "2026-12-21T03:25:39Z",
+      "url": "https://github.com/JamesCicada/Cal/commit/419b45aacea2a5136ac0cfe13ed7196538ca14f2",
+      "project": "JamesCicada/Cal",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
       "id": "9d5d6fe1204151e616e2",
       "source": "GitHub commit",
       "title": "perf(vram,ram): disable placed-unmap evict default and port 8GB/16GB fixes (vodka#4834, #4796, #4482)",
@@ -12255,6 +12783,18 @@
       "note": "",
       "analysis": "发现公开更新；尚未据此提高技术阶段。",
       "first_seen": "2026-12-21T02:25:34+00:00"
+    },
+    {
+      "id": "4add8af974ce52c9626f",
+      "source": "GitHub commit",
+      "title": "feat: VIvidia 4.0.0 (port Gimzzy v5 default-on GPU/HLE/memory optimizations & title stability guards)",
+      "when": "2026-12-21T01:34:28Z",
+      "url": "https://github.com/RedLightDOWN/VIvidia/commit/f3841ff1bdc714fde350ed9560a44a48c4999121",
+      "project": "RedLightDOWN/VIvidia",
+      "category": "稳定性",
+      "note": "",
+      "analysis": "涉及运行稳定性；需要核对持续时长及是否发生崩溃。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
     },
     {
       "id": "c1e665a2c7b0185f05a9",
@@ -12293,6 +12833,18 @@
       "first_seen": "2026-12-21T02:25:34+00:00"
     },
     {
+      "id": "2cf8b544b356d13e6da6",
+      "source": "GitHub commit",
+      "title": "RAVANA_CAPTURE_ON_NONFINITE also keeps a burst when the colour DLSS reads holds a texel at the top of half floats, 65024 or more, where a shader's infinity was cut to the largest value, and a kept frame's report counts such values in each texture of a colour format of half floats beside its NaNs and infinities, naming the first written holding them with its ",
+      "when": "2026-12-20T19:18:45Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/6c7a5b6d3e0341ea2da2209620c238bd907244ea",
+      "project": "iamsandakelum/ravana",
+      "category": "图形",
+      "note": "",
+      "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
       "id": "63e868df9d6cf4862edb",
       "source": "GitHub PR",
       "title": "test(vx-shader): cover native program parsing, compute io and export patches",
@@ -12303,6 +12855,42 @@
       "note": "PR open · 提案或合并记录，不等于实测突破",
       "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
       "first_seen": "2026-12-20T19:58:24+00:00"
+    },
+    {
+      "id": "8c5cf14ac83319c96c57",
+      "source": "GitHub commit",
+      "title": "RAVANA_EXPOSURE_CUTS, a diagnostic off unless 1: each time the game asks its auto exposure to drop its averaged history and take its target at once, as a camera cut does, a line tells the game's frame, the counter and the largest turn the mouse gave the camera in the four frames before, and a line every ten seconds counts the requests, those after a turn of ",
+      "when": "2026-12-20T18:29:41Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/d101c6eddf8f1853f257582f70bedbf75b6ca5ff",
+      "project": "iamsandakelum/ravana",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
+      "id": "0a4439c1ed0b2c0d2e79",
+      "source": "GitHub commit",
+      "title": "The pixel stage Ravana gives depth-only pipelines drawn under the game's quad sample mask reads the mask at its row plus the host's zero word on NVIDIA cards, as every translated vertex, mesh and pixel program has since RAVANA_USER_ZERO, so the driver cannot know the row when it builds the pipeline. It read the mask at a row the driver knows: the read NVIDIA",
+      "when": "2026-12-20T18:29:39Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/f541cf64904e689d1169306c7fb3e44496ae8cef",
+      "project": "iamsandakelum/ravana",
+      "category": "图形",
+      "note": "",
+      "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
+    },
+    {
+      "id": "30e9e666e7c14af73f23",
+      "source": "GitHub commit",
+      "title": "Two capture diagnostics, off unless set. RAVANA_CAPTURE_CONSTANTS names constant views by title address, by size (s<bytes>) or all: a saved frame's list of calls tells their bytes as title memory holds them when each call is bound, and a call RAVANA_CAPTURE_AT watches copies those the fed heap holds out of its buffer on the card just before it runs, behind a",
+      "when": "2026-12-20T18:29:37Z",
+      "url": "https://github.com/iamsandakelum/ravana/commit/4c2857179d7464b2c62b41e750b8f5c3db06df2f",
+      "project": "iamsandakelum/ravana",
+      "category": "图形",
+      "note": "",
+      "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+      "first_seen": "2026-12-22T15:47:17+00:00"
     },
     {
       "id": "808397d54d58bc81b39d",
@@ -130937,27 +131525,27 @@
   "health": {
     "PortWatch": {
       "status": "ok",
-      "checked": "2026-12-22T08:00:26+00:00",
-      "upstream": "2026-12-22T06:17:23.763Z",
+      "checked": "2026-12-22T15:47:17+00:00",
+      "upstream": "2026-12-22T15:17:15.882Z",
       "count": 74
     },
     "PC Race": {
       "status": "ok",
-      "checked": "2026-12-22T08:00:26+00:00",
+      "checked": "2026-12-22T15:47:17+00:00",
       "upstream": "checked 00:17 UTC on 28 Nov",
       "count": 55
     },
     "GitHub": {
       "status": "partial",
-      "checked": "2026-12-22T08:00:26+00:00",
-      "count": 14,
-      "errors": 1,
+      "checked": "2026-12-22T15:47:17+00:00",
+      "count": 9,
+      "errors": 6,
       "scheduled": 15
     },
     "Discovery": {
       "status": "ok",
-      "checked": "2026-12-22T08:00:26+00:00",
-      "count": 78
+      "checked": "2026-12-22T15:47:17+00:00",
+      "count": 77
     }
   },
   "history": [
@@ -132272,6 +132860,22 @@
       "source_ok": 3,
       "leader_strict": 53,
       "ledger_count": 11915
+    },
+    {
+      "at": "2026-12-22T15:47:17+00:00",
+      "projects": 108,
+      "stages": [
+        0,
+        0,
+        1,
+        2,
+        15,
+        41,
+        1
+      ],
+      "source_ok": 3,
+      "leader_strict": 53,
+      "ledger_count": 11973
     }
   ],
   "candidates": [
@@ -132279,50 +132883,50 @@
       "name": "GTA6-PC-Port-Archive",
       "repo": "Guernica4u/GTA6-PC-Port-Archive",
       "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive",
-      "updated": "2026-12-22T07:12:08Z",
+      "updated": "2026-12-22T14:12:11Z",
       "description": "An archive of information about the Greater Toronto Area ",
       "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "status": "candidate"
     },
     {
       "name": "GTA6_PCPORT_INFO",
       "repo": "JoseArranzSanchez/GTA6_PCPORT_INFO",
       "url": "https://github.com/JoseArranzSanchez/GTA6_PCPORT_INFO",
-      "updated": "2026-12-22T03:08:38Z",
+      "updated": "2026-12-22T11:10:31Z",
       "description": "Research notes on the GTA VI Xbox → PC compatibility problem. No game files, no keys, no circumvention",
       "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "status": "candidate"
     },
     {
       "name": "project-leonida-gta-vi-port",
       "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
       "url": "https://github.com/aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
-      "updated": "2026-12-22T01:16:10Z",
+      "updated": "2026-12-22T08:39:29Z",
       "description": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC",
       "first_seen": "2026-11-26T23:57:14+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "status": "candidate"
     },
     {
       "name": "repoball",
       "repo": "Misjre/repoball",
       "url": "https://github.com/Misjre/repoball",
-      "updated": "2026-12-22T02:48:29Z",
+      "updated": "2026-12-22T09:52:10Z",
       "description": "GTA VI PC recompilation, translation layer & console emulator GitHub fork-lineage index",
       "first_seen": "2026-11-27T18:08:54+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "status": "candidate"
     },
     {
       "name": "portwatch-vi",
       "repo": "Perfecto23/portwatch-vi",
       "url": "https://github.com/Perfecto23/portwatch-vi",
-      "updated": "2026-12-22T02:45:59Z",
+      "updated": "2026-12-22T10:26:49Z",
       "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
       "first_seen": "2026-11-27T18:08:54+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "status": "candidate"
     },
     {
@@ -132332,17 +132936,17 @@
       "updated": "2026-12-22T04:17:50Z",
       "description": "Find existing work before reversing your own: a cross-platform map of game decompilations, app reimplementations, firmware and analysis tools.",
       "first_seen": "2026-11-30T12:14:38+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "status": "candidate"
     },
     {
       "name": "Open_Source_RepoHub",
       "repo": "johnpuri/Open_Source_RepoHub",
       "url": "https://github.com/johnpuri/Open_Source_RepoHub",
-      "updated": "2026-12-21T18:04:11Z",
+      "updated": "2026-12-22T13:12:26Z",
       "description": "",
       "first_seen": "2026-11-26T15:24:37+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "status": "candidate"
     },
     {
@@ -132352,37 +132956,27 @@
       "updated": "2026-12-22T06:42:18Z",
       "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
       "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "status": "candidate"
     },
     {
       "name": "gta6-pc-tracker",
       "repo": "NUXX-G/gta6-pc-tracker",
       "url": "https://github.com/NUXX-G/gta6-pc-tracker",
-      "updated": "2026-12-22T05:16:53Z",
+      "updated": "2026-12-22T09:33:13Z",
       "description": "Live status of unofficial GTA VI PC port projects / Estado de los ports no oficiales de GTA VI en PC",
       "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "status": "candidate"
     },
     {
       "name": "buildtracker-vi",
       "repo": "LazyMorgan/buildtracker-vi",
       "url": "https://github.com/LazyMorgan/buildtracker-vi",
-      "updated": "2026-12-22T07:30:22Z",
+      "updated": "2026-12-22T13:20:49Z",
       "description": "Build Tracker VI Open Code",
       "first_seen": "2026-12-05T09:07:22+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "awesome-toolbox",
-      "repo": "chunma-san/awesome-toolbox",
-      "url": "https://github.com/chunma-san/awesome-toolbox",
-      "updated": "2026-12-22T00:02:11Z",
-      "description": "A categorized collection of apps, self-hosted services, developer tools and gaming utilities, with a searchable web catalog.",
-      "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "status": "candidate"
     },
     {
@@ -132392,77 +132986,77 @@
       "updated": "2026-12-22T06:46:20Z",
       "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
       "first_seen": "2026-12-08T15:43:05+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "status": "candidate"
     },
     {
       "name": "AITreasureBox",
       "repo": "superiorlu/AITreasureBox",
       "url": "https://github.com/superiorlu/AITreasureBox",
-      "updated": "2026-12-22T06:39:39Z",
+      "updated": "2026-12-22T14:32:16Z",
       "description": "🤖 Automatically collected AI repos, tools, websites, papers & tutorials. 实用AI百宝箱 💎",
       "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "status": "candidate"
     },
     {
       "name": "awesome-game-security",
       "repo": "gmh5225/awesome-game-security",
       "url": "https://github.com/gmh5225/awesome-game-security",
-      "updated": "2026-12-22T06:59:44Z",
+      "updated": "2026-12-22T15:41:15Z",
       "description": "awesome game security [Welcome to PR]",
       "first_seen": "2026-12-09T13:32:35+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "status": "candidate"
     },
     {
       "name": "gta6-pc-tracker",
       "repo": "lzxnbnb666/gta6-pc-tracker",
       "url": "https://github.com/lzxnbnb666/gta6-pc-tracker",
-      "updated": "2026-12-22T06:54:04Z",
+      "updated": "2026-12-22T10:22:40Z",
       "description": "PortWatch VI: does GTA VI run on PC yet? A tracker of community recompilation and emulation efforts.",
       "first_seen": "2026-12-10T20:09:18+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "status": "candidate"
     },
     {
       "name": "vicerpf",
       "repo": "0x000NULL/vicerpf",
       "url": "https://github.com/0x000NULL/vicerpf",
-      "updated": "2026-12-22T07:54:37Z",
+      "updated": "2026-12-22T15:37:59Z",
       "description": "vicerpf: OpenIV-style desktop app and toolkit for GTA VI (GTA 6) RPF9 archives. Browse, preview, search and replace files, then build and install mods. Also a CLI, TUI, Rust crate, Python module and MCP server.",
       "first_seen": "2026-12-13T23:21:02+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "status": "candidate"
     },
     {
       "name": "toeeshchaudhary",
       "repo": "toeeshchaudhary/toeeshchaudhary",
       "url": "https://github.com/toeeshchaudhary/toeeshchaudhary",
-      "updated": "2026-12-21T12:00:39Z",
+      "updated": "2026-12-22T11:48:36Z",
       "description": "",
       "first_seen": "2026-11-25T19:08:31+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "status": "candidate"
     },
     {
       "name": "vicehook",
       "repo": "0x000NULL/vicehook",
       "url": "https://github.com/0x000NULL/vicehook",
-      "updated": "2026-12-22T07:59:09Z",
+      "updated": "2026-12-22T15:33:06Z",
       "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native console, call tracer, spawning SDK.",
       "first_seen": "2026-12-10T20:09:18+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "status": "candidate"
     },
     {
       "name": "public-apis",
       "repo": "marcelscruz/public-apis",
       "url": "https://github.com/marcelscruz/public-apis",
-      "updated": "2026-12-22T07:11:22Z",
+      "updated": "2026-12-22T15:25:12Z",
       "description": "A collaborative list of public APIs for developers",
       "first_seen": "2026-12-12T18:51:44+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "status": "candidate"
     },
     {
@@ -132472,36 +133066,586 @@
       "updated": "2026-12-22T07:00:43Z",
       "description": " A curated list of my GitHub stars! ",
       "first_seen": "2026-11-28T09:22:17+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "status": "candidate"
     },
     {
       "name": "starred",
       "repo": "D3XX3R/starred",
       "url": "https://github.com/D3XX3R/starred",
-      "updated": "2026-12-21T13:37:58Z",
+      "updated": "2026-12-22T13:00:42Z",
       "description": "Repo is mostly for myself to have a somewhat sorted list of all my starred repos",
       "first_seen": "2026-11-25T19:08:31+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "status": "candidate"
     },
     {
       "name": "project-leonida-status-archive",
       "repo": "Lavande/project-leonida-status-archive",
       "url": "https://github.com/Lavande/project-leonida-status-archive",
-      "updated": "2026-12-21T14:23:59Z",
+      "updated": "2026-12-22T13:34:33Z",
       "description": "Open-source status archive for Project Leonida (GTA VI static recompilation): GPLv3 fork commits, malware IOCs, and local build dependencies. Cross-referenced with gtaleonida.net.",
       "first_seen": "2026-11-25T14:34:22+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "status": "candidate"
     },
     {
       "name": "LarpX",
       "repo": "sunsetcomp/LarpX",
       "url": "https://github.com/sunsetcomp/LarpX",
-      "updated": "2026-12-21T07:18:44Z",
+      "updated": "2026-12-22T13:51:07Z",
       "description": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and auto-updates. Please subscribe to our Fluxer community: https://fluxer.gg/lwgea7Sl",
       "first_seen": "2026-12-16T14:57:55+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "Pivo",
+      "repo": "sunsetcomp/Pivo",
+      "url": "https://github.com/sunsetcomp/Pivo",
+      "updated": "2026-12-22T13:55:59Z",
+      "description": "Pivo — a reworked and optimized fork of VODKA: standalone GTA VI recomp runtime for Windows with a honey launcher, direct game launch and runtime VRAM tuning (GPL-3.0-or-later) · Community: https://fluxer.gg/lwgea7Sl",
+      "first_seen": "2026-12-20T19:58:24+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "awesome-github",
+      "repo": "AnEntrypoint/awesome-github",
+      "url": "https://github.com/AnEntrypoint/awesome-github",
+      "updated": "2026-12-22T14:02:11Z",
+      "description": "awesome projects on github",
+      "first_seen": "2026-11-25T04:13:24+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "awesome-stars",
+      "repo": "fscorrupt/awesome-stars",
+      "url": "https://github.com/fscorrupt/awesome-stars",
+      "updated": "2026-12-22T06:56:06Z",
+      "description": "My starred Repos",
+      "first_seen": "2026-12-16T14:57:55+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "awesome-stars",
+      "repo": "Soebb/awesome-stars",
+      "url": "https://github.com/Soebb/awesome-stars",
+      "updated": "2026-12-22T05:33:22Z",
+      "description": "My favorite list of github repositories (mostly python)",
+      "first_seen": "2026-11-27T08:03:57+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "awesome-stars",
+      "repo": "nblondiau/awesome-stars",
+      "url": "https://github.com/nblondiau/awesome-stars",
+      "updated": "2026-12-22T11:45:07Z",
+      "description": "A curated list of my GitHub stars.",
+      "first_seen": "2026-11-27T18:08:54+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "SomethingTracker",
+      "repo": "mertozkalp/SomethingTracker",
+      "url": "https://github.com/mertozkalp/SomethingTracker",
+      "updated": "2026-12-22T08:21:45Z",
+      "description": "",
+      "first_seen": "2026-11-25T14:34:22+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "stelle",
+      "repo": "MntMrc/stelle",
+      "url": "https://github.com/MntMrc/stelle",
+      "updated": "2026-12-22T10:27:18Z",
+      "description": "awsome star",
+      "first_seen": "2026-12-03T18:00:45+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "six-vodka",
+      "repo": "lugS0/six-vodka",
+      "url": "https://github.com/lugS0/six-vodka",
+      "updated": "2026-12-22T15:27:30Z",
+      "description": "",
+      "first_seen": "2026-12-21T19:22:46+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-120fps-nobelen",
+      "repo": "sonofhouse7-lab/gta6-120fps-nobelen",
+      "url": "https://github.com/sonofhouse7-lab/gta6-120fps-nobelen",
+      "updated": "2026-12-22T11:07:35Z",
+      "description": "Configurable frame-rate targeting and render tuning for GTA6 — built for 120 FPS profiles.",
+      "first_seen": "2026-11-27T18:08:54+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "vice-codex",
+      "repo": "ghostmss86-afk/vice-codex",
+      "url": "https://github.com/ghostmss86-afk/vice-codex",
+      "updated": "2026-12-22T11:54:26Z",
+      "description": "罪城全书 VICE CODEX - GTA 6 开源实战攻略与玩家社区",
+      "first_seen": "2026-11-26T15:24:37+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-sadavenps5-gta-6",
+      "repo": "twalamin010-png/gta6-sadavenps5-gta-6",
+      "url": "https://github.com/twalamin010-png/gta6-sadavenps5-gta-6",
+      "updated": "2026-12-22T11:06:47Z",
+      "description": "Runtime tooling for GTA6-sadavenPS5-GTA-6, focused on structured feature implementation.",
+      "first_seen": "2026-11-27T18:08:54+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "KicyPS5",
+      "repo": "PhantomIndustrial/KicyPS5",
+      "url": "https://github.com/PhantomIndustrial/KicyPS5",
+      "updated": "2026-12-22T13:50:48Z",
+      "description": "GTA 6 PC Port 100 FPS Addons 2026 — FPS Boost Pack, Mod Menu, Graphics Presets. Run ModBay.exe and play GTA 6 on your PC at up to 100 FPS. Working 22 December 2026.",
+      "first_seen": "2026-12-17T20:01:30+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "Let-s-Play",
+      "repo": "SalimB-source/Let-s-Play",
+      "url": "https://github.com/SalimB-source/Let-s-Play",
+      "updated": "2026-12-22T15:47:13Z",
+      "description": "",
+      "first_seen": "2026-11-25T04:13:24+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "Morfin",
+      "repo": "xmorvay/Morfin",
+      "url": "https://github.com/xmorvay/Morfin",
+      "updated": "2026-12-22T15:38:33Z",
+      "description": "x64 Recompilation ~ Vulkan and D3D12 ",
+      "first_seen": "2026-12-22T01:42:58+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "recomp-tracker",
+      "repo": "JOHNKIMBLE/recomp-tracker",
+      "url": "https://github.com/JOHNKIMBLE/recomp-tracker",
+      "updated": "2026-12-22T14:25:51Z",
+      "description": "Self-updating shelf of game recompilation projects: links, latest version, release date",
+      "first_seen": "2026-12-22T01:42:58+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta-6-pc-port-launcher",
+      "repo": "LiquidSnailString/gta-6-pc-port-launcher",
+      "url": "https://github.com/LiquidSnailString/gta-6-pc-port-launcher",
+      "updated": "2026-12-22T13:22:14Z",
+      "description": "GTA 6 PC Port Launcher 2026 — open-source launcher, mod manager, save sync, settings editor. 60+ FPS on RX 580 / GTX 1060. Windows + Linux. MIT. Updated 22 December 2026.",
+      "first_seen": "2026-12-18T20:00:23+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-vicebase",
+      "repo": "jeffreyjk1991/gta6-vicebase",
+      "url": "https://github.com/jeffreyjk1991/gta6-vicebase",
+      "updated": "2026-12-22T13:32:45Z",
+      "description": "",
+      "first_seen": "2026-11-29T03:38:53+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "Brun3y",
+      "repo": "BrUn3y/Brun3y",
+      "url": "https://github.com/BrUn3y/Brun3y",
+      "updated": "2026-12-22T02:01:53Z",
+      "description": "My page",
+      "first_seen": "2026-11-28T09:22:17+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "yoshibase",
+      "repo": "yoshibase/yoshibase",
+      "url": "https://github.com/yoshibase/yoshibase",
+      "updated": "2026-12-22T05:21:11Z",
+      "description": "",
+      "first_seen": "2026-11-26T15:24:37+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "portscamwatch",
+      "repo": "PortScamWatch/portscamwatch",
+      "url": "https://github.com/PortScamWatch/portscamwatch",
+      "updated": "2026-12-22T12:49:36Z",
+      "description": "Static client-side IOC lookup, live RDAP domain-age checker, and read-only triage tool tracking vendor-verified fake GTA 6 PC port, ClickFix, APK, and wallet-drainer campaigns.",
+      "first_seen": "2026-11-25T21:29:45+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "awesome-stars",
+      "repo": "IndieMinimalist/awesome-stars",
+      "url": "https://github.com/IndieMinimalist/awesome-stars",
+      "updated": "2026-12-22T07:16:51Z",
+      "description": "",
+      "first_seen": "2026-12-12T18:51:44+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "ControlTogether",
+      "repo": "Crypto90/ControlTogether",
+      "url": "https://github.com/Crypto90/ControlTogether",
+      "updated": "2026-12-22T15:40:20Z",
+      "description": "Play your games together, from anywhere. Share your PS5 or PS4, a game on your computer, or your Xbox: friends join with a link, in the app or a web browser, and play along with their own controllers. Voice chat, webcams, OBS overlay and Twitch streaming built in. Windows, macOS, Linux.",
+      "first_seen": "2026-11-28T01:27:23+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "RetChat",
+      "repo": "DrPlaguePutMask/RetChat",
+      "url": "https://github.com/DrPlaguePutMask/RetChat",
+      "updated": "2026-12-22T10:36:17Z",
+      "description": "Read Twitch, Kick, YouTube, Aparat and OneFa live chat in one window and let chat press keys in your game. By DrPlague & R3sTivE.",
+      "first_seen": "2026-12-04T09:36:56+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "IphoneMap",
+      "repo": "FaZeBuns/IphoneMap",
+      "url": "https://github.com/FaZeBuns/IphoneMap",
+      "updated": "2026-12-22T13:48:09Z",
+      "description": "Live game map on your iPhone Duo: PC server, iOS app, one-click launcher (MIT)",
+      "first_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-larp-mainline",
+      "repo": "phoenixclyde/gta6-larp-mainline",
+      "url": "https://github.com/phoenixclyde/gta6-larp-mainline",
+      "updated": "2026-12-22T15:30:53Z",
+      "description": "GTA6 (Xbox Series) runtime mainline: larpcity/larp latest main + AMD native-Windows defaults + LARP_WINDOW_AT; tracks VODKA / vodka-rdna / tequila / BedLarp backports. GPL-3.0; no game files.",
+      "first_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "vodka-macos",
+      "repo": "mathiash98/vodka-macos",
+      "url": "https://github.com/mathiash98/vodka-macos",
+      "updated": "2026-12-22T11:09:37Z",
+      "description": "VODKA on Apple silicon macOS via Wine and D3DMetal",
+      "first_seen": "2026-12-13T07:50:47+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "awesome-gpt-6.3-astra-games",
+      "repo": "JackChen-me/awesome-gpt-6.3-astra-games",
+      "url": "https://github.com/JackChen-me/awesome-gpt-6.3-astra-games",
+      "updated": "2026-12-22T11:24:25Z",
+      "description": "Games made with GPT-6.3 Astra: play them in your browser and copy the prompts.",
+      "first_seen": "2026-12-17T20:01:30+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "duomp",
+      "repo": "Brody987/duomp",
+      "url": "https://github.com/Brody987/duomp",
+      "updated": "2026-12-22T14:43:39Z",
+      "description": "Play GTA 6 with a friend. Same world, join with a code, no port forwarding, no logs.",
+      "first_seen": "2026-12-21T19:22:46+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "GTA-VI-Rich-Presence",
+      "repo": "michaelpopi1/GTA-VI-Rich-Presence",
+      "url": "https://github.com/michaelpopi1/GTA-VI-Rich-Presence",
+      "updated": "2026-12-22T07:58:43Z",
+      "description": "Live, spoiler-free Discord Rich Presence mod for GTA VI (1.0.2.1) with Listening radio mode & 25 station logos, 160 Leonida regions, 323 vehicles, JoySystem game covers, runner branding, presets, and an in-game VISE menu. Works with Discord, Equibop & Vesktop on Windows, Linux, and SteamOS.",
+      "first_seen": "2026-12-14T10:54:01+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "nns",
+      "repo": "MaximeVDA/nns",
+      "url": "https://github.com/MaximeVDA/nns",
+      "updated": "2026-12-22T15:44:07Z",
+      "description": "Narudjo Ninja Storm — roguelike parodique des Potichats",
+      "first_seen": "2026-12-09T13:32:35+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-pc-realistic",
+      "repo": "I-I-IT/gta6-pc-realistic",
+      "url": "https://github.com/I-I-IT/gta6-pc-realistic",
+      "updated": "2026-12-22T12:20:10Z",
+      "description": "Is GTA VI playable on PC yet? Community ports graded against one strict bar.",
+      "first_seen": "2026-12-01T02:35:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "fantaa-launcher",
+      "repo": "owsian-pl/fantaa-launcher",
+      "url": "https://github.com/owsian-pl/fantaa-launcher",
+      "updated": "2026-12-22T09:03:16Z",
+      "description": "FANTAA Launcher – launcher i silnik do gry z Xbox Series na PC: wysoki FPS, DLSS 3x/4x, automatyczne aktualizacje (GPL-3.0)",
+      "first_seen": "2026-12-22T01:42:58+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-vodka-releases",
+      "repo": "LimeWombat/gta6-vodka-releases",
+      "url": "https://github.com/LimeWombat/gta6-vodka-releases",
+      "updated": "2026-12-22T09:59:54Z",
+      "description": "VODKA GTA 6 releases & download stats: versions, dates, assets and download counters as JSON. Unofficial tracker by GTA6SPOT — guides, charts and data at gta6spot.ru/vodka-gta-6/",
+      "first_seen": "2026-12-22T01:42:58+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "custom-radio",
+      "repo": "giritsu/custom-radio",
+      "url": "https://github.com/giritsu/custom-radio",
+      "updated": "2026-12-22T15:43:24Z",
+      "description": "based custom-radio kunaiss port to pengvin",
+      "first_seen": "2026-12-21T09:28:36+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "dsh-plugin-market",
+      "repo": "losebird/dsh-plugin-market",
+      "url": "https://github.com/losebird/dsh-plugin-market",
+      "updated": "2026-12-22T14:14:37Z",
+      "description": "DeepSeek Harness plugins market｜DSH 插件市场",
+      "first_seen": "2026-12-12T03:30:08+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "ragmap",
+      "repo": "khalidsaidi/ragmap",
+      "url": "https://github.com/khalidsaidi/ragmap",
+      "updated": "2026-12-22T14:22:24Z",
+      "description": "Find a retrieval MCP server that works today: a daily-checked list of MCP servers that search knowledge",
+      "first_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "TekilaMapVI",
+      "repo": "ianjos1993/TekilaMapVI",
+      "url": "https://github.com/ianjos1993/TekilaMapVI",
+      "updated": "2026-12-22T13:15:45Z",
+      "description": "",
+      "first_seen": "2026-12-16T22:34:50+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "fe3h-recomp",
+      "repo": "onerag90/fe3h-recomp",
+      "url": "https://github.com/onerag90/fe3h-recomp",
+      "updated": "2026-12-22T11:06:18Z",
+      "description": "Mirror. Issues, releases and downloads available at the link below. ",
+      "first_seen": "2026-12-09T13:32:35+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6master-vodka",
+      "repo": "dliedke/gta6master-vodka",
+      "url": "https://github.com/dliedke/gta6master-vodka",
+      "updated": "2026-12-22T15:24:17Z",
+      "description": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port",
+      "first_seen": "2026-12-10T04:32:53+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-save-to-anything",
+      "repo": "Noamb15/gta6-save-to-anything",
+      "url": "https://github.com/Noamb15/gta6-save-to-anything",
+      "updated": "2026-12-22T15:40:03Z",
+      "description": "GTA 6 Save to Anything: move your GTA VI saves between PS5, Xbox (beta) and 25 PC emulators (Victory, Mandy, VODKA, LarpCity, Leila, ReVIctory, kestrel-next and more), or from one emulator to another. One app. Free, open source.",
+      "first_seen": "2026-12-13T23:21:02+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "PANDIK-WERFESR-SHADDER",
+      "repo": "WERFESR/PANDIK-WERFESR-SHADDER",
+      "url": "https://github.com/WERFESR/PANDIK-WERFESR-SHADDER",
+      "updated": "2026-12-22T15:41:29Z",
+      "description": "PANDİK: GTA VI Xbox Series (GDK) compatibility layer for Windows PC, built on larp. d3d12_xs to D3D12, RDNA2 shader recompiler, DLSS/FSR/XeSS frame generation, F4 menu, PANDIK launcher. Ships no game data.",
+      "first_seen": "2026-12-16T22:34:50+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "awesome-dsh-plugin",
+      "repo": "Wenston-dev/awesome-dsh-plugin",
+      "url": "https://github.com/Wenston-dev/awesome-dsh-plugin",
+      "updated": "2026-12-22T09:48:52Z",
+      "description": "Awesome dsh plugin list — automated DeepSeek Harness plugin directory. Daily GitHub Actions crawl of topic:dsh-plugin / topic:deepseek-harness, bilingual README + machine-readable JSON/CSV",
+      "first_seen": "2026-12-20T10:58:13+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "awesome-vibe-coded-apps",
+      "repo": "JefferyLee/awesome-vibe-coded-apps",
+      "url": "https://github.com/JefferyLee/awesome-vibe-coded-apps",
+      "updated": "2026-12-22T12:30:46Z",
+      "description": "A curated list of vibe-coded web apps — live, testable, machine-verified every ~3 days. Generated from onesvibe.app",
+      "first_seen": "2026-12-07T15:01:42+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "awesome-opus-5.5-usecase",
+      "repo": "coolbat/awesome-opus-5.5-usecase",
+      "url": "https://github.com/coolbat/awesome-opus-5.5-usecase",
+      "updated": "2026-12-22T14:06:40Z",
+      "description": "Awesome list of Claude Opus 5.5 demos — games, 3D, films, agents — curated from GitHub, X, and HN.",
+      "first_seen": "2026-11-25T14:34:22+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-vice-trainer",
+      "repo": "Efeumut0/gta6-vice-trainer",
+      "url": "https://github.com/Efeumut0/gta6-vice-trainer",
+      "updated": "2026-12-22T15:27:57Z",
+      "description": "GTA 6 Vice Trainer. In-game mod menu for LARP, Darner, and JustCity.",
+      "first_seen": "2026-12-07T03:58:41+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-clips",
+      "repo": "tsmith7733/gta6-clips",
+      "url": "https://github.com/tsmith7733/gta6-clips",
+      "updated": "2026-12-22T15:08:46Z",
+      "description": "",
+      "first_seen": "2026-11-25T04:13:24+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "leonida-id-public",
+      "repo": "heryandp/leonida-id-public",
+      "url": "https://github.com/heryandp/leonida-id-public",
+      "updated": "2026-12-22T10:50:11Z",
+      "description": "LeonidaID — Runtime Indonesian, Javanese & Sundanese Subtitle/UI Patch for GTA VI (PS5)",
+      "first_seen": "2026-12-03T18:00:45+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "lucia-portkit",
+      "repo": "rmems/lucia-portkit",
+      "url": "https://github.com/rmems/lucia-portkit",
+      "updated": "2026-12-22T13:58:38Z",
+      "description": "Experimental Rust toolchain for PS5-to-PC interoperability. GTA VI is the first research target; gameplay is not supported yet.",
+      "first_seen": "2026-11-29T20:55:14+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "PengVIn",
+      "repo": "PengVIn-port/PengVIn",
+      "url": "https://github.com/PengVIn-port/PengVIn",
+      "updated": "2026-12-22T15:42:59Z",
+      "description": "Install PengVIn [GTA VI | GTA | LMB | CNF] - experimental Xbox Series compatibility runtime for Windows x64, built in Rust.",
+      "first_seen": "2026-12-22T15:47:17+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta-6-density",
+      "repo": "Divergeoacommand/gta-6-density",
+      "url": "https://github.com/Divergeoacommand/gta-6-density",
+      "updated": "2026-12-22T12:42:42Z",
+      "description": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS5",
+      "first_seen": "2026-12-22T15:47:17+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-clear-criminal-status",
+      "repo": "Observe-1/gta6-clear-criminal-status",
+      "url": "https://github.com/Observe-1/gta6-clear-criminal-status",
+      "updated": "2026-12-22T14:48:09Z",
+      "description": "",
+      "first_seen": "2026-12-22T15:47:17+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "Tempo-GTA6",
+      "repo": "KingofKFCJamal/Tempo-GTA6",
+      "url": "https://github.com/KingofKFCJamal/Tempo-GTA6",
+      "updated": "2026-12-22T14:19:22Z",
+      "description": "A story-mode slow-motion pill for GTA VI with a synchronized heartbeat and Quick Select controls.",
+      "first_seen": "2026-12-22T15:47:17+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "FairRacesAuto",
+      "repo": "devilflippy/FairRacesAuto",
+      "url": "https://github.com/devilflippy/FairRacesAuto",
+      "updated": "2026-12-22T13:02:36Z",
+      "description": "",
+      "first_seen": "2026-12-22T15:47:17+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-modmee-zh",
+      "repo": "TTTfuan/gta6-modmee-zh",
+      "url": "https://github.com/TTTfuan/gta6-modmee-zh",
+      "updated": "2026-12-22T13:00:26Z",
+      "description": "gta6汉化mod之modmee —— Modmee character editor 0.42.0 简体中文界面完整语言包（基于官方 a6400e9，2789 条翻译，无需重编译）",
+      "first_seen": "2026-12-22T15:47:17+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "awesome-toolbox",
+      "repo": "chunma-san/awesome-toolbox",
+      "url": "https://github.com/chunma-san/awesome-toolbox",
+      "updated": "2026-12-22T00:02:11Z",
+      "description": "A categorized collection of apps, self-hosted services, developer tools and gaming utilities, with a searchable web catalog.",
+      "first_seen": "2026-11-25T04:13:24+00:00",
       "last_seen": "2026-12-22T08:00:26+00:00",
       "status": "candidate"
     },
@@ -132516,26 +133660,6 @@
       "status": "candidate"
     },
     {
-      "name": "Pivo",
-      "repo": "sunsetcomp/Pivo",
-      "url": "https://github.com/sunsetcomp/Pivo",
-      "updated": "2026-12-22T00:30:46Z",
-      "description": "Pivo — a reworked and optimized fork of VODKA: standalone GTA VI recomp runtime for Windows with a honey launcher, direct game launch and runtime VRAM tuning (GPL-3.0-or-later) · Community: https://fluxer.gg/lwgea7Sl",
-      "first_seen": "2026-12-20T19:58:24+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "awesome-github",
-      "repo": "AnEntrypoint/awesome-github",
-      "url": "https://github.com/AnEntrypoint/awesome-github",
-      "updated": "2026-12-22T00:36:56Z",
-      "description": "awesome projects on github",
-      "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "stars",
       "repo": "Technetium1/stars",
       "url": "https://github.com/Technetium1/stars",
@@ -132546,62 +133670,12 @@
       "status": "candidate"
     },
     {
-      "name": "awesome-stars",
-      "repo": "fscorrupt/awesome-stars",
-      "url": "https://github.com/fscorrupt/awesome-stars",
-      "updated": "2026-12-22T06:56:06Z",
-      "description": "My starred Repos",
-      "first_seen": "2026-12-16T14:57:55+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "awesome-stars",
-      "repo": "Soebb/awesome-stars",
-      "url": "https://github.com/Soebb/awesome-stars",
-      "updated": "2026-12-22T05:33:22Z",
-      "description": "My favorite list of github repositories (mostly python)",
-      "first_seen": "2026-11-27T08:03:57+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "Palm",
       "repo": "signup098ezxs/Palm",
       "url": "https://github.com/signup098ezxs/Palm",
       "updated": "2026-12-22T06:41:51Z",
       "description": "The best GTA VI mod manager: thorough compatibility checks, fast one-click updates, and support for both Vodka and Shadder.",
       "first_seen": "2026-12-17T15:43:58+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "awesome-stars",
-      "repo": "nblondiau/awesome-stars",
-      "url": "https://github.com/nblondiau/awesome-stars",
-      "updated": "2026-12-21T11:58:09Z",
-      "description": "A curated list of my GitHub stars.",
-      "first_seen": "2026-11-27T18:08:54+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "SomethingTracker",
-      "repo": "mertozkalp/SomethingTracker",
-      "url": "https://github.com/mertozkalp/SomethingTracker",
-      "updated": "2026-12-21T08:33:04Z",
-      "description": "",
-      "first_seen": "2026-11-25T14:34:22+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "stelle",
-      "repo": "MntMrc/stelle",
-      "url": "https://github.com/MntMrc/stelle",
-      "updated": "2026-12-21T10:50:45Z",
-      "description": "awsome star",
-      "first_seen": "2026-12-03T18:00:45+00:00",
       "last_seen": "2026-12-22T08:00:26+00:00",
       "status": "candidate"
     },
@@ -132636,52 +133710,12 @@
       "status": "candidate"
     },
     {
-      "name": "six-vodka",
-      "repo": "lugS0/six-vodka",
-      "url": "https://github.com/lugS0/six-vodka",
-      "updated": "2026-12-22T05:10:33Z",
-      "description": "",
-      "first_seen": "2026-12-21T19:22:46+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "GTA6-Tifa",
       "repo": "Elw1ngL0ve/GTA6-Tifa",
       "url": "https://github.com/Elw1ngL0ve/GTA6-Tifa",
       "updated": "2026-12-22T05:52:35Z",
       "description": "GTA6 Tifa | 蒂法经典战斗服 · 露西亚角色替换 MOD · VODKA 和 LarpCity 分别提供一键安装、修复与卸载工具",
       "first_seen": "2026-12-21T19:22:46+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6-120fps-nobelen",
-      "repo": "sonofhouse7-lab/gta6-120fps-nobelen",
-      "url": "https://github.com/sonofhouse7-lab/gta6-120fps-nobelen",
-      "updated": "2026-12-22T03:06:39Z",
-      "description": "Configurable frame-rate targeting and render tuning for GTA6 — built for 120 FPS profiles.",
-      "first_seen": "2026-11-27T18:08:54+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "vice-codex",
-      "repo": "ghostmss86-afk/vice-codex",
-      "url": "https://github.com/ghostmss86-afk/vice-codex",
-      "updated": "2026-12-22T04:00:40Z",
-      "description": "罪城全书 VICE CODEX - GTA 6 开源实战攻略与玩家社区",
-      "first_seen": "2026-11-26T15:24:37+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6-sadavenps5-gta-6",
-      "repo": "twalamin010-png/gta6-sadavenps5-gta-6",
-      "url": "https://github.com/twalamin010-png/gta6-sadavenps5-gta-6",
-      "updated": "2026-12-22T03:06:24Z",
-      "description": "Runtime tooling for GTA6-sadavenPS5-GTA-6, focused on structured feature implementation.",
-      "first_seen": "2026-11-27T18:08:54+00:00",
       "last_seen": "2026-12-22T08:00:26+00:00",
       "status": "candidate"
     },
@@ -132716,16 +133750,6 @@
       "status": "candidate"
     },
     {
-      "name": "KicyPS5",
-      "repo": "PhantomIndustrial/KicyPS5",
-      "url": "https://github.com/PhantomIndustrial/KicyPS5",
-      "updated": "2026-12-22T04:47:35Z",
-      "description": "GTA 6 PC Port 100 FPS Addons 2026 — FPS Boost Pack, Mod Menu, Graphics Presets. Run ModBay.exe and play GTA 6 on your PC at up to 100 FPS. Working 22 December 2026.",
-      "first_seen": "2026-12-17T20:01:30+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "gta6-tr-yama",
       "repo": "emretascii/gta6-tr-yama",
       "url": "https://github.com/emretascii/gta6-tr-yama",
@@ -132756,82 +133780,12 @@
       "status": "candidate"
     },
     {
-      "name": "Let-s-Play",
-      "repo": "SalimB-source/Let-s-Play",
-      "url": "https://github.com/SalimB-source/Let-s-Play",
-      "updated": "2026-12-22T07:20:14Z",
-      "description": "",
-      "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "gta6-pc-tracker",
       "repo": "imyatesy-cmd/gta6-pc-tracker",
       "url": "https://github.com/imyatesy-cmd/gta6-pc-tracker",
       "updated": "2026-12-22T04:07:27Z",
       "description": "Live tracker of the unofficial GTA VI PC ports, from 1 (loads) to 7 (playable). No game files.",
       "first_seen": "2026-11-25T04:20:10+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "Morfin",
-      "repo": "xmorvay/Morfin",
-      "url": "https://github.com/xmorvay/Morfin",
-      "updated": "2026-12-22T01:55:11Z",
-      "description": "x64 Recompilation ~ Vulkan and D3D12 ",
-      "first_seen": "2026-12-22T01:42:58+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "recomp-tracker",
-      "repo": "JOHNKIMBLE/recomp-tracker",
-      "url": "https://github.com/JOHNKIMBLE/recomp-tracker",
-      "updated": "2026-12-22T00:56:55Z",
-      "description": "Self-updating shelf of game recompilation projects: links, latest version, release date",
-      "first_seen": "2026-12-22T01:42:58+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta-6-pc-port-launcher",
-      "repo": "LiquidSnailString/gta-6-pc-port-launcher",
-      "url": "https://github.com/LiquidSnailString/gta-6-pc-port-launcher",
-      "updated": "2026-12-22T05:14:24Z",
-      "description": "GTA 6 PC Port Launcher 2026 — open-source launcher, mod manager, save sync, settings editor. 60+ FPS on RX 580 / GTX 1060. Windows + Linux. MIT. Updated 22 December 2026.",
-      "first_seen": "2026-12-18T20:00:23+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6-vicebase",
-      "repo": "jeffreyjk1991/gta6-vicebase",
-      "url": "https://github.com/jeffreyjk1991/gta6-vicebase",
-      "updated": "2026-12-22T01:28:48Z",
-      "description": "",
-      "first_seen": "2026-11-29T03:38:53+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "Brun3y",
-      "repo": "BrUn3y/Brun3y",
-      "url": "https://github.com/BrUn3y/Brun3y",
-      "updated": "2026-12-22T02:01:53Z",
-      "description": "My page",
-      "first_seen": "2026-11-28T09:22:17+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "yoshibase",
-      "repo": "yoshibase/yoshibase",
-      "url": "https://github.com/yoshibase/yoshibase",
-      "updated": "2026-12-22T05:21:11Z",
-      "description": "",
-      "first_seen": "2026-11-26T15:24:37+00:00",
       "last_seen": "2026-12-22T08:00:26+00:00",
       "status": "candidate"
     },
@@ -132866,16 +133820,6 @@
       "status": "candidate"
     },
     {
-      "name": "portscamwatch",
-      "repo": "PortScamWatch/portscamwatch",
-      "url": "https://github.com/PortScamWatch/portscamwatch",
-      "updated": "2026-12-22T06:54:33Z",
-      "description": "Static client-side IOC lookup, live RDAP domain-age checker, and read-only triage tool tracking vendor-verified fake GTA 6 PC port, ClickFix, APK, and wallet-drainer campaigns.",
-      "first_seen": "2026-11-25T21:29:45+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "gta6-pc-port-tracker",
       "repo": "aimuka/gta6-pc-port-tracker",
       "url": "https://github.com/aimuka/gta6-pc-port-tracker",
@@ -132896,16 +133840,6 @@
       "status": "candidate"
     },
     {
-      "name": "awesome-stars",
-      "repo": "IndieMinimalist/awesome-stars",
-      "url": "https://github.com/IndieMinimalist/awesome-stars",
-      "updated": "2026-12-22T07:16:51Z",
-      "description": "",
-      "first_seen": "2026-12-12T18:51:44+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "GTA-6-KytyPS5-GTA6-GTAVI",
       "repo": "liquidhammertypify/GTA-6-KytyPS5-GTA6-GTAVI",
       "url": "https://github.com/liquidhammertypify/GTA-6-KytyPS5-GTA6-GTAVI",
@@ -132922,26 +133856,6 @@
       "updated": "2026-12-22T02:09:50Z",
       "description": "Every GTA VI PC port in one launcher: live list, one-click installs, mods, runtimes and story progress across ports.",
       "first_seen": "2026-12-16T03:50:06+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "ControlTogether",
-      "repo": "Crypto90/ControlTogether",
-      "url": "https://github.com/Crypto90/ControlTogether",
-      "updated": "2026-12-22T06:50:06Z",
-      "description": "Play your games together, from anywhere. Share your PS5 or PS4, a game on your computer, or your Xbox: friends join with a link, in the app or a web browser, and play along with their own controllers. Voice chat, webcams, OBS overlay and Twitch streaming built in. Windows, macOS, Linux.",
-      "first_seen": "2026-11-28T01:27:23+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "RetChat",
-      "repo": "DrPlaguePutMask/RetChat",
-      "url": "https://github.com/DrPlaguePutMask/RetChat",
-      "updated": "2026-12-22T07:52:45Z",
-      "description": "Read Twitch, Kick, YouTube, Aparat and OneFa live chat in one window and let chat press keys in your game. By DrPlague & R3sTivE.",
-      "first_seen": "2026-12-04T09:36:56+00:00",
       "last_seen": "2026-12-22T08:00:26+00:00",
       "status": "candidate"
     },
@@ -133026,16 +133940,6 @@
       "status": "candidate"
     },
     {
-      "name": "IphoneMap",
-      "repo": "FaZeBuns/IphoneMap",
-      "url": "https://github.com/FaZeBuns/IphoneMap",
-      "updated": "2026-12-22T04:24:41Z",
-      "description": "Live game map on your iPhone Duo: PC server, iOS app, one-click launcher (MIT)",
-      "first_seen": "2026-12-22T08:00:26+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "MasLCH957",
       "repo": "MasLCH957/MasLCH957",
       "url": "https://github.com/MasLCH957/MasLCH957",
@@ -133052,16 +133956,6 @@
       "updated": "2026-12-21T04:10:08Z",
       "description": "",
       "first_seen": "2026-11-25T14:34:22+00:00",
-      "last_seen": "2026-12-22T01:42:58+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6-larp-mainline",
-      "repo": "phoenixclyde/gta6-larp-mainline",
-      "url": "https://github.com/phoenixclyde/gta6-larp-mainline",
-      "updated": "2026-12-21T17:45:17Z",
-      "description": "GTA6 (Xbox Series) runtime mainline: larpcity/larp latest main + AMD native-Windows defaults + LARP_WINDOW_AT; tracks VODKA / vodka-rdna / tequila / BedLarp backports. GPL-3.0; no game files.",
-      "first_seen": "2026-12-19T14:39:57+00:00",
       "last_seen": "2026-12-22T01:42:58+00:00",
       "status": "candidate"
     },
@@ -133116,26 +134010,6 @@
       "status": "candidate"
     },
     {
-      "name": "vodka-macos",
-      "repo": "mathiash98/vodka-macos",
-      "url": "https://github.com/mathiash98/vodka-macos",
-      "updated": "2026-12-21T22:37:27Z",
-      "description": "VODKA on Apple silicon macOS via Wine and D3DMetal",
-      "first_seen": "2026-12-13T07:50:47+00:00",
-      "last_seen": "2026-12-22T01:42:58+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "awesome-gpt-6.3-astra-games",
-      "repo": "JackChen-me/awesome-gpt-6.3-astra-games",
-      "url": "https://github.com/JackChen-me/awesome-gpt-6.3-astra-games",
-      "updated": "2026-12-22T00:59:16Z",
-      "description": "Games made with GPT-6.3 Astra: play them in your browser and copy the prompts.",
-      "first_seen": "2026-12-17T20:01:30+00:00",
-      "last_seen": "2026-12-22T01:42:58+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "bbc-mods",
       "repo": "fxceless/bbc-mods",
       "url": "https://github.com/fxceless/bbc-mods",
@@ -133156,52 +134030,12 @@
       "status": "candidate"
     },
     {
-      "name": "duomp",
-      "repo": "Brody987/duomp",
-      "url": "https://github.com/Brody987/duomp",
-      "updated": "2026-12-22T00:38:25Z",
-      "description": "Play GTA 6 with a friend. Same world, join with a code, no port forwarding, no logs.",
-      "first_seen": "2026-12-21T19:22:46+00:00",
-      "last_seen": "2026-12-22T01:42:58+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "that-game-6-launcher",
       "repo": "BloodCloud123/that-game-6-launcher",
       "url": "https://github.com/BloodCloud123/that-game-6-launcher",
       "updated": "2026-12-21T18:10:07Z",
       "description": "Tauri 2 launcher for That Game 6 (Xbox Series compatibility layer): update checker, cache rebuild prompt, EN/ZH UI, switchable cover",
       "first_seen": "2026-12-21T19:22:46+00:00",
-      "last_seen": "2026-12-22T01:42:58+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "GTA-VI-Rich-Presence",
-      "repo": "michaelpopi1/GTA-VI-Rich-Presence",
-      "url": "https://github.com/michaelpopi1/GTA-VI-Rich-Presence",
-      "updated": "2026-12-22T01:26:19Z",
-      "description": "Live, spoiler-free Discord Rich Presence mod for GTA VI (1.0.2.1) with Listening radio mode & 25 station logos, 160 Leonida regions, 323 vehicles, JoySystem game covers, runner branding, presets, and an in-game VISE menu. Works with Discord, Equibop & Vesktop on Windows, Linux, and SteamOS.",
-      "first_seen": "2026-12-14T10:54:01+00:00",
-      "last_seen": "2026-12-22T01:42:58+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "nns",
-      "repo": "MaximeVDA/nns",
-      "url": "https://github.com/MaximeVDA/nns",
-      "updated": "2026-12-21T23:28:33Z",
-      "description": "Narudjo Ninja Storm — roguelike parodique des Potichats",
-      "first_seen": "2026-12-09T13:32:35+00:00",
-      "last_seen": "2026-12-22T01:42:58+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6-pc-realistic",
-      "repo": "I-I-IT/gta6-pc-realistic",
-      "url": "https://github.com/I-I-IT/gta6-pc-realistic",
-      "updated": "2026-12-22T00:27:23Z",
-      "description": "Is GTA VI playable on PC yet? Community ports graded against one strict bar.",
-      "first_seen": "2026-12-01T02:35:26+00:00",
       "last_seen": "2026-12-22T01:42:58+00:00",
       "status": "candidate"
     },
@@ -133276,31 +134110,11 @@
       "status": "candidate"
     },
     {
-      "name": "fantaa-launcher",
-      "repo": "owsian-pl/fantaa-launcher",
-      "url": "https://github.com/owsian-pl/fantaa-launcher",
-      "updated": "2026-12-21T23:48:26Z",
-      "description": "FANTAA Launcher - orange-themed fork of the VODKA launcher (GPL-3.0)",
-      "first_seen": "2026-12-22T01:42:58+00:00",
-      "last_seen": "2026-12-22T01:42:58+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "DUI",
       "repo": "Gabriele02/DUI",
       "url": "https://github.com/Gabriele02/DUI",
       "updated": "2026-12-21T22:18:25Z",
       "description": "",
-      "first_seen": "2026-12-22T01:42:58+00:00",
-      "last_seen": "2026-12-22T01:42:58+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6-vodka-releases",
-      "repo": "LimeWombat/gta6-vodka-releases",
-      "url": "https://github.com/LimeWombat/gta6-vodka-releases",
-      "updated": "2026-12-21T20:05:49Z",
-      "description": "VODKA GTA 6 releases & download stats: versions, dates, assets and download counters as JSON. Unofficial tracker by GTA6SPOT — guides, charts and data at gta6spot.ru/vodka-gta-6/",
       "first_seen": "2026-12-22T01:42:58+00:00",
       "last_seen": "2026-12-22T01:42:58+00:00",
       "status": "candidate"
@@ -133322,16 +134136,6 @@
       "updated": "2026-12-21T19:03:23Z",
       "description": "Phone/tablet app for a home PC's ComfyUI",
       "first_seen": "2026-12-03T18:00:45+00:00",
-      "last_seen": "2026-12-21T19:22:46+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "custom-radio",
-      "repo": "giritsu/custom-radio",
-      "url": "https://github.com/giritsu/custom-radio",
-      "updated": "2026-12-21T18:40:22Z",
-      "description": "based custom-radio kunaiss port to pengvin",
-      "first_seen": "2026-12-21T09:28:36+00:00",
       "last_seen": "2026-12-21T19:22:46+00:00",
       "status": "candidate"
     },
@@ -133382,36 +134186,6 @@
       "updated": "2026-12-21T15:27:08Z",
       "description": "No Honor: Jason and Lucia always stay Professional. A VISE mod for GTA VI's criminal profile (honor) - any PC port runner, one-click Easy Setup.",
       "first_seen": "2026-12-13T23:21:02+00:00",
-      "last_seen": "2026-12-21T19:22:46+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "dsh-plugin-market",
-      "repo": "losebird/dsh-plugin-market",
-      "url": "https://github.com/losebird/dsh-plugin-market",
-      "updated": "2026-12-21T13:34:29Z",
-      "description": "DeepSeek Harness plugins market｜DSH 插件市场",
-      "first_seen": "2026-12-12T03:30:08+00:00",
-      "last_seen": "2026-12-21T19:22:46+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "ragmap",
-      "repo": "khalidsaidi/ragmap",
-      "url": "https://github.com/khalidsaidi/ragmap",
-      "updated": "2026-12-21T15:50:54Z",
-      "description": "Find a retrieval MCP server that works today: a daily-checked list of MCP servers that search knowledge",
-      "first_seen": "2026-12-19T14:39:57+00:00",
-      "last_seen": "2026-12-21T19:22:46+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "TekilaMapVI",
-      "repo": "ianjos1993/TekilaMapVI",
-      "url": "https://github.com/ianjos1993/TekilaMapVI",
-      "updated": "2026-12-21T14:04:03Z",
-      "description": "",
-      "first_seen": "2026-12-16T22:34:50+00:00",
       "last_seen": "2026-12-21T19:22:46+00:00",
       "status": "candidate"
     },
@@ -133756,16 +134530,6 @@
       "status": "candidate"
     },
     {
-      "name": "fe3h-recomp",
-      "repo": "onerag90/fe3h-recomp",
-      "url": "https://github.com/onerag90/fe3h-recomp",
-      "updated": "2026-12-20T09:24:50Z",
-      "description": "Mirror. Issues, releases and downloads available at the link below. ",
-      "first_seen": "2026-12-09T13:32:35+00:00",
-      "last_seen": "2026-12-21T02:25:34+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "my-ps5-payloads",
       "repo": "tanushshukla/my-ps5-payloads",
       "url": "https://github.com/tanushshukla/my-ps5-payloads",
@@ -133832,16 +134596,6 @@
       "updated": "2026-12-20T23:18:01Z",
       "description": "كراج لإدارة مودات السيارات ومعاينتها وتجهيزها لفودكا • Windows x64 vehicle mod manager for GTA V Legacy imports and GTA VI 1.0.2.1 slots. Releases & documentation.",
       "first_seen": "2026-12-20T23:21:24+00:00",
-      "last_seen": "2026-12-21T02:25:34+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6master-vodka",
-      "repo": "dliedke/gta6master-vodka",
-      "url": "https://github.com/dliedke/gta6master-vodka",
-      "updated": "2026-12-21T02:17:31Z",
-      "description": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port",
-      "first_seen": "2026-12-10T04:32:53+00:00",
       "last_seen": "2026-12-21T02:25:34+00:00",
       "status": "candidate"
     },
@@ -133922,16 +134676,6 @@
       "updated": "2026-12-20T16:41:23Z",
       "description": "GTA 6 steering wheel and pedals mod for GTA VI offline story mode on Windows. Tune 9 force feedback (FFB) effects, remap buttons and adjust dynamic cockpit FOV. DirectInput, USB pedals, webcam head tracking and experimental OpenTrack support. Requires VODKA + VISE.",
       "first_seen": "2026-12-18T20:00:23+00:00",
-      "last_seen": "2026-12-20T23:21:24+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6-save-to-anything",
-      "repo": "Noamb15/gta6-save-to-anything",
-      "url": "https://github.com/Noamb15/gta6-save-to-anything",
-      "updated": "2026-12-20T18:15:39Z",
-      "description": "GTA 6 Save to Anything: move your GTA VI saves between PS5, Xbox (beta) and 25 PC emulators (Victory, Mandy, VODKA, LarpCity, Leila, ReVIctory, kestrel-next and more), or from one emulator to another. One app. Free, open source.",
-      "first_seen": "2026-12-13T23:21:02+00:00",
       "last_seen": "2026-12-20T23:21:24+00:00",
       "status": "candidate"
     },
@@ -134046,16 +134790,6 @@
       "status": "candidate"
     },
     {
-      "name": "PANDIK-WERFESR-SHADDER",
-      "repo": "WERFESR/PANDIK-WERFESR-SHADDER",
-      "url": "https://github.com/WERFESR/PANDIK-WERFESR-SHADDER",
-      "updated": "2026-12-20T15:49:59Z",
-      "description": "PANDİK: GTA VI Xbox Series (GDK) compatibility layer for Windows PC, built on larp. d3d12_xs to D3D12, RDNA2 shader recompiler, DLSS/FSR/XeSS frame generation, F4 menu, PANDIK launcher. Ships no game data.",
-      "first_seen": "2026-12-16T22:34:50+00:00",
-      "last_seen": "2026-12-20T19:58:24+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "awesome-cpp",
       "repo": "uhub/awesome-cpp",
       "url": "https://github.com/uhub/awesome-cpp",
@@ -134146,16 +134880,6 @@
       "status": "candidate"
     },
     {
-      "name": "awesome-dsh-plugin",
-      "repo": "Wenston-dev/awesome-dsh-plugin",
-      "url": "https://github.com/Wenston-dev/awesome-dsh-plugin",
-      "updated": "2026-12-20T09:10:45Z",
-      "description": "Awesome dsh plugin list — automated DeepSeek Harness plugin directory. Daily GitHub Actions crawl of topic:dsh-plugin / topic:deepseek-harness, bilingual README + machine-readable JSON/CSV",
-      "first_seen": "2026-12-20T10:58:13+00:00",
-      "last_seen": "2026-12-20T16:03:42+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "GTA6-KhmerSub-Mod-by-MonyX",
       "repo": "Sokmony123/GTA6-KhmerSub-Mod-by-MonyX",
       "url": "https://github.com/Sokmony123/GTA6-KhmerSub-Mod-by-MonyX",
@@ -134172,26 +134896,6 @@
       "updated": "2026-12-20T15:32:11Z",
       "description": "GTA VI (PC) - Traducere offline in limba romana (VODKA, VODKA-RDNA, VIctory-Bogdy, LarpCity & MiniXS)",
       "first_seen": "2026-12-16T03:50:06+00:00",
-      "last_seen": "2026-12-20T16:03:42+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "awesome-vibe-coded-apps",
-      "repo": "JefferyLee/awesome-vibe-coded-apps",
-      "url": "https://github.com/JefferyLee/awesome-vibe-coded-apps",
-      "updated": "2026-12-20T12:30:39Z",
-      "description": "A curated list of vibe-coded web apps — live, testable, machine-verified every ~3 days. Generated from onesvibe.app",
-      "first_seen": "2026-12-07T15:01:42+00:00",
-      "last_seen": "2026-12-20T16:03:42+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "awesome-opus-5.5-usecase",
-      "repo": "coolbat/awesome-opus-5.5-usecase",
-      "url": "https://github.com/coolbat/awesome-opus-5.5-usecase",
-      "updated": "2026-12-20T14:02:18Z",
-      "description": "Awesome list of Claude Opus 5.5 demos — games, 3D, films, agents — curated from GitHub, X, and HN.",
-      "first_seen": "2026-11-25T14:34:22+00:00",
       "last_seen": "2026-12-20T16:03:42+00:00",
       "status": "candidate"
     },
@@ -136456,16 +137160,6 @@
       "status": "candidate"
     },
     {
-      "name": "gta6-vice-trainer",
-      "repo": "Efeumut0/gta6-vice-trainer",
-      "url": "https://github.com/Efeumut0/gta6-vice-trainer",
-      "updated": "2026-12-13T17:06:34Z",
-      "description": "GTA 6 Vice Trainer. In-game mod menu for LARP, Darner, and JustCity.",
-      "first_seen": "2026-12-07T03:58:41+00:00",
-      "last_seen": "2026-12-13T23:21:02+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "vodka",
       "repo": "The-Briel-Deal/vodka",
       "url": "https://github.com/The-Briel-Deal/vodka",
@@ -136742,16 +137436,6 @@
       "updated": "2026-12-12T10:17:05Z",
       "description": "An independent Windows launcher and compatibility layer for running your own  GTA VI Xbox Series game files on PC.",
       "first_seen": "2026-12-10T20:09:18+00:00",
-      "last_seen": "2026-12-12T18:51:44+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6-clips",
-      "repo": "tsmith7733/gta6-clips",
-      "url": "https://github.com/tsmith7733/gta6-clips",
-      "updated": "2026-12-12T16:01:42Z",
-      "description": "",
-      "first_seen": "2026-11-25T04:13:24+00:00",
       "last_seen": "2026-12-12T18:51:44+00:00",
       "status": "candidate"
     },
@@ -137152,16 +137836,6 @@
       "updated": "2026-12-10T20:00:43Z",
       "description": "Oyunları Türkçe oyna: İngilizce yazıları ekrandan okuyup anında Türkçe altyazı yapan ücretsiz Windows uygulaması. PC ve PS5 Remote Play. Altyazı yetmedi mi? Bedava Türkçe dublaj!",
       "first_seen": "2026-12-09T13:32:35+00:00",
-      "last_seen": "2026-12-10T20:09:18+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "leonida-id-public",
-      "repo": "heryandp/leonida-id-public",
-      "url": "https://github.com/heryandp/leonida-id-public",
-      "updated": "2026-12-10T12:17:20Z",
-      "description": "LeonidaID — Runtime Indonesian, Javanese & Sundanese Subtitle/UI Patch for GTA VI (PS5)",
-      "first_seen": "2026-12-03T18:00:45+00:00",
       "last_seen": "2026-12-10T20:09:18+00:00",
       "status": "candidate"
     },
@@ -139752,16 +140426,6 @@
       "updated": "2026-11-30T10:04:20Z",
       "description": "",
       "first_seen": "2026-11-29T12:38:13+00:00",
-      "last_seen": "2026-11-30T12:14:38+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "lucia-portkit",
-      "repo": "rmems/lucia-portkit",
-      "url": "https://github.com/rmems/lucia-portkit",
-      "updated": "2026-11-30T05:01:11Z",
-      "description": "Experimental Rust toolchain for PS5-to-PC interoperability. GTA VI is the first research target; gameplay is not supported yet.",
-      "first_seen": "2026-11-29T20:55:14+00:00",
       "last_seen": "2026-11-30T12:14:38+00:00",
       "status": "candidate"
     },
@@ -142829,10 +143493,10 @@
       "name": "Cal",
       "repo": "JamesCicada/Cal",
       "url": "https://github.com/JamesCicada/Cal",
-      "updated": "2026-12-22T04:07:19Z",
+      "updated": "2026-12-22T13:50:36Z",
       "description": "Runs the Xbox Series version of the game on Windows. Based on VODKA.",
       "first_seen": "2026-12-20T19:58:24+00:00",
-      "last_seen": "2026-12-22T08:00:26+00:00",
+      "last_seen": "2026-12-22T15:47:17+00:00",
       "status": "tracked"
     },
     {
@@ -142966,7 +143630,7 @@
     "status": "unparsed",
     "note": "External estimate; as_of is retrieval time, not publication time.",
     "first_observed": "2026-11-26T15:24:37+00:00",
-    "checked": "2026-12-22T08:00:26+00:00"
+    "checked": "2026-12-22T15:47:17+00:00"
   },
   "ledger": [
     {
@@ -555610,8 +556274,1653 @@
       },
       "prev": "9e749f221c6f72a0b34628cc43c6ce8a3e04a38e5d4d39dfb6be5d3fe59da71a",
       "hash": "1e908cee59effb1ac5f8c493237a38a439023534c06ab176c6588ed3b89cdf67"
+    },
+    {
+      "seq": 11916,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "project_changed",
+      "project": "gtavirecomp-a15c181714",
+      "before": {
+        "name": "GTAVI-Recomp",
+        "repo": "JamesCicada/Cal",
+        "status": "unverified",
+        "score": {
+          "source": "",
+          "stage": 0,
+          "reported": 0,
+          "strict": 0,
+          "fps": null,
+          "minutes": null,
+          "control": false,
+          "confidence": "U · 未知",
+          "evidence_grade": "U",
+          "dimensions": {
+            "stage": null,
+            "fps": null,
+            "render": null,
+            "story": null,
+            "stability": null,
+            "control": null
+          },
+          "components": {},
+          "coverage": 0,
+          "url": "",
+          "note": "",
+          "missing": [
+            "无可评分证据"
+          ],
+          "halted": false,
+          "status": "unverified",
+          "eligible": false,
+          "policy": "6.0",
+          "playable": false,
+          "alternatives": []
+        },
+        "port": {
+          "stage": 0,
+          "verification": "self-reported",
+          "fps": 0,
+          "world": 0,
+          "playable": 0,
+          "gpu": [],
+          "reference_score": 2.1,
+          "reference_rank": null,
+          "archived": false,
+          "unavailable": false,
+          "story": 0,
+          "render": 0,
+          "stability": "unknown",
+          "tier": "watchlist",
+          "basedOn": [],
+          "url": "https://portwatch-vi.xyz/#effort-gtavi-recomp",
+          "note": "Targets the PS5 build through AnyPS5 and will not work from leaked files, so game research is blocked. Work continues on AnyPS5 itself.",
+          "listing": "listed",
+          "source_health": "ok"
+        },
+        "repository": {
+          "pushed": "2026-12-20T16:48:15Z",
+          "archived": false,
+          "fork": false,
+          "repo": "JamesCicada/Cal"
+        }
+      },
+      "after": {
+        "name": "GTAVI-Recomp",
+        "repo": "JamesCicada/Cal",
+        "status": "unverified",
+        "score": {
+          "source": "",
+          "stage": 0,
+          "reported": 0,
+          "strict": 0,
+          "fps": null,
+          "minutes": null,
+          "control": false,
+          "confidence": "U · 未知",
+          "evidence_grade": "U",
+          "dimensions": {
+            "stage": null,
+            "fps": null,
+            "render": null,
+            "story": null,
+            "stability": null,
+            "control": null
+          },
+          "components": {},
+          "coverage": 0,
+          "url": "",
+          "note": "",
+          "missing": [
+            "无可评分证据"
+          ],
+          "halted": false,
+          "status": "unverified",
+          "eligible": false,
+          "policy": "6.0",
+          "playable": false,
+          "alternatives": []
+        },
+        "port": {
+          "stage": 0,
+          "verification": "self-reported",
+          "fps": 0,
+          "world": 0,
+          "playable": 0,
+          "gpu": [],
+          "reference_score": 2.1,
+          "reference_rank": null,
+          "archived": false,
+          "unavailable": false,
+          "story": 0,
+          "render": 0,
+          "stability": "unknown",
+          "tier": "watchlist",
+          "basedOn": [],
+          "url": "https://portwatch-vi.xyz/#effort-gtavi-recomp",
+          "note": "Targets the PS5 build through AnyPS5 and will not work from leaked files, so game research is blocked. Work continues on AnyPS5 itself.",
+          "listing": "listed",
+          "source_health": "ok"
+        },
+        "repository": {
+          "pushed": "2026-12-22T13:50:36Z",
+          "archived": false,
+          "fork": false,
+          "repo": "JamesCicada/Cal"
+        }
+      },
+      "prev": "1e908cee59effb1ac5f8c493237a38a439023534c06ab176c6588ed3b89cdf67",
+      "hash": "1fca1b842fa72cb566bea2b10f821a446a1299a1f0f82d38fdc29a8eca0068c9"
+    },
+    {
+      "seq": 11917,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "project_changed",
+      "project": "ravana",
+      "before": {
+        "name": "Ravana",
+        "repo": "iamsandakelum/ravana",
+        "status": "tracked",
+        "score": {
+          "source": "port",
+          "stage": 6,
+          "reported": 78,
+          "strict": 46,
+          "source_health": "ok",
+          "fps": 25,
+          "fps_basis": "upstream_rating",
+          "minutes": null,
+          "control": true,
+          "confidence": "C · 第三方转述",
+          "evidence_grade": "C",
+          "dimensions": {
+            "stage": 20,
+            "fps": 20,
+            "render": 15.0,
+            "story": 1.5,
+            "stability": 12.0,
+            "control": 10
+          },
+          "components": {
+            "stage": 12.0,
+            "fps": 11.0,
+            "render": 9.0,
+            "story": 0.9,
+            "stability": 7.2,
+            "control": 6.0
+          },
+          "coverage": 100,
+          "url": "https://portwatch-vi.xyz/#effort-ravana",
+          "note": "Rust compatibility layer that runs one unnamed Xbox Series game natively on Windows. It claims the story is playable at 20–30 fps on an RTX 5070 laptop, with DLSS, ray tracing and keyboard/mouse support.",
+          "missing": [
+            "同一构建、同一测试的独立可复核证据",
+            "连续30分钟无崩溃"
+          ],
+          "halted": false,
+          "status": "tracked",
+          "eligible": true,
+          "policy": "6.0",
+          "playable": false,
+          "alternatives": [
+            {
+              "source": "port",
+              "stage": 6,
+              "reported": 78,
+              "strict": 46,
+              "source_health": "ok",
+              "fps": 25,
+              "fps_basis": "upstream_rating",
+              "minutes": null,
+              "control": true,
+              "confidence": "C · 第三方转述",
+              "evidence_grade": "C",
+              "dimensions": {
+                "stage": 20,
+                "fps": 20,
+                "render": 15.0,
+                "story": 1.5,
+                "stability": 12.0,
+                "control": 10
+              },
+              "components": {
+                "stage": 12.0,
+                "fps": 11.0,
+                "render": 9.0,
+                "story": 0.9,
+                "stability": 7.2,
+                "control": 6.0
+              },
+              "coverage": 100,
+              "url": "https://portwatch-vi.xyz/#effort-ravana",
+              "note": "Rust compatibility layer that runs one unnamed Xbox Series game natively on Windows. It claims the story is playable at 20–30 fps on an RTX 5070 laptop, with DLSS, ray tracing and keyboard/mouse support.",
+              "missing": [
+                "同一构建、同一测试的独立可复核证据",
+                "连续30分钟无崩溃"
+              ]
+            }
+          ]
+        },
+        "port": {
+          "stage": 6,
+          "verification": "self-reported",
+          "fps": 25,
+          "world": 1,
+          "playable": 1,
+          "gpu": [],
+          "reference_score": 20.0,
+          "reference_rank": 11,
+          "archived": false,
+          "unavailable": false,
+          "story": 0.1,
+          "render": 0.75,
+          "stability": "rarely",
+          "tier": "tracked",
+          "basedOn": [],
+          "url": "https://portwatch-vi.xyz/#effort-ravana",
+          "note": "Rust compatibility layer that runs one unnamed Xbox Series game natively on Windows. It claims the story is playable at 20–30 fps on an RTX 5070 laptop, with DLSS, ray tracing and keyboard/mouse support.",
+          "listing": "listed",
+          "source_health": "ok"
+        },
+        "repository": {
+          "pushed": "2026-12-20T13:27:30Z",
+          "archived": false,
+          "fork": false,
+          "repo": "iamsandakelum/ravana"
+        }
+      },
+      "after": {
+        "name": "Ravana",
+        "repo": "iamsandakelum/ravana",
+        "status": "tracked",
+        "score": {
+          "source": "port",
+          "stage": 6,
+          "reported": 78,
+          "strict": 46,
+          "source_health": "ok",
+          "fps": 25,
+          "fps_basis": "upstream_rating",
+          "minutes": null,
+          "control": true,
+          "confidence": "C · 第三方转述",
+          "evidence_grade": "C",
+          "dimensions": {
+            "stage": 20,
+            "fps": 20,
+            "render": 15.0,
+            "story": 1.5,
+            "stability": 12.0,
+            "control": 10
+          },
+          "components": {
+            "stage": 12.0,
+            "fps": 11.0,
+            "render": 9.0,
+            "story": 0.9,
+            "stability": 7.2,
+            "control": 6.0
+          },
+          "coverage": 100,
+          "url": "https://portwatch-vi.xyz/#effort-ravana",
+          "note": "Rust compatibility layer that runs one unnamed Xbox Series game natively on Windows. It claims the story is playable at 20–30 fps on an RTX 5070 laptop, with DLSS, ray tracing and keyboard/mouse support.",
+          "missing": [
+            "同一构建、同一测试的独立可复核证据",
+            "连续30分钟无崩溃"
+          ],
+          "halted": false,
+          "status": "tracked",
+          "eligible": true,
+          "policy": "6.0",
+          "playable": false,
+          "alternatives": [
+            {
+              "source": "port",
+              "stage": 6,
+              "reported": 78,
+              "strict": 46,
+              "source_health": "ok",
+              "fps": 25,
+              "fps_basis": "upstream_rating",
+              "minutes": null,
+              "control": true,
+              "confidence": "C · 第三方转述",
+              "evidence_grade": "C",
+              "dimensions": {
+                "stage": 20,
+                "fps": 20,
+                "render": 15.0,
+                "story": 1.5,
+                "stability": 12.0,
+                "control": 10
+              },
+              "components": {
+                "stage": 12.0,
+                "fps": 11.0,
+                "render": 9.0,
+                "story": 0.9,
+                "stability": 7.2,
+                "control": 6.0
+              },
+              "coverage": 100,
+              "url": "https://portwatch-vi.xyz/#effort-ravana",
+              "note": "Rust compatibility layer that runs one unnamed Xbox Series game natively on Windows. It claims the story is playable at 20–30 fps on an RTX 5070 laptop, with DLSS, ray tracing and keyboard/mouse support.",
+              "missing": [
+                "同一构建、同一测试的独立可复核证据",
+                "连续30分钟无崩溃"
+              ]
+            }
+          ]
+        },
+        "port": {
+          "stage": 6,
+          "verification": "self-reported",
+          "fps": 25,
+          "world": 1,
+          "playable": 1,
+          "gpu": [],
+          "reference_score": 20.0,
+          "reference_rank": 11,
+          "archived": false,
+          "unavailable": false,
+          "story": 0.1,
+          "render": 0.75,
+          "stability": "rarely",
+          "tier": "tracked",
+          "basedOn": [],
+          "url": "https://portwatch-vi.xyz/#effort-ravana",
+          "note": "Rust compatibility layer that runs one unnamed Xbox Series game natively on Windows. It claims the story is playable at 20–30 fps on an RTX 5070 laptop, with DLSS, ray tracing and keyboard/mouse support.",
+          "listing": "listed",
+          "source_health": "ok"
+        },
+        "repository": {
+          "pushed": "2026-12-21T17:21:52Z",
+          "archived": false,
+          "fork": false,
+          "repo": "iamsandakelum/ravana"
+        }
+      },
+      "prev": "1fca1b842fa72cb566bea2b10f821a446a1299a1f0f82d38fdc29a8eca0068c9",
+      "hash": "93e4962a4f6fbf92d17c5a2bc6b8810dc16ba4b9c860d222c24e52db9c75718c"
+    },
+    {
+      "seq": 11918,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "project_changed",
+      "project": "vividia",
+      "before": {
+        "name": "VIvidia",
+        "repo": "RedLightDOWN/VIvidia",
+        "status": "unverified",
+        "score": {
+          "source": "",
+          "stage": 0,
+          "reported": 0,
+          "strict": 0,
+          "fps": null,
+          "minutes": null,
+          "control": false,
+          "confidence": "U · 未知",
+          "evidence_grade": "U",
+          "dimensions": {
+            "stage": null,
+            "fps": null,
+            "render": null,
+            "story": null,
+            "stability": null,
+            "control": null
+          },
+          "components": {},
+          "coverage": 0,
+          "url": "",
+          "note": "",
+          "missing": [
+            "无可评分证据"
+          ],
+          "halted": false,
+          "status": "unverified",
+          "eligible": false,
+          "policy": "6.0",
+          "playable": false,
+          "alternatives": []
+        },
+        "port": {
+          "stage": 0,
+          "verification": "self-reported",
+          "fps": 0,
+          "world": 0,
+          "playable": 0,
+          "gpu": [],
+          "reference_score": 3.6,
+          "reference_rank": 26,
+          "archived": false,
+          "unavailable": false,
+          "story": 0,
+          "render": 0,
+          "stability": "unknown",
+          "tier": "tracked",
+          "basedOn": [],
+          "url": "https://portwatch-vi.xyz/#effort-vividia",
+          "note": "Rust compatibility layer for Xbox Series executables on Windows D3D12, with a loader, console runtime stubs and an RDNA2-to-DXIL shader recompiler. It posts city-scene benchmarks but never names the game being run.",
+          "listing": "listed",
+          "source_health": "ok"
+        },
+        "repository": {
+          "pushed": "2026-12-20T14:38:14Z",
+          "archived": false,
+          "fork": false,
+          "repo": "RedLightDOWN/VIvidia"
+        }
+      },
+      "after": {
+        "name": "VIvidia",
+        "repo": "RedLightDOWN/VIvidia",
+        "status": "unverified",
+        "score": {
+          "source": "",
+          "stage": 0,
+          "reported": 0,
+          "strict": 0,
+          "fps": null,
+          "minutes": null,
+          "control": false,
+          "confidence": "U · 未知",
+          "evidence_grade": "U",
+          "dimensions": {
+            "stage": null,
+            "fps": null,
+            "render": null,
+            "story": null,
+            "stability": null,
+            "control": null
+          },
+          "components": {},
+          "coverage": 0,
+          "url": "",
+          "note": "",
+          "missing": [
+            "无可评分证据"
+          ],
+          "halted": false,
+          "status": "unverified",
+          "eligible": false,
+          "policy": "6.0",
+          "playable": false,
+          "alternatives": []
+        },
+        "port": {
+          "stage": 0,
+          "verification": "self-reported",
+          "fps": 0,
+          "world": 0,
+          "playable": 0,
+          "gpu": [],
+          "reference_score": 3.6,
+          "reference_rank": 26,
+          "archived": false,
+          "unavailable": false,
+          "story": 0,
+          "render": 0,
+          "stability": "unknown",
+          "tier": "tracked",
+          "basedOn": [],
+          "url": "https://portwatch-vi.xyz/#effort-vividia",
+          "note": "Rust compatibility layer for Xbox Series executables on Windows D3D12, with a loader, console runtime stubs and an RDNA2-to-DXIL shader recompiler. It posts city-scene benchmarks but never names the game being run.",
+          "listing": "listed",
+          "source_health": "ok"
+        },
+        "repository": {
+          "pushed": "2026-12-21T16:35:09Z",
+          "archived": false,
+          "fork": false,
+          "repo": "RedLightDOWN/VIvidia"
+        }
+      },
+      "prev": "93e4962a4f6fbf92d17c5a2bc6b8810dc16ba4b9c860d222c24e52db9c75718c",
+      "hash": "847d24d9574b5eeade565899f228aefa649c1d4e1428283838ace8cd17ae75d5"
+    },
+    {
+      "seq": 11919,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "candidate",
+      "project": "PengVIn-port/PengVIn",
+      "before": null,
+      "after": {
+        "name": "PengVIn",
+        "repo": "PengVIn-port/PengVIn",
+        "url": "https://github.com/PengVIn-port/PengVIn",
+        "updated": "2026-12-22T15:42:59Z",
+        "description": "Install PengVIn [GTA VI | GTA | LMB | CNF] - experimental Xbox Series compatibility runtime for Windows x64, built in Rust.",
+        "first_seen": "2026-12-22T15:47:17+00:00",
+        "last_seen": "2026-12-22T15:47:17+00:00",
+        "status": "candidate"
+      },
+      "prev": "847d24d9574b5eeade565899f228aefa649c1d4e1428283838ace8cd17ae75d5",
+      "hash": "5a662ff3b6ecfb09782dd450ae893ef70541840f1700a3dba59e538ccb627240"
+    },
+    {
+      "seq": 11920,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "candidate",
+      "project": "Divergeoacommand/gta-6-density",
+      "before": null,
+      "after": {
+        "name": "gta-6-density",
+        "repo": "Divergeoacommand/gta-6-density",
+        "url": "https://github.com/Divergeoacommand/gta-6-density",
+        "updated": "2026-12-22T12:42:42Z",
+        "description": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS5",
+        "first_seen": "2026-12-22T15:47:17+00:00",
+        "last_seen": "2026-12-22T15:47:17+00:00",
+        "status": "candidate"
+      },
+      "prev": "5a662ff3b6ecfb09782dd450ae893ef70541840f1700a3dba59e538ccb627240",
+      "hash": "7201accfb0976abffca95c059213f2ccdb8e436ceade97ef6865eedf2f624359"
+    },
+    {
+      "seq": 11921,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "candidate",
+      "project": "Observe-1/gta6-clear-criminal-status",
+      "before": null,
+      "after": {
+        "name": "gta6-clear-criminal-status",
+        "repo": "Observe-1/gta6-clear-criminal-status",
+        "url": "https://github.com/Observe-1/gta6-clear-criminal-status",
+        "updated": "2026-12-22T14:48:09Z",
+        "description": "",
+        "first_seen": "2026-12-22T15:47:17+00:00",
+        "last_seen": "2026-12-22T15:47:17+00:00",
+        "status": "candidate"
+      },
+      "prev": "7201accfb0976abffca95c059213f2ccdb8e436ceade97ef6865eedf2f624359",
+      "hash": "6e09d9af7ba6e05082a9fd4b358e54519cc89909298c8b458c0ca8ae2d445593"
+    },
+    {
+      "seq": 11922,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "candidate",
+      "project": "KingofKFCJamal/Tempo-GTA6",
+      "before": null,
+      "after": {
+        "name": "Tempo-GTA6",
+        "repo": "KingofKFCJamal/Tempo-GTA6",
+        "url": "https://github.com/KingofKFCJamal/Tempo-GTA6",
+        "updated": "2026-12-22T14:19:22Z",
+        "description": "A story-mode slow-motion pill for GTA VI with a synchronized heartbeat and Quick Select controls.",
+        "first_seen": "2026-12-22T15:47:17+00:00",
+        "last_seen": "2026-12-22T15:47:17+00:00",
+        "status": "candidate"
+      },
+      "prev": "6e09d9af7ba6e05082a9fd4b358e54519cc89909298c8b458c0ca8ae2d445593",
+      "hash": "5cf32c4f61bbff72f5b5b3f4a708cf599ca5ae42d914a93cd1cb79bb57313cca"
+    },
+    {
+      "seq": 11923,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "candidate",
+      "project": "devilflippy/FairRacesAuto",
+      "before": null,
+      "after": {
+        "name": "FairRacesAuto",
+        "repo": "devilflippy/FairRacesAuto",
+        "url": "https://github.com/devilflippy/FairRacesAuto",
+        "updated": "2026-12-22T13:02:36Z",
+        "description": "",
+        "first_seen": "2026-12-22T15:47:17+00:00",
+        "last_seen": "2026-12-22T15:47:17+00:00",
+        "status": "candidate"
+      },
+      "prev": "5cf32c4f61bbff72f5b5b3f4a708cf599ca5ae42d914a93cd1cb79bb57313cca",
+      "hash": "32a9a8f05673b3823230469bf3dfbf8a228384c7a2cf5bd3caa5f49839bad6a6"
+    },
+    {
+      "seq": 11924,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "candidate",
+      "project": "TTTfuan/gta6-modmee-zh",
+      "before": null,
+      "after": {
+        "name": "gta6-modmee-zh",
+        "repo": "TTTfuan/gta6-modmee-zh",
+        "url": "https://github.com/TTTfuan/gta6-modmee-zh",
+        "updated": "2026-12-22T13:00:26Z",
+        "description": "gta6汉化mod之modmee —— Modmee character editor 0.42.0 简体中文界面完整语言包（基于官方 a6400e9，2789 条翻译，无需重编译）",
+        "first_seen": "2026-12-22T15:47:17+00:00",
+        "last_seen": "2026-12-22T15:47:17+00:00",
+        "status": "candidate"
+      },
+      "prev": "32a9a8f05673b3823230469bf3dfbf8a228384c7a2cf5bd3caa5f49839bad6a6",
+      "hash": "41ff04ad1e02d43342a6e43bb3bf552202bd230cea5fb139c6ef44e443da6d7c"
+    },
+    {
+      "seq": 11925,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "220c4ae0616e32ceb0d4",
+        "source": "GitHub commit",
+        "title": "On foot, while none of the camera's looks is live, any input of the game that reads the right stick has the mouse (RAVANA_MINIGAME_STICK), where only the listed minigames' inputs and the wheel's selection had it. Scripts' minigames read the stick through inputs of their own: a breathing exercise turned the camera's look off and the mouse kept turning a camer",
+        "when": "2026-12-21T16:22:12Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/ba0dc1fbdfaaffe9dbd7a27b2dec4d2db7475e91",
+        "project": "iamsandakelum/ravana",
+        "category": "玩法",
+        "note": "",
+        "analysis": "涉及交互或任务；需要可重复的实机证据。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "41ff04ad1e02d43342a6e43bb3bf552202bd230cea5fb139c6ef44e443da6d7c",
+      "hash": "4e707de2dc6f180318fccb93998da3b331e0fb22dfd222569eff0ae5c6610467"
+    },
+    {
+      "seq": 11926,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "3bba2d274daea241fddb",
+        "source": "GitHub commit",
+        "title": "Version 0.9.0-beta2.",
+        "when": "2026-12-21T13:52:10Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/c7bb1212e57780176bc93e7e0e84c848798f764f",
+        "project": "iamsandakelum/ravana",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "4e707de2dc6f180318fccb93998da3b331e0fb22dfd222569eff0ae5c6610467",
+      "hash": "1497eebccb6429111ad86031b123c8027833e30ac3a89ceae9893d08f247e88b"
+    },
+    {
+      "seq": 11927,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "cda183f25d209f398807",
+        "source": "GitHub commit",
+        "title": "The docs of level, Named and begin_for name private items without links, and UNASKED's names TESTED, which only tests have, without one: the documentation check refused all five.",
+        "when": "2026-12-21T13:52:07Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/04e9e920524adaf82ceeb65d981ed68ab2f0ac3a",
+        "project": "iamsandakelum/ravana",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "1497eebccb6429111ad86031b123c8027833e30ac3a89ceae9893d08f247e88b",
+      "hash": "16787e4d841928896dfd9005a0c6d389dc0a0cd96c3cd6e7ccc299331561d329"
+    },
+    {
+      "seq": 11928,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "ec6e9777d19482ab6310",
+        "source": "GitHub commit",
+        "title": "RAVANA_STEP_CAP, a diagnostic off unless 1, holds every timeline's step to a thirtieth of a second, as RAVANA_TITLE_PACE holds them while a movie card plays, whether a card plays or not.",
+        "when": "2026-12-21T09:53:22Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/10ab56c03b6a0a88325e7eabec7c54636dfa88c4",
+        "project": "iamsandakelum/ravana",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "16787e4d841928896dfd9005a0c6d389dc0a0cd96c3cd6e7ccc299331561d329",
+      "hash": "c9fe8c068bf04cc01da7713e3bbbed0111e6d8a590f33df9f05377f1aa1c47d9"
+    },
+    {
+      "seq": 11929,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "9392d75832341985152d",
+        "source": "GitHub commit",
+        "title": "A movie card the game's scenes show stops holding the timelines once it has stood at one frame, its last or any other, for 90 game frames (RAVANA_TITLE_PACE). Before, only a card at its last frame let them go.",
+        "when": "2026-12-21T09:44:52Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/7a1e5d65eb4315c2e0cd2a621592403c569223b0",
+        "project": "iamsandakelum/ravana",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "c9fe8c068bf04cc01da7713e3bbbed0111e6d8a590f33df9f05377f1aa1c47d9",
+      "hash": "2628ae074ab559a53e51830bc3ebca6b773bbc24be6c6cd9d0db220bcb090e0e"
+    },
+    {
+      "seq": 11930,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "fdd7123aa18ffb08f212",
+        "source": "GitHub commit",
+        "title": "The game's barriers are passed with their textures' layouts by default (RAVANA_TITLE_BARRIERS=2); 0 and 1 stay as switches.",
+        "when": "2026-12-21T09:02:10Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/8d18763bd20c1759b0efbdb9efd72244c87bfcbc",
+        "project": "iamsandakelum/ravana",
+        "category": "图形",
+        "note": "",
+        "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "2628ae074ab559a53e51830bc3ebca6b773bbc24be6c6cd9d0db220bcb090e0e",
+      "hash": "55918275bbde6d41d91882a86f958d68bf183eccdf725142eddb9e6cce41a7ca"
+    },
+    {
+      "seq": 11931,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "a6919a1c4d90ad4746e3",
+        "source": "GitHub commit",
+        "title": "With RAVANA_TITLE_BARRIERS=2, a list's lead-in moves a laid copy to the layout the list's first barrier of the game's states for it, where that is not where the game's own barriers left it. In a session, the game's barriers left the scene's depth (a depth texture with a stencil plane, 960x544) in the direct queue's generic read, and a later one stated it in ",
+        "when": "2026-12-21T08:13:09Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/f63a92c3ffabf18c719bbabffc963f17af00e987",
+        "project": "iamsandakelum/ravana",
+        "category": "图形",
+        "note": "",
+        "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "55918275bbde6d41d91882a86f958d68bf183eccdf725142eddb9e6cce41a7ca",
+      "hash": "c6eea93438d7b9d04191bbd70ffb7b20053dae06ca388014fe6ab15ccd01d2b7"
+    },
+    {
+      "seq": 11932,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "cf4d7af5ee5e5f7c2f01",
+        "source": "GitHub commit",
+        "title": "A global barrier takes depth writes before only with depth accesses after. The runtime refuses the pair with any access after, or with vertex, constant, index or argument reads after, and then fails the whole list at its close. With RAVANA_TITLE_BARRIERS=1, a release of the depth a pass wrote was kept as a wait with any access after, and the first list holdi",
+        "when": "2026-12-21T07:43:46Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/6b505a4cb8436f32f993574fcd8d0143937d2e60",
+        "project": "iamsandakelum/ravana",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "c6eea93438d7b9d04191bbd70ffb7b20053dae06ca388014fe6ab15ccd01d2b7",
+      "hash": "78b0d13906f15d333563a8ec4f40f5bfcff40b719cda6b62f0af6e5622d52603"
+    },
+    {
+      "seq": 11933,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "209f4e1c8db5f3aa12c4",
+        "source": "GitHub commit",
+        "title": "With RAVANA_TITLE_BARRIERS=1 an entry of the game's barriers whose sync after is none, the release ending a pass's use of a texture, waits for the work of its own stages before all work after it, with any access, rather than being dropped as ordering nothing (RAVANA_TITLE_RELEASES, on unless 0); the acquire before the texture's next use, its sync before none",
+        "when": "2026-12-21T07:20:24Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/270ccb7ed1f785dfe2a6a1527c5f9ec7fdd15221",
+        "project": "iamsandakelum/ravana",
+        "category": "图形",
+        "note": "",
+        "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "78b0d13906f15d333563a8ec4f40f5bfcff40b719cda6b62f0af6e5622d52603",
+      "hash": "02789cebed414d59323d11f72e551c8d954e428e15aa270f9cb7b24431191b06"
+    },
+    {
+      "seq": 11934,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "a8e7d553fbd8ffcc1a0b",
+        "source": "GitHub commit",
+        "title": "Each of the game's barrier groups is one wait for every unordered access by default (RAVANA_TITLE_BARRIERS=0); its scopes are passed only with 1 and its textures' layouts with 2. At 1, in the afternoon light a mission sets, the sun's shadow map lost the trees, palms and bushes in its two nearest cascades every third frame, so their shadows flickered on and o",
+        "when": "2026-12-21T04:21:22Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/2839c2c25f07bdc981c28e543326f0f24a6d13b3",
+        "project": "iamsandakelum/ravana",
+        "category": "性能",
+        "note": "",
+        "analysis": "涉及速度变化；需要核对游戏内 FPS、硬件及统计口径。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "02789cebed414d59323d11f72e551c8d954e428e15aa270f9cb7b24431191b06",
+      "hash": "086b92105c228d2e9abe5766831409948d31130c14c0d49f3df9559d8d7c6b1c"
+    },
+    {
+      "seq": 11935,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "bb107b6c42e10b0ded1d",
+        "source": "GitHub commit",
+        "title": "The quad-mask pixel stage reads its mask at its own row again, and the variant test expects its one user word: reading it at a row hidden from the driver (f541cf64) did not stop the vegetation's sun shadows flickering every third frame in the user's session, so it is taken back. The capture diagnostics stay.",
+        "when": "2026-12-21T03:44:57Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/25995f8d6c22cf096d1534e2000b16032d97f62c",
+        "project": "iamsandakelum/ravana",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "086b92105c228d2e9abe5766831409948d31130c14c0d49f3df9559d8d7c6b1c",
+      "hash": "2a33c43a4a5900ef58f89f6519029663838adf0719e131106f8cb7be9c97e6c5"
+    },
+    {
+      "seq": 11936,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "2cf8b544b356d13e6da6",
+        "source": "GitHub commit",
+        "title": "RAVANA_CAPTURE_ON_NONFINITE also keeps a burst when the colour DLSS reads holds a texel at the top of half floats, 65024 or more, where a shader's infinity was cut to the largest value, and a kept frame's report counts such values in each texture of a colour format of half floats beside its NaNs and infinities, naming the first written holding them with its ",
+        "when": "2026-12-20T19:18:45Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/6c7a5b6d3e0341ea2da2209620c238bd907244ea",
+        "project": "iamsandakelum/ravana",
+        "category": "图形",
+        "note": "",
+        "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "2a33c43a4a5900ef58f89f6519029663838adf0719e131106f8cb7be9c97e6c5",
+      "hash": "45547fef4e1e9576f6cc6fcd709199a4e931c77ec984c97d0e38846549294387"
+    },
+    {
+      "seq": 11937,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "8c5cf14ac83319c96c57",
+        "source": "GitHub commit",
+        "title": "RAVANA_EXPOSURE_CUTS, a diagnostic off unless 1: each time the game asks its auto exposure to drop its averaged history and take its target at once, as a camera cut does, a line tells the game's frame, the counter and the largest turn the mouse gave the camera in the four frames before, and a line every ten seconds counts the requests, those after a turn of ",
+        "when": "2026-12-20T18:29:41Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/d101c6eddf8f1853f257582f70bedbf75b6ca5ff",
+        "project": "iamsandakelum/ravana",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "45547fef4e1e9576f6cc6fcd709199a4e931c77ec984c97d0e38846549294387",
+      "hash": "b1afe1377f1416dd7b0f885ef0d7a4d3943e7c98a732fe9f59b79978bc73dfce"
+    },
+    {
+      "seq": 11938,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "0a4439c1ed0b2c0d2e79",
+        "source": "GitHub commit",
+        "title": "The pixel stage Ravana gives depth-only pipelines drawn under the game's quad sample mask reads the mask at its row plus the host's zero word on NVIDIA cards, as every translated vertex, mesh and pixel program has since RAVANA_USER_ZERO, so the driver cannot know the row when it builds the pipeline. It read the mask at a row the driver knows: the read NVIDIA",
+        "when": "2026-12-20T18:29:39Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/f541cf64904e689d1169306c7fb3e44496ae8cef",
+        "project": "iamsandakelum/ravana",
+        "category": "图形",
+        "note": "",
+        "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "b1afe1377f1416dd7b0f885ef0d7a4d3943e7c98a732fe9f59b79978bc73dfce",
+      "hash": "d90cdd92eb5a73ad77200b9f02e57f9cea2dc96f638c2b5baa847f875a68ad91"
+    },
+    {
+      "seq": 11939,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "iamsandakelum/ravana",
+      "before": null,
+      "after": {
+        "id": "30e9e666e7c14af73f23",
+        "source": "GitHub commit",
+        "title": "Two capture diagnostics, off unless set. RAVANA_CAPTURE_CONSTANTS names constant views by title address, by size (s<bytes>) or all: a saved frame's list of calls tells their bytes as title memory holds them when each call is bound, and a call RAVANA_CAPTURE_AT watches copies those the fed heap holds out of its buffer on the card just before it runs, behind a",
+        "when": "2026-12-20T18:29:37Z",
+        "url": "https://github.com/iamsandakelum/ravana/commit/4c2857179d7464b2c62b41e750b8f5c3db06df2f",
+        "project": "iamsandakelum/ravana",
+        "category": "图形",
+        "note": "",
+        "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "d90cdd92eb5a73ad77200b9f02e57f9cea2dc96f638c2b5baa847f875a68ad91",
+      "hash": "aa3c464fd7a8d5e679dced075645c9574730f9c6801468b9c6d7554806f6357e"
+    },
+    {
+      "seq": 11940,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "RedLightDOWN/VIvidia",
+      "before": null,
+      "after": {
+        "id": "cbc60bef2ef1c580e038",
+        "source": "GitHub commit",
+        "title": "fix: match RTX/GTX/GeForce GPU names for NVIDIA shader heap prompt",
+        "when": "2026-12-21T16:35:09Z",
+        "url": "https://github.com/RedLightDOWN/VIvidia/commit/139717d15d6d097fee9c59cf86a9357eb78ecc25",
+        "project": "RedLightDOWN/VIvidia",
+        "category": "图形",
+        "note": "",
+        "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "aa3c464fd7a8d5e679dced075645c9574730f9c6801468b9c6d7554806f6357e",
+      "hash": "56fa97d520dd61ed6e4c6081ebcb31ce3cd200cdd6fa8037695bcf7e5322c444"
+    },
+    {
+      "seq": 11941,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "RedLightDOWN/VIvidia",
+      "before": null,
+      "after": {
+        "id": "5bc34ccb729935a4bb36",
+        "source": "GitHub commit",
+        "title": "fix: VIvidia 4.5.1 (pack shader-replace, launcher NV shader heap prompt, CI clippy & wait_card)",
+        "when": "2026-12-21T16:26:56Z",
+        "url": "https://github.com/RedLightDOWN/VIvidia/commit/6e21cc5d9a0a6d4d3ba1c374471a75a345c4b51a",
+        "project": "RedLightDOWN/VIvidia",
+        "category": "图形",
+        "note": "",
+        "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "56fa97d520dd61ed6e4c6081ebcb31ce3cd200cdd6fa8037695bcf7e5322c444",
+      "hash": "75a05d76c56466c51a0a7cf4eea7d77fde22679f3a3eb06ff328e07ef6804939"
+    },
+    {
+      "seq": 11942,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "RedLightDOWN/VIvidia",
+      "before": null,
+      "after": {
+        "id": "53fc8bf3cebf34bd790c",
+        "source": "GitHub commit",
+        "title": "feat: VIvidia 4.5.0 (async residency, 8GB VRAM guard, 62-setting 4-tab launcher & anti-flicker UI)",
+        "when": "2026-12-21T04:25:08Z",
+        "url": "https://github.com/RedLightDOWN/VIvidia/commit/246012b378ab63d9d33f31d4d9049848345ebf36",
+        "project": "RedLightDOWN/VIvidia",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "75a05d76c56466c51a0a7cf4eea7d77fde22679f3a3eb06ff328e07ef6804939",
+      "hash": "a61cda72c9f680e199ca77ad2eced1ffee8534f896bb2b7e4c0508e8dd78cd73"
+    },
+    {
+      "seq": 11943,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "RedLightDOWN/VIvidia",
+      "before": null,
+      "after": {
+        "id": "4add8af974ce52c9626f",
+        "source": "GitHub commit",
+        "title": "feat: VIvidia 4.0.0 (port Gimzzy v5 default-on GPU/HLE/memory optimizations & title stability guards)",
+        "when": "2026-12-21T01:34:28Z",
+        "url": "https://github.com/RedLightDOWN/VIvidia/commit/f3841ff1bdc714fde350ed9560a44a48c4999121",
+        "project": "RedLightDOWN/VIvidia",
+        "category": "稳定性",
+        "note": "",
+        "analysis": "涉及运行稳定性；需要核对持续时长及是否发生崩溃。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "a61cda72c9f680e199ca77ad2eced1ffee8534f896bb2b7e4c0508e8dd78cd73",
+      "hash": "9f2f3b67f69285eafaf959ce1bacdcee9cf4650b25a02542a480857c6a31df48"
+    },
+    {
+      "seq": 11944,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "JamesCicada/Cal",
+      "before": null,
+      "after": {
+        "id": "7473b10c3f634d4dc08e",
+        "source": "GitHub commit",
+        "title": "fix(launcher-rs): use supersampled RGBA Play/Stop icons and drop tiny-skia shadow artifacts",
+        "when": "2026-12-22T13:50:34Z",
+        "url": "https://github.com/JamesCicada/Cal/commit/dec597ad46de7c1c6a1d07c27559d5e24280768b",
+        "project": "JamesCicada/Cal",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "9f2f3b67f69285eafaf959ce1bacdcee9cf4650b25a02542a480857c6a31df48",
+      "hash": "b5e1f96c0760cf3776e611923c52f5b7b065d0e7edcd066ee7b120f3e9955f46"
+    },
+    {
+      "seq": 11945,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "JamesCicada/Cal",
+      "before": null,
+      "after": {
+        "id": "a2f2a22f818fd2a930a4",
+        "source": "GitHub commit",
+        "title": "style(launcher-rs): add canvas vector Play/Stop icons, gradient Play button, and UI polish",
+        "when": "2026-12-22T13:20:34Z",
+        "url": "https://github.com/JamesCicada/Cal/commit/ccab8aa2d7f2e4e9aac737fdfdb34480c1144374",
+        "project": "JamesCicada/Cal",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "b5e1f96c0760cf3776e611923c52f5b7b065d0e7edcd066ee7b120f3e9955f46",
+      "hash": "25219425fbd239058d3116f1ef10f02815e5bcd6c87cc69ee2fa8599d6669a9b"
+    },
+    {
+      "seq": 11946,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "JamesCicada/Cal",
+      "before": null,
+      "after": {
+        "id": "47933e4a7845c2b560ae",
+        "source": "GitHub commit",
+        "title": "fix(launcher-rs): pass run --execute and prepare-shaders subcommands to cal.exe",
+        "when": "2026-12-22T13:11:51Z",
+        "url": "https://github.com/JamesCicada/Cal/commit/0ec0963fbe621201e10380928fdc63e801eddd9e",
+        "project": "JamesCicada/Cal",
+        "category": "图形",
+        "note": "",
+        "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "25219425fbd239058d3116f1ef10f02815e5bcd6c87cc69ee2fa8599d6669a9b",
+      "hash": "41cd334cfff04423d6453af9f8364712f705e64fefbccb3038db2c21702706f4"
+    },
+    {
+      "seq": 11947,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "JamesCicada/Cal",
+      "before": null,
+      "after": {
+        "id": "3e478762ca99dc1fc02d",
+        "source": "GitHub commit",
+        "title": "feat(launcher-rs): add pure-Rust iced (tiny-skia) Cal launcher (~15 MB RAM, 0 MB VRAM)",
+        "when": "2026-12-22T13:04:36Z",
+        "url": "https://github.com/JamesCicada/Cal/commit/a1e3b86e34aca3169b17ed0d4556ccbaf2c704e1",
+        "project": "JamesCicada/Cal",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "41cd334cfff04423d6453af9f8364712f705e64fefbccb3038db2c21702706f4",
+      "hash": "344ff021f19cc671d13c49f590c27a7cf0f2f408033bbc2b745ea20fa7ad9a94"
+    },
+    {
+      "seq": 11948,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "JamesCicada/Cal",
+      "before": null,
+      "after": {
+        "id": "01e6a363ec3325de8c29",
+        "source": "GitHub commit",
+        "title": "ci: handle runner DXC shader hashes in CI checks and Release",
+        "when": "2026-12-22T12:53:39Z",
+        "url": "https://github.com/JamesCicada/Cal/commit/aec83ee30100e26394efa7166d9d4cbf891be2fd",
+        "project": "JamesCicada/Cal",
+        "category": "图形",
+        "note": "",
+        "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "344ff021f19cc671d13c49f590c27a7cf0f2f408033bbc2b745ea20fa7ad9a94",
+      "hash": "2141ecf149449a81ea58b27456529ff55091bfd7ea4bbe47fbe419e9b449e6f2"
+    },
+    {
+      "seq": 11949,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "JamesCicada/Cal",
+      "before": null,
+      "after": {
+        "id": "8168d60c254c041aa136",
+        "source": "GitHub commit",
+        "title": "ci: set TEMP/TMP to runner.temp in Windows checks",
+        "when": "2026-12-22T12:37:53Z",
+        "url": "https://github.com/JamesCicada/Cal/commit/4c22e2fd5f551aacf3f9f0345ff067bd9409f043",
+        "project": "JamesCicada/Cal",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "2141ecf149449a81ea58b27456529ff55091bfd7ea4bbe47fbe419e9b449e6f2",
+      "hash": "f68ca80628d0c5370eb4915ddff60f546c92d77f7263830f9ae7a0da50a59678"
+    },
+    {
+      "seq": 11950,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "JamesCicada/Cal",
+      "before": null,
+      "after": {
+        "id": "18aab33b86e395e6130e",
+        "source": "GitHub commit",
+        "title": "ci: fix GitHub Actions checks, headless GPU tests, Cal packaging tests, and LF shader pack hash",
+        "when": "2026-12-22T12:26:41Z",
+        "url": "https://github.com/JamesCicada/Cal/commit/11ec8ce0e4085bbf71456c16cb23e7863d9562bd",
+        "project": "JamesCicada/Cal",
+        "category": "图形",
+        "note": "",
+        "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "f68ca80628d0c5370eb4915ddff60f546c92d77f7263830f9ae7a0da50a59678",
+      "hash": "b86cfc3443ce4e6c5b68e6af2ad18614fd8354353180c712528268a479870480"
+    },
+    {
+      "seq": 11951,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "JamesCicada/Cal",
+      "before": null,
+      "after": {
+        "id": "ceaa1b197ddfb4ecdeb5",
+        "source": "GitHub commit",
+        "title": "docs: add 0.9.1 section to CHANGELOG.md",
+        "when": "2026-12-22T11:00:40Z",
+        "url": "https://github.com/JamesCicada/Cal/commit/a3d436c101367b4255beb668ec38b1f41ca56db5",
+        "project": "JamesCicada/Cal",
+        "category": "稳定性",
+        "note": "",
+        "analysis": "涉及运行稳定性；需要核对持续时长及是否发生崩溃。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "b86cfc3443ce4e6c5b68e6af2ad18614fd8354353180c712528268a479870480",
+      "hash": "6ef8f5c6e5cbd2fc5afc22cfc6bb966a95b1bf77958e04d0acf3b66afd9b3e68"
+    },
+    {
+      "seq": 11952,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "JamesCicada/Cal",
+      "before": null,
+      "after": {
+        "id": "c8fb691897d14d28ffd8",
+        "source": "GitHub commit",
+        "title": "larp-gpu: enable copy-slab budget/bins by default, port #4266 pricing and #4269 budget fit",
+        "when": "2026-12-22T11:00:00Z",
+        "url": "https://github.com/JamesCicada/Cal/commit/e37ed6e772b3680b8664a6193066565ac31f6470",
+        "project": "JamesCicada/Cal",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "6ef8f5c6e5cbd2fc5afc22cfc6bb966a95b1bf77958e04d0acf3b66afd9b3e68",
+      "hash": "bb744cae7b052f2716a7706add6b5cc33bb481f11ff6e31d62fa695d1eb8b24a"
+    },
+    {
+      "seq": 11953,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "JamesCicada/Cal",
+      "before": null,
+      "after": {
+        "id": "3bebfcb8dfe76880e071",
+        "source": "GitHub commit",
+        "title": "chore(release): bump version to 0.9.1",
+        "when": "2026-12-22T04:07:14Z",
+        "url": "https://github.com/JamesCicada/Cal/commit/e8ac8e4e9cbb05f1b10bde5da4f8332f1e56987a",
+        "project": "JamesCicada/Cal",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "bb744cae7b052f2716a7706add6b5cc33bb481f11ff6e31d62fa695d1eb8b24a",
+      "hash": "0615e26482e5670d92d3249c3c4dbdbf09c86a8dc20941dbca55fdf80ba65a47"
+    },
+    {
+      "seq": 11954,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "JamesCicada/Cal",
+      "before": null,
+      "after": {
+        "id": "b03bb9ef3d87433ebccc",
+        "source": "GitHub commit",
+        "title": "feat(mods): add prebuilt cal_exit.asi VISE pause-menu Exit Game plugin",
+        "when": "2026-12-22T03:58:18Z",
+        "url": "https://github.com/JamesCicada/Cal/commit/7dc6fc24dba1b875be40e2f7996c97a0d9c2daae",
+        "project": "JamesCicada/Cal",
+        "category": "启动",
+        "note": "",
+        "analysis": "涉及启动或界面；不能证明进入可操控世界。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "0615e26482e5670d92d3249c3c4dbdbf09c86a8dc20941dbca55fdf80ba65a47",
+      "hash": "6afae769bf5023cbfb1f47929ba2e54d689becc617a89a3e700b826af557c219"
+    },
+    {
+      "seq": 11955,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "JamesCicada/Cal",
+      "before": null,
+      "after": {
+        "id": "01112d89bc1aa573f074",
+        "source": "GitHub commit",
+        "title": "feat(brand): rename executables to cal.exe and cal-launcher.exe and fix dusk theme validation",
+        "when": "2026-12-21T21:36:12Z",
+        "url": "https://github.com/JamesCicada/Cal/commit/ea17158b8357a7c76a7dcace14fd84cd91b826ae",
+        "project": "JamesCicada/Cal",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "6afae769bf5023cbfb1f47929ba2e54d689becc617a89a3e700b826af557c219",
+      "hash": "8bbebaaa25846714c4045f83d9edaa621037cf27f9b3337faf4e538d80fb1482"
+    },
+    {
+      "seq": 11956,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "JamesCicada/Cal",
+      "before": null,
+      "after": {
+        "id": "f167f87c012e8fe7d72b",
+        "source": "GitHub commit",
+        "title": "perf(gpu,mem): port draw fast path (#2864), burst buffer trim (#2800), and WDDM residency tiers (#4614)",
+        "when": "2026-12-21T20:05:59Z",
+        "url": "https://github.com/JamesCicada/Cal/commit/d235cdf924cc175eb2c3e38aa0c4793640434ed3",
+        "project": "JamesCicada/Cal",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "8bbebaaa25846714c4045f83d9edaa621037cf27f9b3337faf4e538d80fb1482",
+      "hash": "24c9f520a4988854c052f343a6e5691c413f2f5be3b67faed655a75a53f28f16"
+    },
+    {
+      "seq": 11957,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "JamesCicada/Cal",
+      "before": null,
+      "after": {
+        "id": "b89d1f932729395389f7",
+        "source": "GitHub commit",
+        "title": "chore(release): pin 0.9.0 shader hash and build setup.exe in CI",
+        "when": "2026-12-21T17:50:03Z",
+        "url": "https://github.com/JamesCicada/Cal/commit/da13052cd0eb2b4493c659a46df9a0777d4cb255",
+        "project": "JamesCicada/Cal",
+        "category": "图形",
+        "note": "",
+        "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "24c9f520a4988854c052f343a6e5691c413f2f5be3b67faed655a75a53f28f16",
+      "hash": "5b5d139fde90ec3f27c665b77dcb65281ad61fb1818ba622cc231416883b3f8b"
+    },
+    {
+      "seq": 11958,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "JamesCicada/Cal",
+      "before": null,
+      "after": {
+        "id": "26c7bfe2779ccfa577ce",
+        "source": "GitHub commit",
+        "title": "chore: merge VODKA v0.9.0-rc.4 into Cal 0.9.0",
+        "when": "2026-12-21T17:39:38Z",
+        "url": "https://github.com/JamesCicada/Cal/commit/39a00fc46ef421d5ce83216ac41774e1dd7c9a9f",
+        "project": "JamesCicada/Cal",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "5b5d139fde90ec3f27c665b77dcb65281ad61fb1818ba622cc231416883b3f8b",
+      "hash": "8c26e7a062dbebd239eb4ec68814961881200ba197e6e19b668dec6af37da642"
+    },
+    {
+      "seq": 11959,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "JamesCicada/Cal",
+      "before": null,
+      "after": {
+        "id": "d77607d5ce4f1b58344a",
+        "source": "GitHub commit",
+        "title": "docs(pages): remove ps5-archive note",
+        "when": "2026-12-21T17:24:02Z",
+        "url": "https://github.com/JamesCicada/Cal/commit/75fc237fdc5600e32d52bf47b73b1ad9467f98ef",
+        "project": "JamesCicada/Cal",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "8c26e7a062dbebd239eb4ec68814961881200ba197e6e19b668dec6af37da642",
+      "hash": "ed6571774e418d8c7b40bf289236f9ff6cfd67456ba9a0daaa02eeaaf379d4ac"
+    },
+    {
+      "seq": 11960,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "JamesCicada/Cal",
+      "before": null,
+      "after": {
+        "id": "37f64c8018e5b48d9cf7",
+        "source": "GitHub commit",
+        "title": "chore(release): bump version to 0.8.5",
+        "when": "2026-12-21T17:22:58Z",
+        "url": "https://github.com/JamesCicada/Cal/commit/688e8180d939ba38b680b9c0fc46d95facef57e5",
+        "project": "JamesCicada/Cal",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "ed6571774e418d8c7b40bf289236f9ff6cfd67456ba9a0daaa02eeaaf379d4ac",
+      "hash": "05c32f49a4dcc09e9c0972cbc23c79b027b268f002c38e3101e7f10debae7db1"
+    },
+    {
+      "seq": 11961,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "JamesCicada/Cal",
+      "before": null,
+      "after": {
+        "id": "328e9b1e8d7a970cd391",
+        "source": "GitHub commit",
+        "title": "feat(overlay): replace VODKA V mark with Cal C mark",
+        "when": "2026-12-21T17:17:37Z",
+        "url": "https://github.com/JamesCicada/Cal/commit/577f8bff141ebfe9dca3dd79f8fca1e1f1fdb092",
+        "project": "JamesCicada/Cal",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "05c32f49a4dcc09e9c0972cbc23c79b027b268f002c38e3101e7f10debae7db1",
+      "hash": "7c205beac9379e06e58bdb9f2c0774f3c94a2072d48db0faedcc8b0624b648dc"
+    },
+    {
+      "seq": 11962,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "JamesCicada/Cal",
+      "before": null,
+      "after": {
+        "id": "d67e45cb9e9fb528934d",
+        "source": "GitHub commit",
+        "title": "chore(launcher): replace app icon with Cal neon flamingo icon",
+        "when": "2026-12-21T15:57:45Z",
+        "url": "https://github.com/JamesCicada/Cal/commit/3ddb282276b6efc586298ed103c110b0b2f92ae1",
+        "project": "JamesCicada/Cal",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "7c205beac9379e06e58bdb9f2c0774f3c94a2072d48db0faedcc8b0624b648dc",
+      "hash": "bee5d3dd0dc24d05b0b312538c645384fea4af4f3e8a1680d5654aba3c160793"
+    },
+    {
+      "seq": 11963,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "JamesCicada/Cal",
+      "before": null,
+      "after": {
+        "id": "0d19c79d6742184f6e4b",
+        "source": "GitHub commit",
+        "title": "feat(overlay,mem,pages): rebrand overlays to CAL, add F10 Exit Game, port mip trim (#3427), and update Pages",
+        "when": "2026-12-21T15:48:30Z",
+        "url": "https://github.com/JamesCicada/Cal/commit/49012284aba73af56f4db151895bc020a1ebf74a",
+        "project": "JamesCicada/Cal",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "bee5d3dd0dc24d05b0b312538c645384fea4af4f3e8a1680d5654aba3c160793",
+      "hash": "b31ee96b9f6229696710bfeea730275018fb5f26330422f97f02e77f43d8fe86"
+    },
+    {
+      "seq": 11964,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "JamesCicada/Cal",
+      "before": null,
+      "after": {
+        "id": "8f74d4804d2f1a90e722",
+        "source": "GitHub commit",
+        "title": "chore(release): bump version to 0.9.0-rc.4 and update changelog",
+        "when": "2026-12-21T09:20:57Z",
+        "url": "https://github.com/JamesCicada/Cal/commit/2c103816123d2fb1e4d79acba11674e3e5d9d4dc",
+        "project": "JamesCicada/Cal",
+        "category": "稳定性",
+        "note": "",
+        "analysis": "涉及运行稳定性；需要核对持续时长及是否发生崩溃。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "b31ee96b9f6229696710bfeea730275018fb5f26330422f97f02e77f43d8fe86",
+      "hash": "99ff55bfa38a234e2f10ba131c5f032beb570891abd054671075f29b9fc6b8d8"
+    },
+    {
+      "seq": 11965,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "JamesCicada/Cal",
+      "before": null,
+      "after": {
+        "id": "df75e607e0294055f28e",
+        "source": "GitHub commit",
+        "title": "fix(gpu): scope RDNA 2 RT post-build staging and zero staging prefix (#4979)",
+        "when": "2026-12-21T09:20:19Z",
+        "url": "https://github.com/JamesCicada/Cal/commit/d3f3e83000ab20658693ff0cbfff06ff261fe794",
+        "project": "JamesCicada/Cal",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "99ff55bfa38a234e2f10ba131c5f032beb570891abd054671075f29b9fc6b8d8",
+      "hash": "e9bb3bf8bd7d1c24502a3c031aaa2749c30d155ffed8ae4dfe915a30d6153869"
+    },
+    {
+      "seq": 11966,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "JamesCicada/Cal",
+      "before": null,
+      "after": {
+        "id": "0b6d0b2a6c72e29ab4fb",
+        "source": "GitHub commit",
+        "title": "test: fix CRLF source checks and rain disabled-tracing test race (#4966, credit @fromthemoonx)",
+        "when": "2026-12-21T09:15:04Z",
+        "url": "https://github.com/JamesCicada/Cal/commit/50a58278814dffd7609b1ba5c43c0ccd0bf58fe9",
+        "project": "JamesCicada/Cal",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "e9bb3bf8bd7d1c24502a3c031aaa2749c30d155ffed8ae4dfe915a30d6153869",
+      "hash": "2e155976b52fce92e7338226eadd539a95b60ece396ab47c6f1769c22cd3e57a"
+    },
+    {
+      "seq": 11967,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "JamesCicada/Cal",
+      "before": null,
+      "after": {
+        "id": "0d662ed79fe23310d9c3",
+        "source": "GitHub commit",
+        "title": "fix(gpu): warm indirect clamp pipeline in bounded startup hold for multi-file NVIDIA caches (#4984, credit @fromthemoonx)",
+        "when": "2026-12-21T09:03:49Z",
+        "url": "https://github.com/JamesCicada/Cal/commit/0a38d9b1b29a93aa2feb72d68e0597f45b7bcc54",
+        "project": "JamesCicada/Cal",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "2e155976b52fce92e7338226eadd539a95b60ece396ab47c6f1769c22cd3e57a",
+      "hash": "c56eda887f998c76ffdb7b65855e1896f5fb0567dd06ce8784fecb5d357e3990"
+    },
+    {
+      "seq": 11968,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "JamesCicada/Cal",
+      "before": null,
+      "after": {
+        "id": "4308571cd9166fe3bc38",
+        "source": "GitHub commit",
+        "title": "fix(launcher): refit maximized window on work-area and display changes (#4972, credit @luciforge-sh #4980)",
+        "when": "2026-12-21T08:59:03Z",
+        "url": "https://github.com/JamesCicada/Cal/commit/92e401b84f70b02e06f2b0d8d0e574f24fe6baa6",
+        "project": "JamesCicada/Cal",
+        "category": "稳定性",
+        "note": "",
+        "analysis": "涉及运行稳定性；需要核对持续时长及是否发生崩溃。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "c56eda887f998c76ffdb7b65855e1896f5fb0567dd06ce8784fecb5d357e3990",
+      "hash": "76392b10370db9aec6a1c3085d79a4036aeaadd1af872d8e80fd9846daf64e1f"
+    },
+    {
+      "seq": 11969,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "JamesCicada/Cal",
+      "before": null,
+      "after": {
+        "id": "316e07d824332cfcc228",
+        "source": "GitHub commit",
+        "title": "fix(launcher): clamp maximized captionless window to monitor work area (#4972)",
+        "when": "2026-12-21T08:30:42Z",
+        "url": "https://github.com/JamesCicada/Cal/commit/c5da06e4322b5b2cb1a7205112910fc12f75bde3",
+        "project": "JamesCicada/Cal",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "76392b10370db9aec6a1c3085d79a4036aeaadd1af872d8e80fd9846daf64e1f",
+      "hash": "4c7bf1bb8a662fcf6dea741b04f36d6f6f42efcc4d77c541fcd9dc60f404552d"
+    },
+    {
+      "seq": 11970,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "JamesCicada/Cal",
+      "before": null,
+      "after": {
+        "id": "60fa68ab8c2d4a9392c1",
+        "source": "GitHub commit",
+        "title": "perf(gpu): add inline card-copy counters, O(1) prelude scaling test, and smoke baseline",
+        "when": "2026-12-21T08:09:18Z",
+        "url": "https://github.com/JamesCicada/Cal/commit/1cc6e72cc97c54cbebf51132130739351e1904a8",
+        "project": "JamesCicada/Cal",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "4c7bf1bb8a662fcf6dea741b04f36d6f6f42efcc4d77c541fcd9dc60f404552d",
+      "hash": "96c62220850d88184639fa1f7d065a376b972480b6667d80badb65390012c2e1"
+    },
+    {
+      "seq": 11971,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "JamesCicada/Cal",
+      "before": null,
+      "after": {
+        "id": "dafda9dc6c087e28a64a",
+        "source": "GitHub commit",
+        "title": "chore(release): bump version to 0.9.0-rc.3 and update changelog",
+        "when": "2026-12-21T07:26:48Z",
+        "url": "https://github.com/JamesCicada/Cal/commit/b0c053da7b81931509e30a712cb88161e4160186",
+        "project": "JamesCicada/Cal",
+        "category": "稳定性",
+        "note": "",
+        "analysis": "涉及运行稳定性；需要核对持续时长及是否发生崩溃。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "96c62220850d88184639fa1f7d065a376b972480b6667d80badb65390012c2e1",
+      "hash": "bf161af010ce6de5f767fab15c72bc93fb2b6bbfab401c6ec45dfbfd49bbeb9e"
+    },
+    {
+      "seq": 11972,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "JamesCicada/Cal",
+      "before": null,
+      "after": {
+        "id": "3f504514ba174ce8b562",
+        "source": "GitHub commit",
+        "title": "fix(gpu): hoist fed frame-heap CBV snapshots into batched list preludes",
+        "when": "2026-12-21T05:42:19Z",
+        "url": "https://github.com/JamesCicada/Cal/commit/85f93228d0bec4bf53c4ffeeece52ae1da865bec",
+        "project": "JamesCicada/Cal",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "bf161af010ce6de5f767fab15c72bc93fb2b6bbfab401c6ec45dfbfd49bbeb9e",
+      "hash": "3065d2fcde8dad581657cd854e3659a949f68b0f0118a507a2d9bd4f2a3b823b"
+    },
+    {
+      "seq": 11973,
+      "at": "2026-12-22T15:47:17+00:00",
+      "kind": "event",
+      "project": "JamesCicada/Cal",
+      "before": null,
+      "after": {
+        "id": "3ba7b7e0b1a2381b6560",
+        "source": "GitHub commit",
+        "title": "fix(tests): lock GLOBALS across advisor banner tests and allow clippy args on snapshot encoder",
+        "when": "2026-12-21T03:25:39Z",
+        "url": "https://github.com/JamesCicada/Cal/commit/419b45aacea2a5136ac0cfe13ed7196538ca14f2",
+        "project": "JamesCicada/Cal",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-22T15:47:17+00:00"
+      },
+      "prev": "3065d2fcde8dad581657cd854e3659a949f68b0f0118a507a2d9bd4f2a3b823b",
+      "hash": "d2bef5d49afb68c577979819e3e95a555fc8cab11b2cf112f55fa545252b28a2"
     }
   ],
   "audit_policy": "6.0",
-  "repo_cursor": 92
+  "repo_cursor": 107
 }
