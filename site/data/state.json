@@ -1,6 +1,6 @@
 {
   "mode": "自动扫描结果（可能部分失败）",
-  "checked": "2026-12-25T14:28:33+00:00",
+  "checked": "2026-12-25T20:03:39+00:00",
   "projects": {
     "victoryfork": {
       "name": "victory-fork",
@@ -164,7 +164,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "github": {
         "pushed": "2026-11-28T13:25:51Z",
         "stars": 3392,
@@ -174,7 +174,7 @@
         "checked": "2026-12-01T02:35:26+00:00"
       },
       "github_error": "Repository metadata: HTTP Error 451: Unknown",
-      "github_error_at": "2026-12-24T07:03:31+00:00"
+      "github_error_at": "2026-12-25T20:03:39+00:00"
     },
     "anyxboxx": {
       "name": "AnyXboxX",
@@ -299,7 +299,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "github": {
         "pushed": "2026-12-01T02:01:36Z",
         "stars": 598,
@@ -309,7 +309,7 @@
         "checked": "2026-12-01T02:35:26+00:00"
       },
       "github_error": "Repository metadata: HTTP Error 451: Unknown",
-      "github_error_at": "2026-12-24T07:03:31+00:00"
+      "github_error_at": "2026-12-25T20:03:39+00:00"
     },
     "ztrx": {
       "name": "ztrx",
@@ -475,7 +475,7 @@
           }
         ]
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "github": {
         "pushed": "2026-11-25T01:12:15Z",
         "stars": 1465,
@@ -485,7 +485,7 @@
         "checked": "2026-11-25T14:34:22+00:00"
       },
       "github_error": "Repository metadata: HTTP Error 404: Not Found",
-      "github_error_at": "2026-12-24T07:03:31+00:00"
+      "github_error_at": "2026-12-25T20:03:39+00:00"
     },
     "vitoriabr": {
       "name": "VItoriaBr",
@@ -703,7 +703,7 @@
           }
         ]
       },
-      "last_seen": "2026-12-25T14:28:33+00:00"
+      "last_seen": "2026-12-25T20:03:39+00:00"
     },
     "suri": {
       "name": "suri",
@@ -867,7 +867,7 @@
           }
         ]
       },
-      "last_seen": "2026-12-25T14:28:33+00:00"
+      "last_seen": "2026-12-25T20:03:39+00:00"
     },
     "cgbj": {
       "name": "CGBJ",
@@ -1031,7 +1031,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00"
+      "last_seen": "2026-12-25T20:03:39+00:00"
     },
     "victory": {
       "name": "VIctory",
@@ -1194,7 +1194,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "github": {
         "pushed": "2026-11-25T23:27:48Z",
         "stars": 14621,
@@ -1204,7 +1204,7 @@
         "checked": "2026-12-01T02:35:26+00:00"
       },
       "github_error": "Repository metadata: HTTP Error 451: Unknown",
-      "github_error_at": "2026-12-24T07:03:31+00:00"
+      "github_error_at": "2026-12-25T20:03:39+00:00"
     },
     "scarlight": {
       "name": "Scarlight",
@@ -1304,14 +1304,14 @@
           }
         ]
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "github": {
         "pushed": "2026-12-19T12:54:54Z",
         "stars": 32,
         "archived": false,
         "fork": false,
         "repo": "pablogonz12/ScarLight",
-        "checked": "2026-12-24T07:03:31+00:00"
+        "checked": "2026-12-25T20:03:39+00:00"
       }
     },
     "fivestarrecomp": {
@@ -1467,7 +1467,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "github": {
         "pushed": "2026-12-01T01:27:40Z",
         "stars": 233,
@@ -1635,7 +1635,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "github": {
         "pushed": "2026-12-01T02:30:09Z",
         "stars": 8934,
@@ -1770,7 +1770,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "github": {
         "pushed": "2026-11-25T09:45:19Z",
         "stars": 105,
@@ -1935,7 +1935,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "github": {
         "pushed": "2026-11-29T15:28:54Z",
         "stars": 63,
@@ -2102,7 +2102,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "github": {
         "pushed": "2026-12-01T01:25:37Z",
         "stars": 2083,
@@ -2237,7 +2237,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "github": {
         "pushed": "2026-11-26T16:17:31Z",
         "stars": 107,
@@ -2404,7 +2404,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "github": {
         "pushed": "2026-12-01T02:12:13Z",
         "stars": 416,
@@ -2571,7 +2571,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "github": {
         "pushed": "2026-11-24T01:09:59Z",
         "stars": 47,
@@ -2679,7 +2679,7 @@
           }
         ]
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "github": {
         "pushed": "2026-11-26T00:43:02Z",
         "stars": 13,
@@ -2842,7 +2842,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "github_error": "Repository metadata: HTTP Error 404: Not Found",
       "github_error_at": "2026-12-24T14:48:09+00:00"
     },
@@ -2944,7 +2944,7 @@
           }
         ]
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "github_error": "HTTP Error 404: Not Found",
       "github_error_at": "2026-12-24T14:48:09+00:00"
     },
@@ -3103,7 +3103,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "github": {
         "pushed": "2026-11-28T17:49:11Z",
         "stars": 20,
@@ -3233,7 +3233,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "github": {
         "pushed": "2026-11-25T13:47:56Z",
         "stars": 1805,
@@ -3270,7 +3270,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "race": {
         "stage": 6,
         "reference_rank": 11,
@@ -3441,7 +3441,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -3508,7 +3508,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -3638,7 +3638,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -3774,7 +3774,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -3841,7 +3841,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -3908,7 +3908,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -3975,7 +3975,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -4036,7 +4036,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -4105,7 +4105,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -4172,7 +4172,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -4241,7 +4241,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -4312,7 +4312,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "port",
         "stage": 1,
@@ -4422,7 +4422,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -4491,7 +4491,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -4564,7 +4564,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "race": {
         "stage": 6,
         "reference_rank": 16,
@@ -4701,7 +4701,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "race": {
         "stage": 5,
         "reference_rank": 48,
@@ -4860,7 +4860,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -4969,7 +4969,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -5078,7 +5078,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -5183,7 +5183,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -5292,7 +5292,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -5399,7 +5399,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -5506,7 +5506,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "race",
         "stage": 5,
@@ -5613,7 +5613,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "race",
         "stage": 5,
@@ -5720,7 +5720,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "github": {
         "pushed": "2026-11-30T03:06:17Z",
         "stars": 4,
@@ -5885,7 +5885,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "race": {
         "stage": 6,
         "reference_rank": 36,
@@ -6057,7 +6057,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "race": {
         "stage": 6,
         "reference_rank": 34,
@@ -6214,7 +6214,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -6321,7 +6321,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -6428,7 +6428,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -6535,7 +6535,7 @@
         "listing": "not_listed_in_latest_successful_scan",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -6675,7 +6675,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -6782,7 +6782,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -6889,7 +6889,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -7060,7 +7060,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -7218,7 +7218,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "github": {
         "pushed": "2026-11-29T12:04:43Z",
         "stars": 460,
@@ -7335,7 +7335,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "race": {
         "stage": 6,
         "reference_rank": 7,
@@ -7473,7 +7473,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -7578,7 +7578,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -7685,7 +7685,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "github": {
         "pushed": "2026-11-29T22:54:50Z",
         "stars": 10190,
@@ -7859,7 +7859,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "github": {
         "pushed": "2026-11-30T11:57:20Z",
         "stars": 14,
@@ -7966,7 +7966,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -8102,7 +8102,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -8209,7 +8209,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -8318,7 +8318,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -8423,7 +8423,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -8530,7 +8530,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -8637,7 +8637,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "github": {
         "pushed": "2026-11-29T04:15:18Z",
         "stars": 6,
@@ -8746,7 +8746,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "github": {
         "pushed": "2026-11-28T12:08:50Z",
         "stars": 7,
@@ -8852,7 +8852,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -8948,7 +8948,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -9048,7 +9048,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "github": {
         "pushed": "2026-12-17T22:06:55Z",
         "stars": 37,
@@ -9164,7 +9164,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "github": {
         "pushed": "2026-12-02T07:05:14Z",
         "stars": 7,
@@ -9231,7 +9231,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "github": {
         "pushed": "2026-11-28T12:07:38Z",
         "stars": 3,
@@ -9298,7 +9298,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "github": {
         "pushed": "2026-12-11T16:34:44Z",
         "stars": 393,
@@ -9367,7 +9367,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -9434,7 +9434,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -9501,7 +9501,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -9568,7 +9568,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -9635,7 +9635,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -9702,7 +9702,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -9818,7 +9818,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -9932,7 +9932,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -9999,7 +9999,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10068,7 +10068,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10135,7 +10135,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10202,7 +10202,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10269,7 +10269,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -10383,7 +10383,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -10495,7 +10495,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10562,7 +10562,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10629,7 +10629,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10696,7 +10696,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -10780,7 +10780,7 @@
         "archived": false,
         "fork": false,
         "repo": "VictoryX-dev/Revive",
-        "checked": "2026-12-24T00:53:50+00:00"
+        "checked": "2026-12-25T20:03:39+00:00"
       }
     },
     "minivis3victoryf": {
@@ -10808,7 +10808,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10847,7 +10847,7 @@
         "archived": false,
         "fork": false,
         "repo": "NexusSAI/S3-VIctoryF",
-        "checked": "2026-12-24T00:53:50+00:00"
+        "checked": "2026-12-25T20:03:39+00:00"
       }
     },
     "blackwall": {
@@ -10875,7 +10875,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10909,12 +10909,12 @@
         "alternatives": []
       },
       "github": {
-        "pushed": "2026-12-23T18:01:45Z",
+        "pushed": "2026-12-24T10:26:10Z",
         "stars": 3,
         "archived": false,
         "fork": false,
         "repo": "Blackwall-xs/blackwall-core",
-        "checked": "2026-12-24T00:53:50+00:00"
+        "checked": "2026-12-25T20:03:39+00:00"
       }
     },
     "strata": {
@@ -10942,7 +10942,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10976,12 +10976,12 @@
         "alternatives": []
       },
       "github": {
-        "pushed": "2026-12-20T06:46:43Z",
+        "pushed": "2026-12-25T01:14:24Z",
         "stars": 47,
         "archived": false,
         "fork": false,
         "repo": "HyperExtendedReality/strata",
-        "checked": "2026-12-24T00:53:50+00:00"
+        "checked": "2026-12-25T20:03:39+00:00"
       }
     },
     "vividia": {
@@ -11009,7 +11009,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -11048,7 +11048,7 @@
         "archived": false,
         "fork": false,
         "repo": "RedLightDOWN/VIvidia",
-        "checked": "2026-12-24T00:53:50+00:00"
+        "checked": "2026-12-25T20:03:39+00:00"
       }
     },
     "gtaviastralastral": {
@@ -11076,7 +11076,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "port",
         "stage": 5,
@@ -11156,7 +11156,7 @@
         "archived": false,
         "fork": false,
         "repo": "Archivist-Atlas/gta-vi-astral",
-        "checked": "2026-12-24T00:53:50+00:00"
+        "checked": "2026-12-25T20:03:39+00:00"
       }
     },
     "boxpcxs": {
@@ -11184,7 +11184,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -11223,7 +11223,7 @@
         "archived": false,
         "fork": false,
         "repo": "Tiny-Lane/boxpcxs",
-        "checked": "2026-12-24T00:53:50+00:00"
+        "checked": "2026-12-25T20:03:39+00:00"
       }
     },
     "ravana": {
@@ -11251,7 +11251,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -11337,7 +11337,7 @@
         "archived": false,
         "fork": false,
         "repo": "iamsandakelum/ravana",
-        "checked": "2026-12-24T00:53:50+00:00"
+        "checked": "2026-12-25T20:03:39+00:00"
       }
     },
     "scarlettlayer-19237bbe1e": {
@@ -11367,7 +11367,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -11402,11 +11402,11 @@
       },
       "github": {
         "pushed": "2026-11-24T00:30:36Z",
-        "stars": 48,
+        "stars": 47,
         "archived": false,
         "fork": false,
         "repo": "vampiiblood/scarlett-layer",
-        "checked": "2026-12-24T00:53:50+00:00"
+        "checked": "2026-12-25T20:03:39+00:00"
       }
     },
     "gtavirecomp-a15c181714": {
@@ -11434,7 +11434,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -11469,11 +11469,11 @@
       },
       "github": {
         "pushed": "2026-12-23T14:47:43Z",
-        "stars": 106,
+        "stars": 104,
         "archived": true,
         "fork": false,
         "repo": "JamesCicada/Cal",
-        "checked": "2026-12-24T07:03:31+00:00"
+        "checked": "2026-12-25T20:03:39+00:00"
       }
     }
   },
@@ -11491,6 +11491,18 @@
       "first_seen": "2026-12-25T14:28:33+00:00"
     },
     {
+      "id": "1d2010215ccbeebd1def",
+      "source": "GitHub commit",
+      "title": "gpu, shader, hle: render the title world, fix memory corruption, cut CPU cost",
+      "when": "2026-12-25T01:13:47Z",
+      "url": "https://github.com/HyperExtendedReality/strata/commit/0247fa754032c1d7ed24d453859bfdbab6fe7e36",
+      "project": "HyperExtendedReality/strata",
+      "category": "图形",
+      "note": "",
+      "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+      "first_seen": "2026-12-25T20:03:39+00:00"
+    },
+    {
       "id": "ed2d0cb10468596fdb95",
       "source": "GitHub commit",
       "title": "Sync: engine db24075, trainer 69ddb9d, hardware stats",
@@ -11501,6 +11513,438 @@
       "note": "",
       "analysis": "发现公开更新；尚未据此提高技术阶段。",
       "first_seen": "2026-12-24T14:48:09+00:00"
+    },
+    {
+      "id": "02e31bba521b7873b539",
+      "source": "GitHub PR",
+      "title": "d3d12_xs: guard root-signature serializer driver calls with the PSO SEH guard",
+      "when": "2026-12-24T10:26:11Z",
+      "url": "https://github.com/Blackwall-xs/blackwall-core/pull/1190",
+      "project": "Blackwall-xs/blackwall-core",
+      "category": "开发动态",
+      "note": "PR merged · 提案或合并记录，不等于实测突破",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-25T20:03:39+00:00"
+    },
+    {
+      "id": "734c147d6cea4ba73696",
+      "source": "GitHub commit",
+      "title": "d3d12_xs: guard root-signature serializer driver calls with the PSO SEH guard (#1190)",
+      "when": "2026-12-24T10:26:08Z",
+      "url": "https://github.com/Blackwall-xs/blackwall-core/commit/d230d19a1dbebe40cc215d63eec6475646743a4e",
+      "project": "Blackwall-xs/blackwall-core",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-25T20:03:39+00:00"
+    },
+    {
+      "id": "88ca87027fbdfd0a856f",
+      "source": "GitHub PR",
+      "title": "shader: lower helper-lane loop exit tests over a wave reduction",
+      "when": "2026-12-24T08:52:30Z",
+      "url": "https://github.com/Blackwall-xs/blackwall-core/pull/1187",
+      "project": "Blackwall-xs/blackwall-core",
+      "category": "图形",
+      "note": "PR merged · 提案或合并记录，不等于实测突破",
+      "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+      "first_seen": "2026-12-25T20:03:39+00:00"
+    },
+    {
+      "id": "2bcadb904576a5ffec42",
+      "source": "GitHub commit",
+      "title": "shader: lower helper-lane loop exit tests over a wave reduction (#1187)",
+      "when": "2026-12-24T08:52:27Z",
+      "url": "https://github.com/Blackwall-xs/blackwall-core/commit/29bac9bb6701d4be83f24b247d24ec64b11c5f7f",
+      "project": "Blackwall-xs/blackwall-core",
+      "category": "图形",
+      "note": "",
+      "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+      "first_seen": "2026-12-25T20:03:39+00:00"
+    },
+    {
+      "id": "16dc08b2f16f7fbacca5",
+      "source": "GitHub PR",
+      "title": "Conformance: add a record-baseline mode that regenerates the checked-in findings baseline",
+      "when": "2026-12-24T08:24:05Z",
+      "url": "https://github.com/Blackwall-xs/blackwall-core/pull/1183",
+      "project": "Blackwall-xs/blackwall-core",
+      "category": "开发动态",
+      "note": "PR merged · 提案或合并记录，不等于实测突破",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-25T20:03:39+00:00"
+    },
+    {
+      "id": "5e9c700a1dcb209a5e74",
+      "source": "GitHub commit",
+      "title": "Conformance: add a record-baseline mode that regenerates the checked-in findings baseline (#1161) (#1183)",
+      "when": "2026-12-24T08:24:03Z",
+      "url": "https://github.com/Blackwall-xs/blackwall-core/commit/f540ecea129f196d7f82d63dd328c1d3f5b4f4cb",
+      "project": "Blackwall-xs/blackwall-core",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-25T20:03:39+00:00"
+    },
+    {
+      "id": "8aef5a24c56865b07435",
+      "source": "GitHub PR",
+      "title": "io: route title writes through the Win32 file APIs into the per-user save root and journal them",
+      "when": "2026-12-24T08:08:53Z",
+      "url": "https://github.com/Blackwall-xs/blackwall-core/pull/1184",
+      "project": "Blackwall-xs/blackwall-core",
+      "category": "开发动态",
+      "note": "PR merged · 提案或合并记录，不等于实测突破",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-25T20:03:39+00:00"
+    },
+    {
+      "id": "f37390ca5dbec0b1409b",
+      "source": "GitHub commit",
+      "title": "io: route title writes through the Win32 file APIs into the per-user save root and journal them (#1184)",
+      "when": "2026-12-24T08:08:50Z",
+      "url": "https://github.com/Blackwall-xs/blackwall-core/commit/521983b26ee982885dbb5e7d7c68dddffa1e05aa",
+      "project": "Blackwall-xs/blackwall-core",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-25T20:03:39+00:00"
+    },
+    {
+      "id": "23ba9cdfeee446923bdb",
+      "source": "GitHub PR",
+      "title": "gpu: build host graphics PSOs at device creation from the recorded pipeline book",
+      "when": "2026-12-24T07:58:06Z",
+      "url": "https://github.com/Blackwall-xs/blackwall-core/pull/1188",
+      "project": "Blackwall-xs/blackwall-core",
+      "category": "开发动态",
+      "note": "PR merged · 提案或合并记录，不等于实测突破",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-25T20:03:39+00:00"
+    },
+    {
+      "id": "fa4a79690bef6eec310b",
+      "source": "GitHub commit",
+      "title": "gpu: build host graphics PSOs at device creation from the recorded pipeline book (Closes #1149) (#1188)",
+      "when": "2026-12-24T07:58:03Z",
+      "url": "https://github.com/Blackwall-xs/blackwall-core/commit/8266283f350dc354c58550c9ff2263b64f03e8ca",
+      "project": "Blackwall-xs/blackwall-core",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-25T20:03:39+00:00"
+    },
+    {
+      "id": "6b768b19434ea3cc3820",
+      "source": "GitHub PR",
+      "title": "CI: compare each Stage 4 bench report against a retained reference report with the diff tool",
+      "when": "2026-12-24T07:47:43Z",
+      "url": "https://github.com/Blackwall-xs/blackwall-core/pull/1181",
+      "project": "Blackwall-xs/blackwall-core",
+      "category": "开发动态",
+      "note": "PR merged · 提案或合并记录，不等于实测突破",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-25T20:03:39+00:00"
+    },
+    {
+      "id": "f165aedb911eb2a08ef4",
+      "source": "GitHub commit",
+      "title": "CI: compare each Stage 4 bench report against a retained reference report with the diff tool (#1181)",
+      "when": "2026-12-24T07:47:41Z",
+      "url": "https://github.com/Blackwall-xs/blackwall-core/commit/fe2c3fb703ae0cb933098eb8fd2e60754590512e",
+      "project": "Blackwall-xs/blackwall-core",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-25T20:03:39+00:00"
+    },
+    {
+      "id": "984f919e05384e4d6d80",
+      "source": "GitHub PR",
+      "title": "Bench: stamp adapter driver version, D3D12Core and Agility SDK version and build identity in the Stage 4 report",
+      "when": "2026-12-24T07:37:59Z",
+      "url": "https://github.com/Blackwall-xs/blackwall-core/pull/1185",
+      "project": "Blackwall-xs/blackwall-core",
+      "category": "开发动态",
+      "note": "PR merged · 提案或合并记录，不等于实测突破",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-25T20:03:39+00:00"
+    },
+    {
+      "id": "b64b1a1391a193375dff",
+      "source": "GitHub commit",
+      "title": "Bench: stamp host runtime identity and build identity in the Stage 4 report (Closes #1158) (#1185)",
+      "when": "2026-12-24T07:37:56Z",
+      "url": "https://github.com/Blackwall-xs/blackwall-core/commit/9fbab131ff28abf744ecc499e50decf6737507fc",
+      "project": "Blackwall-xs/blackwall-core",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-25T20:03:39+00:00"
+    },
+    {
+      "id": "12c59dfb2e3205362ecc",
+      "source": "GitHub PR",
+      "title": "gameinput: answer the offline-answerable device slots with the default switch unset",
+      "when": "2026-12-24T07:30:10Z",
+      "url": "https://github.com/Blackwall-xs/blackwall-core/pull/1182",
+      "project": "Blackwall-xs/blackwall-core",
+      "category": "玩法",
+      "note": "PR merged · 提案或合并记录，不等于实测突破",
+      "analysis": "涉及交互或任务；需要可重复的实机证据。",
+      "first_seen": "2026-12-25T20:03:39+00:00"
+    },
+    {
+      "id": "bc95b549b2ae26cc9cff",
+      "source": "GitHub commit",
+      "title": "gameinput: answer the offline-answerable device slots with the default switch unset (#1182)",
+      "when": "2026-12-24T07:30:07Z",
+      "url": "https://github.com/Blackwall-xs/blackwall-core/commit/af18b723f26f320cb422b6a41226a2a5a8aaf376",
+      "project": "Blackwall-xs/blackwall-core",
+      "category": "玩法",
+      "note": "",
+      "analysis": "涉及交互或任务；需要可重复的实机证据。",
+      "first_seen": "2026-12-25T20:03:39+00:00"
+    },
+    {
+      "id": "334a86cfe6fc758428c2",
+      "source": "GitHub PR",
+      "title": "boot: resolve the warm cache and pipeline book directory from the title profile and run directory by default",
+      "when": "2026-12-24T07:20:55Z",
+      "url": "https://github.com/Blackwall-xs/blackwall-core/pull/1186",
+      "project": "Blackwall-xs/blackwall-core",
+      "category": "启动",
+      "note": "PR merged · 提案或合并记录，不等于实测突破",
+      "analysis": "涉及启动或界面；不能证明进入可操控世界。",
+      "first_seen": "2026-12-25T20:03:39+00:00"
+    },
+    {
+      "id": "a49d898c2c908bb6ef53",
+      "source": "GitHub commit",
+      "title": "boot: resolve the warm cache and pipeline book directory from the title profile and run directory by default (#1186)",
+      "when": "2026-12-24T07:20:52Z",
+      "url": "https://github.com/Blackwall-xs/blackwall-core/commit/d878f26325a2046652a8c3c2b4af0324d38f56ba",
+      "project": "Blackwall-xs/blackwall-core",
+      "category": "启动",
+      "note": "",
+      "analysis": "涉及启动或界面；不能证明进入可操控世界。",
+      "first_seen": "2026-12-25T20:03:39+00:00"
+    },
+    {
+      "id": "421484b08fc1f181abe5",
+      "source": "GitHub PR",
+      "title": "Pipeline: add opt-in VS digest skip/dump diagnostic switches",
+      "when": "2026-12-24T06:17:25Z",
+      "url": "https://github.com/Blackwall-xs/blackwall-core/pull/1148",
+      "project": "Blackwall-xs/blackwall-core",
+      "category": "开发动态",
+      "note": "PR merged · 提案或合并记录，不等于实测突破",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-25T20:03:39+00:00"
+    },
+    {
+      "id": "ae5a6fc039fb374ea59b",
+      "source": "GitHub commit",
+      "title": "Pipeline: add opt-in VS digest skip and dump diagnostic switches (#1148)",
+      "when": "2026-12-24T06:17:22Z",
+      "url": "https://github.com/Blackwall-xs/blackwall-core/commit/ec46cd8644cc766c5d9d3dc9f4f5403768dabe58",
+      "project": "Blackwall-xs/blackwall-core",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-25T20:03:39+00:00"
+    },
+    {
+      "id": "855e3d985f0f8c636b8e",
+      "source": "GitHub PR",
+      "title": "d3d12_xs: latch device removal from pipeline-compile paths into removal record and boot report",
+      "when": "2026-12-24T05:33:10Z",
+      "url": "https://github.com/Blackwall-xs/blackwall-core/pull/1146",
+      "project": "Blackwall-xs/blackwall-core",
+      "category": "启动",
+      "note": "PR merged · 提案或合并记录，不等于实测突破",
+      "analysis": "涉及启动或界面；不能证明进入可操控世界。",
+      "first_seen": "2026-12-25T20:03:39+00:00"
+    },
+    {
+      "id": "67bb00e0d74dcbc875aa",
+      "source": "GitHub commit",
+      "title": "d3d12_xs: latch device removal from pipeline-compile paths into removal record and boot report (#1146)",
+      "when": "2026-12-24T05:33:07Z",
+      "url": "https://github.com/Blackwall-xs/blackwall-core/commit/5c97c002025e219c6b001debf5b5c9134b5a72b7",
+      "project": "Blackwall-xs/blackwall-core",
+      "category": "启动",
+      "note": "",
+      "analysis": "涉及启动或界面；不能证明进入可操控世界。",
+      "first_seen": "2026-12-25T20:03:39+00:00"
+    },
+    {
+      "id": "c8c8440771925d1146f9",
+      "source": "GitHub PR",
+      "title": "Bench: add a cross-build Stage 4 report diff tool for run-to-run regression tracking",
+      "when": "2026-12-24T05:12:49Z",
+      "url": "https://github.com/Blackwall-xs/blackwall-core/pull/1144",
+      "project": "Blackwall-xs/blackwall-core",
+      "category": "开发动态",
+      "note": "PR merged · 提案或合并记录，不等于实测突破",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-25T20:03:39+00:00"
+    },
+    {
+      "id": "355854772ef9cdd1d792",
+      "source": "GitHub commit",
+      "title": "Bench: add a cross-build Stage 4 report diff tool for run-to-run regression tracking (#1144)",
+      "when": "2026-12-24T05:12:46Z",
+      "url": "https://github.com/Blackwall-xs/blackwall-core/commit/1ec2e6db1209c8b75e14fb018da5666b1ad4f2bd",
+      "project": "Blackwall-xs/blackwall-core",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-25T20:03:39+00:00"
+    },
+    {
+      "id": "621c601d8f9ebba5176d",
+      "source": "GitHub PR",
+      "title": "Pipeline: persist the full pipeline state description and host identity in the pipeline book and build compute PSOs at device creation",
+      "when": "2026-12-24T04:58:27Z",
+      "url": "https://github.com/Blackwall-xs/blackwall-core/pull/1140",
+      "project": "Blackwall-xs/blackwall-core",
+      "category": "开发动态",
+      "note": "PR merged · 提案或合并记录，不等于实测突破",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-25T20:03:39+00:00"
+    },
+    {
+      "id": "97a6359210eb3ad55be9",
+      "source": "GitHub commit",
+      "title": "Pipeline: persist the full pipeline state description and host identity in the pipeline book and build compute PSOs at device creation (#1140)",
+      "when": "2026-12-24T04:58:24Z",
+      "url": "https://github.com/Blackwall-xs/blackwall-core/commit/ffac79f0f3a4e5fcfae914e8b0e349cd791af7b2",
+      "project": "Blackwall-xs/blackwall-core",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-25T20:03:39+00:00"
+    },
+    {
+      "id": "146e68bd18e743ea22cb",
+      "source": "GitHub PR",
+      "title": "Golden frames: add format-parity scenes and 16-bit compare support beyond two 8-bit fixtures",
+      "when": "2026-12-24T04:48:35Z",
+      "url": "https://github.com/Blackwall-xs/blackwall-core/pull/1145",
+      "project": "Blackwall-xs/blackwall-core",
+      "category": "开发动态",
+      "note": "PR merged · 提案或合并记录，不等于实测突破",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-25T20:03:39+00:00"
+    },
+    {
+      "id": "d41b47800b8ccb110b6b",
+      "source": "GitHub commit",
+      "title": "Golden frames: add format-parity scenes and 16-bit PPM compare support (issue #1117) (#1145)",
+      "when": "2026-12-24T04:48:33Z",
+      "url": "https://github.com/Blackwall-xs/blackwall-core/commit/4def5481a2298ed7c0896d8b7e81059fcc6eab20",
+      "project": "Blackwall-xs/blackwall-core",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-25T20:03:39+00:00"
+    },
+    {
+      "id": "3fbb4bebab92627d689d",
+      "source": "GitHub PR",
+      "title": "Audio: run the title XAudio2 effect chain guest-side when the host engine refuses the chain",
+      "when": "2026-12-24T04:36:58Z",
+      "url": "https://github.com/Blackwall-xs/blackwall-core/pull/1137",
+      "project": "Blackwall-xs/blackwall-core",
+      "category": "开发动态",
+      "note": "PR merged · 提案或合并记录，不等于实测突破",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-25T20:03:39+00:00"
+    },
+    {
+      "id": "a5d12354769da0e9773e",
+      "source": "GitHub commit",
+      "title": "Audio: run the title XAudio2 effect chain guest-side when the host engine refuses the chain (#1137)",
+      "when": "2026-12-24T04:36:55Z",
+      "url": "https://github.com/Blackwall-xs/blackwall-core/commit/0f88e09954223ac177c3580b0d3f63457b61b50c",
+      "project": "Blackwall-xs/blackwall-core",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-25T20:03:39+00:00"
+    },
+    {
+      "id": "836d24947765096f4624",
+      "source": "GitHub PR",
+      "title": "Diagnostics: keep every matched crash class in the classification instead of the first match only",
+      "when": "2026-12-24T04:26:23Z",
+      "url": "https://github.com/Blackwall-xs/blackwall-core/pull/1136",
+      "project": "Blackwall-xs/blackwall-core",
+      "category": "稳定性",
+      "note": "PR merged · 提案或合并记录，不等于实测突破",
+      "analysis": "涉及运行稳定性；需要核对持续时长及是否发生崩溃。",
+      "first_seen": "2026-12-25T20:03:39+00:00"
+    },
+    {
+      "id": "8aa26c1de568e04d314c",
+      "source": "GitHub commit",
+      "title": "Diagnostics: keep every matched crash class in the classification events list (#1106) (#1136)",
+      "when": "2026-12-24T04:26:20Z",
+      "url": "https://github.com/Blackwall-xs/blackwall-core/commit/a6b712f03b09e16ef89c0f7cd02612cc4b0be9a0",
+      "project": "Blackwall-xs/blackwall-core",
+      "category": "稳定性",
+      "note": "",
+      "analysis": "涉及运行稳定性；需要核对持续时长及是否发生崩溃。",
+      "first_seen": "2026-12-25T20:03:39+00:00"
+    },
+    {
+      "id": "c31b786563c18e13f0b9",
+      "source": "GitHub PR",
+      "title": "Build: stamp a real build identity into CMake and every evidence artifact",
+      "when": "2026-12-24T04:18:10Z",
+      "url": "https://github.com/Blackwall-xs/blackwall-core/pull/1138",
+      "project": "Blackwall-xs/blackwall-core",
+      "category": "开发动态",
+      "note": "PR merged · 提案或合并记录，不等于实测突破",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-25T20:03:39+00:00"
+    },
+    {
+      "id": "56132e35e946795b7809",
+      "source": "GitHub commit",
+      "title": "Build: stamp a real build identity into CMake and every evidence artifact (#1138)",
+      "when": "2026-12-24T04:18:07Z",
+      "url": "https://github.com/Blackwall-xs/blackwall-core/commit/cca69ee444fcd1cf3ecaf36178137f39ae9fc35f",
+      "project": "Blackwall-xs/blackwall-core",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-25T20:03:39+00:00"
+    },
+    {
+      "id": "e549c0d45194f2022daa",
+      "source": "GitHub PR",
+      "title": "d3d12_xs: translate a mirrored title-memory descriptor handle through the mirror guest range",
+      "when": "2026-12-24T04:03:19Z",
+      "url": "https://github.com/Blackwall-xs/blackwall-core/pull/1139",
+      "project": "Blackwall-xs/blackwall-core",
+      "category": "开发动态",
+      "note": "PR merged · 提案或合并记录，不等于实测突破",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-25T20:03:39+00:00"
+    },
+    {
+      "id": "c557ebb6d1f78c19d7c1",
+      "source": "GitHub commit",
+      "title": "d3d12_xs: translate a mirrored title-memory descriptor handle through the mirror guest range (Closes #1103) (#1139)",
+      "when": "2026-12-24T04:03:16Z",
+      "url": "https://github.com/Blackwall-xs/blackwall-core/commit/4aa3c6d2c98697180c57a01fd686b6ddade7e725",
+      "project": "Blackwall-xs/blackwall-core",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-25T20:03:39+00:00"
     },
     {
       "id": "402bc9fb0e968521d0aa",
@@ -133087,27 +133531,27 @@
   "health": {
     "PortWatch": {
       "status": "ok",
-      "checked": "2026-12-25T14:28:33+00:00",
-      "upstream": "2026-12-25T12:17:29.851Z",
+      "checked": "2026-12-25T20:03:39+00:00",
+      "upstream": "2026-12-25T18:17:04.011Z",
       "count": 74
     },
     "PC Race": {
       "status": "ok",
-      "checked": "2026-12-25T14:28:33+00:00",
+      "checked": "2026-12-25T20:03:39+00:00",
       "upstream": "checked 00:17 UTC on 28 Nov",
       "count": 55
     },
     "GitHub": {
       "status": "partial",
-      "checked": "2026-12-25T14:28:33+00:00",
-      "count": 14,
-      "errors": 1,
+      "checked": "2026-12-25T20:03:39+00:00",
+      "count": 11,
+      "errors": 4,
       "scheduled": 15
     },
     "Discovery": {
       "status": "ok",
-      "checked": "2026-12-25T14:28:33+00:00",
-      "count": 78
+      "checked": "2026-12-25T20:03:39+00:00",
+      "count": 75
     }
   },
   "history": [
@@ -134630,6 +135074,22 @@
       "source_ok": 3,
       "leader_strict": 53,
       "ledger_count": 12212
+    },
+    {
+      "at": "2026-12-25T20:03:39+00:00",
+      "projects": 108,
+      "stages": [
+        0,
+        0,
+        1,
+        2,
+        15,
+        41,
+        1
+      ],
+      "source_ok": 3,
+      "leader_strict": 53,
+      "ledger_count": 12255
     }
   ],
   "candidates": [
@@ -134637,110 +135097,110 @@
       "name": "GTA6_PCPORT_INFO",
       "repo": "JoseArranzSanchez/GTA6_PCPORT_INFO",
       "url": "https://github.com/JoseArranzSanchez/GTA6_PCPORT_INFO",
-      "updated": "2026-12-25T10:00:22Z",
+      "updated": "2026-12-25T17:31:38Z",
       "description": "Research notes on the GTA VI Xbox → PC compatibility problem. No game files, no keys, no circumvention",
       "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "status": "candidate"
     },
     {
       "name": "project-leonida-gta-vi-port",
       "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
       "url": "https://github.com/aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
-      "updated": "2026-12-25T13:23:42Z",
+      "updated": "2026-12-25T19:58:07Z",
       "description": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC",
       "first_seen": "2026-11-26T23:57:14+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "status": "candidate"
     },
     {
       "name": "repoball",
       "repo": "Misjre/repoball",
       "url": "https://github.com/Misjre/repoball",
-      "updated": "2026-12-25T09:55:13Z",
+      "updated": "2026-12-25T17:05:04Z",
       "description": "GTA VI PC recompilation, translation layer & console emulator GitHub fork-lineage index",
       "first_seen": "2026-11-27T18:08:54+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "status": "candidate"
     },
     {
       "name": "portwatch-vi",
       "repo": "Perfecto23/portwatch-vi",
       "url": "https://github.com/Perfecto23/portwatch-vi",
-      "updated": "2026-12-25T10:45:05Z",
+      "updated": "2026-12-25T18:48:35Z",
       "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
       "first_seen": "2026-11-27T18:08:54+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "status": "candidate"
     },
     {
       "name": "portwatch-vi",
       "repo": "hubby121/portwatch-vi",
       "url": "https://github.com/hubby121/portwatch-vi",
-      "updated": "2026-12-25T10:25:12Z",
+      "updated": "2026-12-25T18:44:04Z",
       "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
       "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "status": "candidate"
     },
     {
       "name": "gta6-pc-tracker",
       "repo": "NUXX-G/gta6-pc-tracker",
       "url": "https://github.com/NUXX-G/gta6-pc-tracker",
-      "updated": "2026-12-25T10:44:33Z",
+      "updated": "2026-12-25T17:40:01Z",
       "description": "Live status of unofficial GTA VI PC port projects / Estado de los ports no oficiales de GTA VI en PC",
       "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "status": "candidate"
     },
     {
       "name": "buildtracker-vi",
       "repo": "LazyMorgan/buildtracker-vi",
       "url": "https://github.com/LazyMorgan/buildtracker-vi",
-      "updated": "2026-12-25T13:10:23Z",
+      "updated": "2026-12-25T19:02:43Z",
       "description": "Build Tracker VI Open Code",
       "first_seen": "2026-12-05T09:07:22+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "status": "candidate"
     },
     {
       "name": "portwatch-vi",
       "repo": "Kilo-666/portwatch-vi",
       "url": "https://github.com/Kilo-666/portwatch-vi",
-      "updated": "2026-12-25T11:02:38Z",
+      "updated": "2026-12-25T18:45:10Z",
       "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
       "first_seen": "2026-12-08T15:43:05+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "status": "candidate"
     },
     {
       "name": "AITreasureBox",
       "repo": "superiorlu/AITreasureBox",
       "url": "https://github.com/superiorlu/AITreasureBox",
-      "updated": "2026-12-25T12:31:20Z",
+      "updated": "2026-12-25T18:34:34Z",
       "description": "🤖 Automatically collected AI repos, tools, websites, papers & tutorials. 实用AI百宝箱 💎",
       "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "status": "candidate"
     },
     {
       "name": "awesome-game-security",
       "repo": "gmh5225/awesome-game-security",
       "url": "https://github.com/gmh5225/awesome-game-security",
-      "updated": "2026-12-25T14:16:37Z",
+      "updated": "2026-12-25T19:42:03Z",
       "description": "awesome game security [Welcome to PR]",
       "first_seen": "2026-12-09T13:32:35+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "status": "candidate"
     },
     {
       "name": "gta6-pc-tracker",
       "repo": "lzxnbnb666/gta6-pc-tracker",
       "url": "https://github.com/lzxnbnb666/gta6-pc-tracker",
-      "updated": "2026-12-25T11:05:40Z",
+      "updated": "2026-12-25T18:47:51Z",
       "description": "PortWatch VI: does GTA VI run on PC yet? A tracker of community recompilation and emulation efforts.",
       "first_seen": "2026-12-10T20:09:18+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "status": "candidate"
     },
     {
@@ -134750,7 +135210,7 @@
       "updated": "2026-12-25T11:39:44Z",
       "description": "",
       "first_seen": "2026-11-25T19:08:31+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "status": "candidate"
     },
     {
@@ -134760,7 +135220,7 @@
       "updated": "2026-12-25T06:49:19Z",
       "description": " A curated list of my GitHub stars! ",
       "first_seen": "2026-11-28T09:22:17+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "status": "candidate"
     },
     {
@@ -134770,7 +135230,7 @@
       "updated": "2026-12-25T12:42:12Z",
       "description": "Repo is mostly for myself to have a somewhat sorted list of all my starred repos",
       "first_seen": "2026-11-25T19:08:31+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "status": "candidate"
     },
     {
@@ -134780,17 +135240,17 @@
       "updated": "2026-12-25T13:09:15Z",
       "description": "Open-source status archive for Project Leonida (GTA VI static recompilation): GPLv3 fork commits, malware IOCs, and local build dependencies. Cross-referenced with gtaleonida.net.",
       "first_seen": "2026-11-25T14:34:22+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "status": "candidate"
     },
     {
       "name": "Pivo",
       "repo": "sunsetcomp/Pivo",
       "url": "https://github.com/sunsetcomp/Pivo",
-      "updated": "2026-12-25T08:51:04Z",
+      "updated": "2026-12-25T19:15:55Z",
       "description": "Pivo — a reworked and optimized fork of VODKA: standalone GTA VI recomp runtime for Windows with a honey launcher, direct game launch and runtime VRAM tuning (GPL-3.0-or-later) · Community: https://fluxer.gg/lwgea7Sl",
       "first_seen": "2026-12-20T19:58:24+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "status": "candidate"
     },
     {
@@ -134800,7 +135260,7 @@
       "updated": "2026-12-25T06:40:47Z",
       "description": "My starred Repos",
       "first_seen": "2026-12-16T14:57:55+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "status": "candidate"
     },
     {
@@ -134810,57 +135270,47 @@
       "updated": "2026-12-25T13:54:11Z",
       "description": "Self-updating shelf of game recompilation projects: links, latest version, release date",
       "first_seen": "2026-12-22T01:42:58+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "status": "candidate"
     },
     {
       "name": "reverse-engineering-atlas",
       "repo": "jammyfu/reverse-engineering-atlas",
       "url": "https://github.com/jammyfu/reverse-engineering-atlas",
-      "updated": "2026-12-25T04:32:35Z",
+      "updated": "2026-12-25T16:09:38Z",
       "description": "Find existing work before reversing your own: a cross-platform map of game decompilations, app reimplementations, firmware and analysis tools.",
       "first_seen": "2026-11-30T12:14:38+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "stars-list",
-      "repo": "shan-hee/stars-list",
-      "url": "https://github.com/shan-hee/stars-list",
-      "updated": "2026-12-25T04:48:42Z",
-      "description": "",
-      "first_seen": "2026-11-25T14:34:22+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "status": "candidate"
     },
     {
       "name": "GTA-VI-Vodka-Recompile",
       "repo": "MinorFinancial/GTA-VI-Vodka-Recompile",
       "url": "https://github.com/MinorFinancial/GTA-VI-Vodka-Recompile",
-      "updated": "2026-12-25T09:34:23Z",
+      "updated": "2026-12-25T19:04:33Z",
       "description": "GTA-VI-Vodka-Recompile is a GTA VI-related recompilation project.",
       "first_seen": "2026-12-23T20:40:34+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "status": "candidate"
     },
     {
       "name": "gta-6-texture-pack",
       "repo": "NinjaSeaBreak/gta-6-texture-pack",
       "url": "https://github.com/NinjaSeaBreak/gta-6-texture-pack",
-      "updated": "2026-12-25T08:31:54Z",
+      "updated": "2026-12-25T16:04:27Z",
       "description": "GTA 6 Texture Pack portable package focused on clean installs, independent profile trees and predictable startup on modern Windows hosts. Extract, run, keep profiles local.",
       "first_seen": "2026-12-23T20:40:34+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "status": "candidate"
     },
     {
       "name": "gta-6-pc",
       "repo": "MetalShipper/gta-6-pc",
       "url": "https://github.com/MetalShipper/gta-6-pc",
-      "updated": "2026-12-25T09:46:06Z",
+      "updated": "2026-12-25T16:58:28Z",
       "description": "GTA 6 PC portable package focused on clean installs, independent profile trees and predictable startup on modern Windows hosts.",
       "first_seen": "2026-12-23T20:40:34+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "status": "candidate"
     },
     {
@@ -134870,7 +135320,7 @@
       "updated": "2026-12-25T13:42:01Z",
       "description": "Mirror. Issues, releases and downloads available at the link below. ",
       "first_seen": "2026-12-09T13:32:35+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "status": "candidate"
     },
     {
@@ -134880,57 +135330,57 @@
       "updated": "2026-12-25T10:41:42Z",
       "description": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and auto-updates. Please subscribe to our Fluxer community: https://fluxer.gg/lwgea7Sl",
       "first_seen": "2026-12-16T14:57:55+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "status": "candidate"
     },
     {
       "name": "Vice-Custom",
       "repo": "NexusRisen/Vice-Custom",
       "url": "https://github.com/NexusRisen/Vice-Custom",
-      "updated": "2026-12-25T10:33:31Z",
+      "updated": "2026-12-25T18:21:52Z",
       "description": "Vice Custom - Free GTA 6 & GTA VI Story Save Editor for Windows, macOS, Linux (openSUSE, Fedora, Ubuntu, Steam Deck) | PS5, Xbox Series X|S, VIctory & Whiplash",
       "first_seen": "2026-12-10T04:32:53+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "status": "candidate"
     },
     {
       "name": "vicehook",
       "repo": "0x000NULL/vicehook",
       "url": "https://github.com/0x000NULL/vicehook",
-      "updated": "2026-12-25T14:02:54Z",
+      "updated": "2026-12-25T19:28:40Z",
       "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native console, call tracer, spawning SDK.",
       "first_seen": "2026-12-10T20:09:18+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "status": "candidate"
     },
     {
       "name": "gta6-120fps-nobelen",
       "repo": "sonofhouse7-lab/gta6-120fps-nobelen",
       "url": "https://github.com/sonofhouse7-lab/gta6-120fps-nobelen",
-      "updated": "2026-12-25T09:59:15Z",
+      "updated": "2026-12-25T17:11:30Z",
       "description": "Configurable frame-rate targeting and render tuning for GTA6 — built for 120 FPS profiles.",
       "first_seen": "2026-11-27T18:08:54+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "status": "candidate"
     },
     {
       "name": "VISE",
       "repo": "letilav0/VISE",
       "url": "https://github.com/letilav0/VISE",
-      "updated": "2026-12-25T14:26:22Z",
+      "updated": "2026-12-25T19:41:25Z",
       "description": "VI Script Extender: open C/C++ (.asi) and Luau modding framework for GTA VI",
       "first_seen": "2026-12-05T17:56:46+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "status": "candidate"
     },
     {
       "name": "vice-versa-app",
       "repo": "RH-J3/vice-versa-app",
       "url": "https://github.com/RH-J3/vice-versa-app",
-      "updated": "2026-12-25T13:46:51Z",
+      "updated": "2026-12-25T18:57:34Z",
       "description": "Vice Versa: an unofficial, modified version of Save Garage",
       "first_seen": "2026-12-23T07:29:21+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "status": "candidate"
     },
     {
@@ -134940,7 +135390,7 @@
       "updated": "2026-12-25T10:41:30Z",
       "description": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included.",
       "first_seen": "2026-11-25T20:53:59+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
       "status": "candidate"
     },
     {
@@ -134950,6 +135400,456 @@
       "updated": "2026-12-25T13:48:28Z",
       "description": "awesome projects on github",
       "first_seen": "2026-11-25T04:13:24+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "Brun3y",
+      "repo": "BrUn3y/Brun3y",
+      "url": "https://github.com/BrUn3y/Brun3y",
+      "updated": "2026-12-25T07:01:13Z",
+      "description": "My page",
+      "first_seen": "2026-11-28T09:22:17+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "morelarpvnz-amd",
+      "repo": "MrcVnz/morelarpvnz-amd",
+      "url": "https://github.com/MrcVnz/morelarpvnz-amd",
+      "updated": "2026-12-25T15:14:37Z",
+      "description": "Unofficial GTA6 PC port runner for AMD Radeon GPUs, based on VIctory Bogdy V3. Features adaptive GPU memory management, AMD Anti-Lag 2, frame generation and D3D12 optimizations.",
+      "first_seen": "2026-12-25T06:52:02+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "Grand-Toronto-Area6-Arhive",
+      "repo": "Guernica4u/Grand-Toronto-Area6-Arhive",
+      "url": "https://github.com/Guernica4u/Grand-Toronto-Area6-Arhive",
+      "updated": "2026-12-25T17:11:28Z",
+      "description": "An archive of information about the Greater Toronto Area ",
+      "first_seen": "2026-12-25T06:52:02+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "awesome-stars",
+      "repo": "nblondiau/awesome-stars",
+      "url": "https://github.com/nblondiau/awesome-stars",
+      "updated": "2026-12-25T11:38:38Z",
+      "description": "A curated list of my GitHub stars.",
+      "first_seen": "2026-11-27T18:08:54+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "stelle",
+      "repo": "MntMrc/stelle",
+      "url": "https://github.com/MntMrc/stelle",
+      "updated": "2026-12-25T10:45:52Z",
+      "description": "awsome star",
+      "first_seen": "2026-12-03T18:00:45+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "portwatch",
+      "repo": "mrspade85/portwatch",
+      "url": "https://github.com/mrspade85/portwatch",
+      "updated": "2026-12-25T20:01:40Z",
+      "description": "PortWatch tracks community GTA VI PC porting progress, build notes, and blockers.",
+      "first_seen": "2026-12-24T14:48:09+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "DVR-Launcher",
+      "repo": "godfathermurphy/DVR-Launcher",
+      "url": "https://github.com/godfathermurphy/DVR-Launcher",
+      "updated": "2026-12-25T19:02:54Z",
+      "description": "Every GTA VI PC port in one launcher: live list, one-click installs, mods, runtimes and story progress across ports.",
+      "first_seen": "2026-12-16T03:50:06+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "portscamwatch",
+      "repo": "PortScamWatch/portscamwatch",
+      "url": "https://github.com/PortScamWatch/portscamwatch",
+      "updated": "2026-12-25T18:39:48Z",
+      "description": "Static client-side IOC lookup, live RDAP domain-age checker, and read-only triage tool tracking vendor-verified fake GTA 6 PC port, ClickFix, APK, and wallet-drainer campaigns.",
+      "first_seen": "2026-11-25T21:29:45+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "Let-s-Play",
+      "repo": "SalimB-source/Let-s-Play",
+      "url": "https://github.com/SalimB-source/Let-s-Play",
+      "updated": "2026-12-25T19:44:30Z",
+      "description": "",
+      "first_seen": "2026-11-25T04:13:24+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "ragmap",
+      "repo": "khalidsaidi/ragmap",
+      "url": "https://github.com/khalidsaidi/ragmap",
+      "updated": "2026-12-25T14:17:16Z",
+      "description": "Find a retrieval MCP server that works today: a daily-checked list of MCP servers that search knowledge",
+      "first_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "dsh-plugin-market",
+      "repo": "losebird/dsh-plugin-market",
+      "url": "https://github.com/losebird/dsh-plugin-market",
+      "updated": "2026-12-25T14:28:32Z",
+      "description": "DeepSeek Harness plugins market｜DSH 插件市场",
+      "first_seen": "2026-12-12T03:30:08+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "awesome-vibe-coded-apps",
+      "repo": "JefferyLee/awesome-vibe-coded-apps",
+      "url": "https://github.com/JefferyLee/awesome-vibe-coded-apps",
+      "updated": "2026-12-25T15:16:40Z",
+      "description": "A curated list of vibe-coded web apps — live, testable, machine-verified every ~3 days. Generated from onesvibe.app",
+      "first_seen": "2026-12-07T15:01:42+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "awesome-webos",
+      "repo": "tolgakurtuluss/awesome-webos",
+      "url": "https://github.com/tolgakurtuluss/awesome-webos",
+      "updated": "2026-12-25T19:27:54Z",
+      "description": "A curated list of apps, launchers, tv utilities, management tools, guides, and resources for webOS TVs.",
+      "first_seen": "2026-12-04T18:22:32+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "openpilot-gta6",
+      "repo": "hypery11/openpilot-gta6",
+      "url": "https://github.com/hypery11/openpilot-gta6",
+      "updated": "2026-12-25T19:32:48Z",
+      "description": "openpilot drives a console game from the video alone: Remote Play on a Mac, no mods, single-player",
+      "first_seen": "2026-12-25T14:28:33+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "vice-codex",
+      "repo": "ghostmss86-afk/vice-codex",
+      "url": "https://github.com/ghostmss86-afk/vice-codex",
+      "updated": "2026-12-25T16:57:22Z",
+      "description": "罪城全书 VICE CODEX - GTA 6 开源实战攻略与玩家社区",
+      "first_seen": "2026-11-26T15:24:37+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "awesome-toolbox",
+      "repo": "chunma-san/awesome-toolbox",
+      "url": "https://github.com/chunma-san/awesome-toolbox",
+      "updated": "2026-12-25T18:01:05Z",
+      "description": "A categorized collection of apps, self-hosted services, developer tools and gaming utilities, with a searchable web catalog.",
+      "first_seen": "2026-11-25T04:13:24+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "Compiler",
+      "repo": "ClockworkBlack/Compiler",
+      "url": "https://github.com/ClockworkBlack/Compiler",
+      "updated": "2026-12-25T16:53:15Z",
+      "description": "",
+      "first_seen": "2026-11-30T12:14:38+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "Palm",
+      "repo": "signup098ezxs/Palm",
+      "url": "https://github.com/signup098ezxs/Palm",
+      "updated": "2026-12-25T19:57:31Z",
+      "description": "Mod manager for GTA VI on PC. Finds mods, checks them against your setup, installs them with one click and keeps them up to date. Works with Shadder, LMB and Suspect.",
+      "first_seen": "2026-12-17T15:43:58+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "VI-Radar-Live",
+      "repo": "Berserk-hub150/VI-Radar-Live",
+      "url": "https://github.com/Berserk-hub150/VI-Radar-Live",
+      "updated": "2026-12-25T16:38:51Z",
+      "description": "",
+      "first_seen": "2026-12-05T01:10:06+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "VIceBench",
+      "repo": "KelboLive/VIceBench",
+      "url": "https://github.com/KelboLive/VIceBench",
+      "updated": "2026-12-25T16:01:40Z",
+      "description": "Scripted, repeatable performance benchmarking for Xbox Series compatibility layers: CPU/GPU/VRAM + frame-time capture, comparisons, Tests tab with question-driven sessions, typed or raw settings.ini editing, weather x setting matrices, settings sweeps, route planning on the map with a drone camera, ",
+      "first_seen": "2026-12-24T07:03:31+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "github-trending",
+      "repo": "johe123qwe/github-trending",
+      "url": "https://github.com/johe123qwe/github-trending",
+      "updated": "2026-12-25T18:29:52Z",
+      "description": "定时抓取 Github Trending",
+      "first_seen": "2026-11-25T14:34:22+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-vicebase",
+      "repo": "jeffreyjk1991/gta6-vicebase",
+      "url": "https://github.com/jeffreyjk1991/gta6-vicebase",
+      "updated": "2026-12-25T13:31:26Z",
+      "description": "",
+      "first_seen": "2026-11-29T03:38:53+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "sbt-low-end",
+      "repo": "L3M-75/sbt-low-end",
+      "url": "https://github.com/L3M-75/sbt-low-end",
+      "updated": "2026-12-25T19:32:52Z",
+      "description": "S.B.T — low-end focused launcher with in-app updates",
+      "first_seen": "2026-12-21T09:28:36+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "SomethingTracker",
+      "repo": "mertozkalp/SomethingTracker",
+      "url": "https://github.com/mertozkalp/SomethingTracker",
+      "updated": "2026-12-25T14:51:55Z",
+      "description": "",
+      "first_seen": "2026-11-25T14:34:22+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "GTA6-Local-Radio-Mod",
+      "repo": "hech765/GTA6-Local-Radio-Mod",
+      "url": "https://github.com/hech765/GTA6-Local-Radio-Mod",
+      "updated": "2026-12-25T17:51:19Z",
+      "description": "Lightweight, local-files-only multi-station custom radio mod (.asi) for GTA VI 1.0.2.1 on PC runners (VODKA/VISE)",
+      "first_seen": "2026-12-24T14:48:09+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "my-ps5-payloads",
+      "repo": "tanushshukla/my-ps5-payloads",
+      "url": "https://github.com/tanushshukla/my-ps5-payloads",
+      "updated": "2026-12-25T14:55:20Z",
+      "description": "",
+      "first_seen": "2026-12-18T08:52:01+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "ManGrove-Release",
+      "repo": "BlackPaw21/ManGrove-Release",
+      "url": "https://github.com/BlackPaw21/ManGrove-Release",
+      "updated": "2026-12-25T19:29:46Z",
+      "description": "A small mod manager for GTA VI story mode: browse about 1,000 mods from five sites, see what a mod adds before you install it, and undo any change",
+      "first_seen": "2026-12-24T20:20:42+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "GTA-VI-Rich-Presence",
+      "repo": "michaelpopi1/GTA-VI-Rich-Presence",
+      "url": "https://github.com/michaelpopi1/GTA-VI-Rich-Presence",
+      "updated": "2026-12-25T16:36:12Z",
+      "description": "Live, spoiler-free Discord Rich Presence mod for GTA VI (1.0.2.1) with Listening radio mode & 25 station logos, 160 Leonida regions, 323 vehicles, JoySystem game covers, runner branding, presets, and an in-game VISE menu. Works with Discord, Equibop & Vesktop on Windows, Linux, and SteamOS.",
+      "first_seen": "2026-12-14T10:54:01+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-pc-tracker",
+      "repo": "imyatesy-cmd/gta6-pc-tracker",
+      "url": "https://github.com/imyatesy-cmd/gta6-pc-tracker",
+      "updated": "2026-12-25T16:53:02Z",
+      "description": "Live tracker of the unofficial GTA VI PC ports, from 1 (loads) to 7 (playable). No game files.",
+      "first_seen": "2026-11-25T04:20:10+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-six-m",
+      "repo": "codefather-labs/gta6-six-m",
+      "url": "https://github.com/codefather-labs/gta6-six-m",
+      "updated": "2026-12-25T18:59:59Z",
+      "description": "",
+      "first_seen": "2026-12-25T00:27:48+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-pc-port-tracker",
+      "repo": "aimuka/gta6-pc-port-tracker",
+      "url": "https://github.com/aimuka/gta6-pc-port-tracker",
+      "updated": "2026-12-25T19:05:56Z",
+      "description": "GTA 6 (GTA VI) PC 移植进度实时追踪、玩家众测榜与电脑配置检测导航 | Live GTA 6 PC Port Tracker powered by Vice Port Radar",
+      "first_seen": "2026-12-06T07:12:02+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-ports-launcher",
+      "repo": "sugyua/gta6-ports-launcher",
+      "url": "https://github.com/sugyua/gta6-ports-launcher",
+      "updated": "2026-12-25T19:49:19Z",
+      "description": "",
+      "first_seen": "2026-12-19T18:52:02+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "Arsenal",
+      "repo": "lulualcides-sys/Arsenal",
+      "url": "https://github.com/lulualcides-sys/Arsenal",
+      "updated": "2026-12-25T17:48:41Z",
+      "description": "Tudo de bom ",
+      "first_seen": "2026-11-25T14:34:22+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "VCnetwork",
+      "repo": "boink821-ux/VCnetwork",
+      "url": "https://github.com/boink821-ux/VCnetwork",
+      "updated": "2026-12-25T17:32:20Z",
+      "description": "",
+      "first_seen": "2026-12-23T07:29:21+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "garage-pro",
+      "repo": "fmdhost/garage-pro",
+      "url": "https://github.com/fmdhost/garage-pro",
+      "updated": "2026-12-25T19:13:57Z",
+      "description": "Garage Pro - a modified version of Save Garage by NotHGM (GPL-3.0)",
+      "first_seen": "2026-12-18T02:42:10+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "m0-mod-menu",
+      "repo": "AntiDajjal/m0-mod-menu",
+      "url": "https://github.com/AntiDajjal/m0-mod-menu",
+      "updated": "2026-12-25T18:14:43Z",
+      "description": "M0 Mod Menu — Universal GTA VI PC Port Trainer & Mod Menu (Victory, Foxhunter, Darner, Vodka, Larp, Clancy & all PC ports) + DX12 Performance Booster, DLSS 5 & AMDNR 0.3.5.8",
+      "first_seen": "2026-12-07T15:01:42+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "ps5-freesync-vrr-unlock",
+      "repo": "hadobedo/ps5-freesync-vrr-unlock",
+      "url": "https://github.com/hadobedo/ps5-freesync-vrr-unlock",
+      "updated": "2026-12-25T19:29:01Z",
+      "description": "Unlocks PS5 VRR for FreeSync monitors over HDMI 2.0(b) + VRR on FW 5.00 and older.",
+      "first_seen": "2026-12-21T09:28:36+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "ProductHunt-Statistic",
+      "repo": "nbox/ProductHunt-Statistic",
+      "url": "https://github.com/nbox/ProductHunt-Statistic",
+      "updated": "2026-12-25T15:46:29Z",
+      "description": "Daily Product Hunt launches archive + stats (auto-updated via GitHub Actions)",
+      "first_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "dukkangames-port",
+      "repo": "Lhbsh12/dukkangames-port",
+      "url": "https://github.com/Lhbsh12/dukkangames-port",
+      "updated": "2026-12-25T18:15:26Z",
+      "description": "Dukkan Port — Bilingual (AR/EN) Dukkan Games fork of Whiskey (GPL-3.0)",
+      "first_seen": "2026-12-14T10:54:01+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "ps5-gta6-rawaim",
+      "repo": "soldsawn/ps5-gta6-rawaim",
+      "url": "https://github.com/soldsawn/ps5-gta6-rawaim",
+      "updated": "2026-12-25T18:33:51Z",
+      "description": "PC-like Mouse & Keyboard support for GTA VI (PPSA38500) on jailbroken PS5 — true 1:1 raw mouse aim + automatic on-foot/vehicle/menu switching.",
+      "first_seen": "2026-11-29T03:38:53+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "vodka-continued-gta6",
+      "repo": "JanePole1/vodka-continued-gta6",
+      "url": "https://github.com/JanePole1/vodka-continued-gta6",
+      "updated": "2026-12-25T18:50:07Z",
+      "description": "Vodka Continued: a maintained version of VODKA by skuza, with lower memory use and a new launcher.",
+      "first_seen": "2026-12-25T20:03:39+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-vodka-port",
+      "repo": "truezardfadilah/gta6-vodka-port",
+      "url": "https://github.com/truezardfadilah/gta6-vodka-port",
+      "updated": "2026-12-25T17:25:44Z",
+      "description": "Vodka Launcher is a cross-platform PC launcher and modding platform for Grand Theft Auto VI. It provides game installation and launch management, a mod manager with dependency resolution, profiles, version control, resumable downloads, a plugin API, and a themeable ImGui UI. Built in C++20/CMake. No",
+      "first_seen": "2026-12-25T20:03:39+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "raki",
+      "repo": "zeussex16/raki",
+      "url": "https://github.com/zeussex16/raki",
+      "updated": "2026-12-25T16:16:44Z",
+      "description": "An enhanced and further optimized GTA 6 PC port built on the VODKA framework.",
+      "first_seen": "2026-12-25T20:03:39+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "VI",
+      "repo": "vsajjadx/VI",
+      "url": "https://github.com/vsajjadx/VI",
+      "updated": "2026-12-25T20:03:01Z",
+      "description": "VI v1.2.7.9 for Windows x64 and NVIDIA GPUs supports compatible Xbox Series 1.0.2.1 game files, automatic engine selection, GTX mode, pipeline preparation, Lemon frame generation, live DualSense speaker controls and optional VI Trainer integration.",
+      "first_seen": "2026-12-25T20:03:39+00:00",
+      "last_seen": "2026-12-25T20:03:39+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "stars-list",
+      "repo": "shan-hee/stars-list",
+      "url": "https://github.com/shan-hee/stars-list",
+      "updated": "2026-12-25T04:48:42Z",
+      "description": "",
+      "first_seen": "2026-11-25T14:34:22+00:00",
       "last_seen": "2026-12-25T14:28:33+00:00",
       "status": "candidate"
     },
@@ -135004,16 +135904,6 @@
       "status": "candidate"
     },
     {
-      "name": "Brun3y",
-      "repo": "BrUn3y/Brun3y",
-      "url": "https://github.com/BrUn3y/Brun3y",
-      "updated": "2026-12-25T07:01:13Z",
-      "description": "My page",
-      "first_seen": "2026-11-28T09:22:17+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "astraxo-gta6-save-editor",
       "repo": "jazzbuzz/astraxo-gta6-save-editor",
       "url": "https://github.com/jazzbuzz/astraxo-gta6-save-editor",
@@ -135054,72 +135944,12 @@
       "status": "candidate"
     },
     {
-      "name": "morelarpvnz-amd",
-      "repo": "MrcVnz/morelarpvnz-amd",
-      "url": "https://github.com/MrcVnz/morelarpvnz-amd",
-      "updated": "2026-12-25T03:59:43Z",
-      "description": "Unofficial GTA6 PC port runner for AMD Radeon GPUs, based on VIctory Bogdy V3. Features adaptive GPU memory management, AMD Anti-Lag 2, frame generation and D3D12 optimizations.",
-      "first_seen": "2026-12-25T06:52:02+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "Grand-Toronto-Area6-Arhive",
-      "repo": "Guernica4u/Grand-Toronto-Area6-Arhive",
-      "url": "https://github.com/Guernica4u/Grand-Toronto-Area6-Arhive",
-      "updated": "2026-12-25T12:11:27Z",
-      "description": "An archive of information about the Greater Toronto Area ",
-      "first_seen": "2026-12-25T06:52:02+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "gta-6-density",
       "repo": "RogueJouninTower/gta-6-density",
       "url": "https://github.com/RogueJouninTower/gta-6-density",
       "updated": "2026-12-25T12:48:53Z",
       "description": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS5",
       "first_seen": "2026-12-25T06:52:02+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "awesome-stars",
-      "repo": "nblondiau/awesome-stars",
-      "url": "https://github.com/nblondiau/awesome-stars",
-      "updated": "2026-12-25T11:38:38Z",
-      "description": "A curated list of my GitHub stars.",
-      "first_seen": "2026-11-27T18:08:54+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "stelle",
-      "repo": "MntMrc/stelle",
-      "url": "https://github.com/MntMrc/stelle",
-      "updated": "2026-12-25T10:45:52Z",
-      "description": "awsome star",
-      "first_seen": "2026-12-03T18:00:45+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "portwatch",
-      "repo": "mrspade85/portwatch",
-      "url": "https://github.com/mrspade85/portwatch",
-      "updated": "2026-12-25T08:34:30Z",
-      "description": "PortWatch tracks community GTA VI PC porting progress, build notes, and blockers.",
-      "first_seen": "2026-12-24T14:48:09+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "DVR-Launcher",
-      "repo": "godfathermurphy/DVR-Launcher",
-      "url": "https://github.com/godfathermurphy/DVR-Launcher",
-      "updated": "2026-12-25T08:50:52Z",
-      "description": "Every GTA VI PC port in one launcher: live list, one-click installs, mods, runtimes and story progress across ports.",
-      "first_seen": "2026-12-16T03:50:06+00:00",
       "last_seen": "2026-12-25T14:28:33+00:00",
       "status": "candidate"
     },
@@ -135134,16 +135964,6 @@
       "status": "candidate"
     },
     {
-      "name": "portscamwatch",
-      "repo": "PortScamWatch/portscamwatch",
-      "url": "https://github.com/PortScamWatch/portscamwatch",
-      "updated": "2026-12-25T12:44:09Z",
-      "description": "Static client-side IOC lookup, live RDAP domain-age checker, and read-only triage tool tracking vendor-verified fake GTA 6 PC port, ClickFix, APK, and wallet-drainer campaigns.",
-      "first_seen": "2026-11-25T21:29:45+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "duomp",
       "repo": "Brody987/duomp",
       "url": "https://github.com/Brody987/duomp",
@@ -135154,42 +135974,12 @@
       "status": "candidate"
     },
     {
-      "name": "Let-s-Play",
-      "repo": "SalimB-source/Let-s-Play",
-      "url": "https://github.com/SalimB-source/Let-s-Play",
-      "updated": "2026-12-25T11:31:29Z",
-      "description": "",
-      "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "ragmap",
-      "repo": "khalidsaidi/ragmap",
-      "url": "https://github.com/khalidsaidi/ragmap",
-      "updated": "2026-12-25T14:17:16Z",
-      "description": "Find a retrieval MCP server that works today: a daily-checked list of MCP servers that search knowledge",
-      "first_seen": "2026-12-19T14:39:57+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "gta6-larp-mainline",
       "repo": "phoenixclyde/gta6-larp-mainline",
       "url": "https://github.com/phoenixclyde/gta6-larp-mainline",
       "updated": "2026-12-25T07:40:57Z",
       "description": "GTA6 (Xbox Series) runtime mainline: larpcity/larp latest main + AMD native-Windows defaults + LARP_WINDOW_AT; tracks VODKA / vodka-rdna / tequila / BedLarp backports. GPL-3.0; no game files.",
       "first_seen": "2026-12-19T14:39:57+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "dsh-plugin-market",
-      "repo": "losebird/dsh-plugin-market",
-      "url": "https://github.com/losebird/dsh-plugin-market",
-      "updated": "2026-12-25T14:28:32Z",
-      "description": "DeepSeek Harness plugins market｜DSH 插件市场",
-      "first_seen": "2026-12-12T03:30:08+00:00",
       "last_seen": "2026-12-25T14:28:33+00:00",
       "status": "candidate"
     },
@@ -135234,32 +136024,12 @@
       "status": "candidate"
     },
     {
-      "name": "awesome-vibe-coded-apps",
-      "repo": "JefferyLee/awesome-vibe-coded-apps",
-      "url": "https://github.com/JefferyLee/awesome-vibe-coded-apps",
-      "updated": "2026-12-25T12:31:00Z",
-      "description": "A curated list of vibe-coded web apps — live, testable, machine-verified every ~3 days. Generated from onesvibe.app",
-      "first_seen": "2026-12-07T15:01:42+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "awesome-opus-5.5-usecase",
       "repo": "coolbat/awesome-opus-5.5-usecase",
       "url": "https://github.com/coolbat/awesome-opus-5.5-usecase",
       "updated": "2026-12-25T14:02:15Z",
       "description": "Awesome list of Claude Opus 5.5 demos — games, 3D, films, agents — curated from GitHub, X, and HN.",
       "first_seen": "2026-11-25T14:34:22+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "awesome-webos",
-      "repo": "tolgakurtuluss/awesome-webos",
-      "url": "https://github.com/tolgakurtuluss/awesome-webos",
-      "updated": "2026-12-25T10:07:27Z",
-      "description": "A curated list of apps, launchers, tv utilities, management tools, guides, and resources for webOS TVs.",
-      "first_seen": "2026-12-04T18:22:32+00:00",
       "last_seen": "2026-12-25T14:28:33+00:00",
       "status": "candidate"
     },
@@ -135319,16 +136089,6 @@
       "url": "https://github.com/valera2288/aura",
       "updated": "2026-12-25T14:23:30Z",
       "description": "Patched AURA v1.1.6 for GTX 1660 Super + i3-10100F + 2560x1080",
-      "first_seen": "2026-12-25T14:28:33+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "openpilot-gta6",
-      "repo": "hypery11/openpilot-gta6",
-      "url": "https://github.com/hypery11/openpilot-gta6",
-      "updated": "2026-12-25T12:32:25Z",
-      "description": "openpilot drives a console game from the video alone: Remote Play on a Mac, no mods, single-player",
       "first_seen": "2026-12-25T14:28:33+00:00",
       "last_seen": "2026-12-25T14:28:33+00:00",
       "status": "candidate"
@@ -135414,42 +136174,12 @@
       "status": "candidate"
     },
     {
-      "name": "vice-codex",
-      "repo": "ghostmss86-afk/vice-codex",
-      "url": "https://github.com/ghostmss86-afk/vice-codex",
-      "updated": "2026-12-25T02:41:47Z",
-      "description": "罪城全书 VICE CODEX - GTA 6 开源实战攻略与玩家社区",
-      "first_seen": "2026-11-26T15:24:37+00:00",
-      "last_seen": "2026-12-25T06:52:02+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "awesome-toolbox",
-      "repo": "chunma-san/awesome-toolbox",
-      "url": "https://github.com/chunma-san/awesome-toolbox",
-      "updated": "2026-12-25T00:02:07Z",
-      "description": "A categorized collection of apps, self-hosted services, developer tools and gaming utilities, with a searchable web catalog.",
-      "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-25T06:52:02+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "Archivist-Atlas",
       "repo": "Archivist-Atlas/Archivist-Atlas",
       "url": "https://github.com/Archivist-Atlas/Archivist-Atlas",
       "updated": "2026-12-24T22:43:45Z",
       "description": "Ma présentation",
       "first_seen": "2026-12-19T14:39:57+00:00",
-      "last_seen": "2026-12-25T06:52:02+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "Compiler",
-      "repo": "ClockworkBlack/Compiler",
-      "url": "https://github.com/ClockworkBlack/Compiler",
-      "updated": "2026-12-24T16:53:56Z",
-      "description": "",
-      "first_seen": "2026-11-30T12:14:38+00:00",
       "last_seen": "2026-12-25T06:52:02+00:00",
       "status": "candidate"
     },
@@ -135484,32 +136214,12 @@
       "status": "candidate"
     },
     {
-      "name": "Palm",
-      "repo": "signup098ezxs/Palm",
-      "url": "https://github.com/signup098ezxs/Palm",
-      "updated": "2026-12-25T06:32:23Z",
-      "description": "Mod manager for GTA VI on PC. Finds mods, checks them against your setup, installs them with one click and keeps them up to date. Works with Vodka, Shadder and LMB.",
-      "first_seen": "2026-12-17T15:43:58+00:00",
-      "last_seen": "2026-12-25T06:52:02+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "two-car-garages",
       "repo": "DarthPotato/two-car-garages",
       "url": "https://github.com/DarthPotato/two-car-garages",
       "updated": "2026-12-25T04:49:25Z",
       "description": "GTA VI story mode (1.0.2.1): turns 11 one-car garages into real two-car garages. Installer for larp, VODKA, larp-more-better, VIctory, darner.",
       "first_seen": "2026-12-20T05:20:03+00:00",
-      "last_seen": "2026-12-25T06:52:02+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "VI-Radar-Live",
-      "repo": "Berserk-hub150/VI-Radar-Live",
-      "url": "https://github.com/Berserk-hub150/VI-Radar-Live",
-      "updated": "2026-12-25T01:54:58Z",
-      "description": "",
-      "first_seen": "2026-12-05T01:10:06+00:00",
       "last_seen": "2026-12-25T06:52:02+00:00",
       "status": "candidate"
     },
@@ -135530,26 +136240,6 @@
       "updated": "2026-12-25T05:57:35Z",
       "description": "Play your games together, from anywhere. Share your PS5 or PS4, a game on your computer, or your Xbox: friends join with a link, in the app or a web browser, and play along with their own controllers. Voice chat, webcams, OBS overlay and Twitch streaming built in. Windows, macOS, Linux.",
       "first_seen": "2026-11-28T01:27:23+00:00",
-      "last_seen": "2026-12-25T06:52:02+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "VIceBench",
-      "repo": "KelboLive/VIceBench",
-      "url": "https://github.com/KelboLive/VIceBench",
-      "updated": "2026-12-25T06:30:56Z",
-      "description": "Scripted, repeatable performance benchmarking for Xbox Series compatibility layers: CPU/GPU/VRAM + frame-time capture, comparisons, Tests tab with question-driven sessions, typed or raw settings.ini editing, weather x setting matrices, settings sweeps, vehicle/weapon catalog picker, HUD overlay.",
-      "first_seen": "2026-12-24T07:03:31+00:00",
-      "last_seen": "2026-12-25T06:52:02+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "github-trending",
-      "repo": "johe123qwe/github-trending",
-      "url": "https://github.com/johe123qwe/github-trending",
-      "updated": "2026-12-25T05:09:43Z",
-      "description": "定时抓取 Github Trending",
-      "first_seen": "2026-11-25T14:34:22+00:00",
       "last_seen": "2026-12-25T06:52:02+00:00",
       "status": "candidate"
     },
@@ -135590,16 +136280,6 @@
       "updated": "2026-12-25T04:25:14Z",
       "description": "CaptureStream: free Windows app to view, record and live stream a capture card, webcam or display to YouTube in H.265 or H.264, with scenes and real PC stats.",
       "first_seen": "2026-12-24T20:20:42+00:00",
-      "last_seen": "2026-12-25T06:52:02+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6-vicebase",
-      "repo": "jeffreyjk1991/gta6-vicebase",
-      "url": "https://github.com/jeffreyjk1991/gta6-vicebase",
-      "updated": "2026-12-25T01:25:32Z",
-      "description": "",
-      "first_seen": "2026-11-29T03:38:53+00:00",
       "last_seen": "2026-12-25T06:52:02+00:00",
       "status": "candidate"
     },
@@ -135650,16 +136330,6 @@
       "updated": "2026-12-25T04:52:11Z",
       "description": "links!!!! lots of links. uploading my zotero library to github",
       "first_seen": "2026-12-06T22:52:42+00:00",
-      "last_seen": "2026-12-25T06:52:02+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "sbt-low-end",
-      "repo": "L3M-75/sbt-low-end",
-      "url": "https://github.com/L3M-75/sbt-low-end",
-      "updated": "2026-12-25T06:34:33Z",
-      "description": "S.B.T — low-end focused launcher with in-app updates",
-      "first_seen": "2026-12-21T09:28:36+00:00",
       "last_seen": "2026-12-25T06:52:02+00:00",
       "status": "candidate"
     },
@@ -135744,36 +136414,6 @@
       "status": "candidate"
     },
     {
-      "name": "SomethingTracker",
-      "repo": "mertozkalp/SomethingTracker",
-      "url": "https://github.com/mertozkalp/SomethingTracker",
-      "updated": "2026-12-24T08:25:01Z",
-      "description": "",
-      "first_seen": "2026-11-25T14:34:22+00:00",
-      "last_seen": "2026-12-25T00:27:48+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "GTA6-Local-Radio-Mod",
-      "repo": "hech765/GTA6-Local-Radio-Mod",
-      "url": "https://github.com/hech765/GTA6-Local-Radio-Mod",
-      "updated": "2026-12-24T19:23:45Z",
-      "description": "Lightweight, local-files-only multi-station custom radio mod (.asi) for GTA VI 1.0.2.1 on PC runners (VODKA/VISE)",
-      "first_seen": "2026-12-24T14:48:09+00:00",
-      "last_seen": "2026-12-25T00:27:48+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "my-ps5-payloads",
-      "repo": "tanushshukla/my-ps5-payloads",
-      "url": "https://github.com/tanushshukla/my-ps5-payloads",
-      "updated": "2026-12-24T23:37:05Z",
-      "description": "",
-      "first_seen": "2026-12-18T08:52:01+00:00",
-      "last_seen": "2026-12-25T00:27:48+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "gta6-ro",
       "repo": "cipriansimion2584-cmyk/gta6-ro",
       "url": "https://github.com/cipriansimion2584-cmyk/gta6-ro",
@@ -135799,16 +136439,6 @@
       "url": "https://github.com/itzdaimy/DiamondCasino",
       "updated": "2026-12-24T20:37:42Z",
       "description": "GTA VI Casino",
-      "first_seen": "2026-12-24T20:20:42+00:00",
-      "last_seen": "2026-12-25T00:27:48+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "ManGrove-Release",
-      "repo": "BlackPaw21/ManGrove-Release",
-      "url": "https://github.com/BlackPaw21/ManGrove-Release",
-      "updated": "2026-12-24T22:00:43Z",
-      "description": "A small, good-looking mod manager for GTA VI story mode: about 1,000 mods from five sites, automatic updates and undo",
       "first_seen": "2026-12-24T20:20:42+00:00",
       "last_seen": "2026-12-25T00:27:48+00:00",
       "status": "candidate"
@@ -135840,16 +136470,6 @@
       "updated": "2026-12-24T23:23:40Z",
       "description": "AMD RDNA 1 (Navi 10/14) & pre-Mesh Shader fork of LarpCity (v1.3.1-amd-rc.4 + larp-nomesh-patch + FastMesh + Async Compute + XeSS 3.0)",
       "first_seen": "2026-12-23T20:40:34+00:00",
-      "last_seen": "2026-12-25T00:27:48+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "GTA-VI-Rich-Presence",
-      "repo": "michaelpopi1/GTA-VI-Rich-Presence",
-      "url": "https://github.com/michaelpopi1/GTA-VI-Rich-Presence",
-      "updated": "2026-12-24T21:35:15Z",
-      "description": "Live, spoiler-free Discord Rich Presence mod for GTA VI (1.0.2.1) with Listening radio mode & 25 station logos, 160 Leonida regions, 323 vehicles, JoySystem game covers, runner branding, presets, and an in-game VISE menu. Works with Discord, Equibop & Vesktop on Windows, Linux, and SteamOS.",
-      "first_seen": "2026-12-14T10:54:01+00:00",
       "last_seen": "2026-12-25T00:27:48+00:00",
       "status": "candidate"
     },
@@ -135900,16 +136520,6 @@
       "updated": "2026-12-24T22:04:46Z",
       "description": "",
       "first_seen": "2026-12-16T22:34:50+00:00",
-      "last_seen": "2026-12-25T00:27:48+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6-pc-tracker",
-      "repo": "imyatesy-cmd/gta6-pc-tracker",
-      "url": "https://github.com/imyatesy-cmd/gta6-pc-tracker",
-      "updated": "2026-12-24T22:08:50Z",
-      "description": "Live tracker of the unofficial GTA VI PC ports, from 1 (loads) to 7 (playable). No game files.",
-      "first_seen": "2026-11-25T04:20:10+00:00",
       "last_seen": "2026-12-25T00:27:48+00:00",
       "status": "candidate"
     },
@@ -135984,16 +136594,6 @@
       "status": "candidate"
     },
     {
-      "name": "gta6-six-m",
-      "repo": "codefather-labs/gta6-six-m",
-      "url": "https://github.com/codefather-labs/gta6-six-m",
-      "updated": "2026-12-24T23:33:41Z",
-      "description": "",
-      "first_seen": "2026-12-25T00:27:48+00:00",
-      "last_seen": "2026-12-25T00:27:48+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "ScarlettServer",
       "repo": "JAlquezar/ScarlettServer",
       "url": "https://github.com/JAlquezar/ScarlettServer",
@@ -136014,32 +136614,12 @@
       "status": "candidate"
     },
     {
-      "name": "gta6-pc-port-tracker",
-      "repo": "aimuka/gta6-pc-port-tracker",
-      "url": "https://github.com/aimuka/gta6-pc-port-tracker",
-      "updated": "2026-12-24T19:17:56Z",
-      "description": "GTA 6 (GTA VI) PC 移植进度实时追踪、玩家众测榜与电脑配置检测导航 | Live GTA 6 PC Port Tracker powered by Vice Port Radar",
-      "first_seen": "2026-12-06T07:12:02+00:00",
-      "last_seen": "2026-12-24T20:20:42+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "gta-vi-tracker",
       "repo": "danmihai89/gta-vi-tracker",
       "url": "https://github.com/danmihai89/gta-vi-tracker",
       "updated": "2026-12-24T16:42:16Z",
       "description": "",
       "first_seen": "2026-12-23T15:08:04+00:00",
-      "last_seen": "2026-12-24T20:20:42+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6-ports-launcher",
-      "repo": "sugyua/gta6-ports-launcher",
-      "url": "https://github.com/sugyua/gta6-ports-launcher",
-      "updated": "2026-12-24T16:57:07Z",
-      "description": "",
-      "first_seen": "2026-12-19T18:52:02+00:00",
       "last_seen": "2026-12-24T20:20:42+00:00",
       "status": "candidate"
     },
@@ -136060,16 +136640,6 @@
       "updated": "2026-12-24T18:12:59Z",
       "description": "VINCØ: a free mod menu, mod loader and Lua platform for GTA VI story mode (Xbox build 1.0.2.1 on PC via VODKA). 70 built-in mods and parts, own hook. Single-player only, not for sale.",
       "first_seen": "2026-12-14T10:54:01+00:00",
-      "last_seen": "2026-12-24T20:20:42+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "Arsenal",
-      "repo": "lulualcides-sys/Arsenal",
-      "url": "https://github.com/lulualcides-sys/Arsenal",
-      "updated": "2026-12-24T17:47:32Z",
-      "description": "Tudo de bom ",
-      "first_seen": "2026-11-25T14:34:22+00:00",
       "last_seen": "2026-12-24T20:20:42+00:00",
       "status": "candidate"
     },
@@ -136460,16 +137030,6 @@
       "updated": "2026-12-24T02:28:55Z",
       "description": "GTA 6 Vice Trainer. In-game mod menu for LARP, Darner, and JustCity.",
       "first_seen": "2026-12-07T03:58:41+00:00",
-      "last_seen": "2026-12-24T07:03:31+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "VCnetwork",
-      "repo": "boink821-ux/VCnetwork",
-      "url": "https://github.com/boink821-ux/VCnetwork",
-      "updated": "2026-12-24T01:16:27Z",
-      "description": "",
-      "first_seen": "2026-12-23T07:29:21+00:00",
       "last_seen": "2026-12-24T07:03:31+00:00",
       "status": "candidate"
     },
@@ -137004,16 +137564,6 @@
       "status": "candidate"
     },
     {
-      "name": "garage-pro",
-      "repo": "fmdhost/garage-pro",
-      "url": "https://github.com/fmdhost/garage-pro",
-      "updated": "2026-12-22T19:16:10Z",
-      "description": "Garage Pro - a modified version of Save Garage by NotHGM (GPL-3.0)",
-      "first_seen": "2026-12-18T02:42:10+00:00",
-      "last_seen": "2026-12-22T21:06:05+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "WII-UU",
       "repo": "Stoppedwumm/WII-UU",
       "url": "https://github.com/Stoppedwumm/WII-UU",
@@ -137414,16 +137964,6 @@
       "status": "candidate"
     },
     {
-      "name": "m0-mod-menu",
-      "repo": "AntiDajjal/m0-mod-menu",
-      "url": "https://github.com/AntiDajjal/m0-mod-menu",
-      "updated": "2026-12-21T16:46:46Z",
-      "description": "M0 Mod Menu — Universal GTA VI PC Port Trainer & Mod Menu (Victory, Foxhunter, Darner, Vodka, Larp, Clancy & all PC ports) + DX12 Performance Booster, DLSS 5 & AMDNR 0.3.5.8",
-      "first_seen": "2026-12-07T15:01:42+00:00",
-      "last_seen": "2026-12-21T19:22:46+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "TEQUILA",
       "repo": "alexklaus0723-collab/TEQUILA",
       "url": "https://github.com/alexklaus0723-collab/TEQUILA",
@@ -137610,16 +138150,6 @@
       "updated": "2026-12-21T07:02:49Z",
       "description": "",
       "first_seen": "2026-11-30T12:14:38+00:00",
-      "last_seen": "2026-12-21T09:28:36+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "ps5-freesync-vrr-unlock",
-      "repo": "hadobedo/ps5-freesync-vrr-unlock",
-      "url": "https://github.com/hadobedo/ps5-freesync-vrr-unlock",
-      "updated": "2026-12-21T08:18:04Z",
-      "description": "Unlocks PS5 VRR for FreeSync monitors over HDMI 2.0(b) + VRR on FW 5.00 and older.",
-      "first_seen": "2026-12-21T09:28:36+00:00",
       "last_seen": "2026-12-21T09:28:36+00:00",
       "status": "candidate"
     },
@@ -138304,16 +138834,6 @@
       "status": "candidate"
     },
     {
-      "name": "ProductHunt-Statistic",
-      "repo": "nbox/ProductHunt-Statistic",
-      "url": "https://github.com/nbox/ProductHunt-Statistic",
-      "updated": "2026-12-19T23:32:20Z",
-      "description": "Daily Product Hunt launches archive + stats (auto-updated via GitHub Actions)",
-      "first_seen": "2026-12-19T14:39:57+00:00",
-      "last_seen": "2026-12-20T00:16:12+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "github-trending",
       "repo": "Amirrezaheydari81/github-trending",
       "url": "https://github.com/Amirrezaheydari81/github-trending",
@@ -138624,16 +139144,6 @@
       "status": "candidate"
     },
     {
-      "name": "dukkangames-port",
-      "repo": "Lhbsh12/dukkangames-port",
-      "url": "https://github.com/Lhbsh12/dukkangames-port",
-      "updated": "2026-12-18T22:17:00Z",
-      "description": "Dukkan Port — Bilingual (AR/EN) Dukkan Games fork of Whiskey (GPL-3.0)",
-      "first_seen": "2026-12-14T10:54:01+00:00",
-      "last_seen": "2026-12-19T02:38:53+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "gta6-save-manager",
       "repo": "derek114514/gta6-save-manager",
       "url": "https://github.com/derek114514/gta6-save-manager",
@@ -138900,16 +139410,6 @@
       "updated": "2026-12-17T18:20:21Z",
       "description": "",
       "first_seen": "2026-12-17T08:57:47+00:00",
-      "last_seen": "2026-12-18T02:42:10+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "ps5-gta6-rawaim",
-      "repo": "soldsawn/ps5-gta6-rawaim",
-      "url": "https://github.com/soldsawn/ps5-gta6-rawaim",
-      "updated": "2026-12-18T00:11:50Z",
-      "description": "PC-like Mouse & Keyboard support for GTA VI (PPSA38500) on jailbroken PS5 — true 1:1 raw mouse aim + automatic on-foot/vehicle/menu switching.",
-      "first_seen": "2026-11-29T03:38:53+00:00",
       "last_seen": "2026-12-18T02:42:10+00:00",
       "status": "candidate"
     },
@@ -146294,7 +146794,7 @@
     "status": "unparsed",
     "note": "External estimate; as_of is retrieval time, not publication time.",
     "first_observed": "2026-11-26T15:24:37+00:00",
-    "checked": "2026-12-25T14:28:33+00:00"
+    "checked": "2026-12-25T20:03:39+00:00"
   },
   "ledger": [
     {
@@ -567694,8 +568194,1133 @@
       },
       "prev": "4795f4669ea273f80c42e7e8a72c767e9156e121f855f61969ad1e0b0c1806d8",
       "hash": "900a9fd30a7fde39eb83dd5e34a409181aa0128fb014715b7c2b81d6fbc9ed7d"
+    },
+    {
+      "seq": 12213,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "project_changed",
+      "project": "blackwall",
+      "before": {
+        "name": "Blackwall",
+        "repo": "Blackwall-xs/blackwall-core",
+        "status": "unverified",
+        "score": {
+          "source": "",
+          "stage": 0,
+          "reported": 0,
+          "strict": 0,
+          "fps": null,
+          "minutes": null,
+          "control": false,
+          "confidence": "U · 未知",
+          "evidence_grade": "U",
+          "dimensions": {
+            "stage": null,
+            "fps": null,
+            "render": null,
+            "story": null,
+            "stability": null,
+            "control": null
+          },
+          "components": {},
+          "coverage": 0,
+          "url": "",
+          "note": "",
+          "missing": [
+            "无可评分证据"
+          ],
+          "halted": false,
+          "status": "unverified",
+          "eligible": false,
+          "policy": "6.0",
+          "playable": false,
+          "alternatives": []
+        },
+        "port": {
+          "stage": 0,
+          "verification": "self-reported",
+          "fps": 0,
+          "world": 0,
+          "playable": 0,
+          "gpu": [],
+          "reference_score": 1.6,
+          "reference_rank": null,
+          "archived": false,
+          "unavailable": false,
+          "story": 0,
+          "render": 0,
+          "stability": "unknown",
+          "tier": "watchlist",
+          "basedOn": [],
+          "url": "https://portwatch-vi.xyz/#effort-blackwall-core",
+          "note": "A large C++ compatibility layer for Xbox Series games with a PE loader, GDK shims, D3D12.X translation and a shader lifter. Its README says no game runs yet. All testing uses homemade test programs.",
+          "listing": "listed",
+          "source_health": "ok"
+        },
+        "repository": {
+          "pushed": "2026-12-23T18:01:45Z",
+          "archived": false,
+          "fork": false,
+          "repo": "Blackwall-xs/blackwall-core"
+        }
+      },
+      "after": {
+        "name": "Blackwall",
+        "repo": "Blackwall-xs/blackwall-core",
+        "status": "unverified",
+        "score": {
+          "source": "",
+          "stage": 0,
+          "reported": 0,
+          "strict": 0,
+          "fps": null,
+          "minutes": null,
+          "control": false,
+          "confidence": "U · 未知",
+          "evidence_grade": "U",
+          "dimensions": {
+            "stage": null,
+            "fps": null,
+            "render": null,
+            "story": null,
+            "stability": null,
+            "control": null
+          },
+          "components": {},
+          "coverage": 0,
+          "url": "",
+          "note": "",
+          "missing": [
+            "无可评分证据"
+          ],
+          "halted": false,
+          "status": "unverified",
+          "eligible": false,
+          "policy": "6.0",
+          "playable": false,
+          "alternatives": []
+        },
+        "port": {
+          "stage": 0,
+          "verification": "self-reported",
+          "fps": 0,
+          "world": 0,
+          "playable": 0,
+          "gpu": [],
+          "reference_score": 1.6,
+          "reference_rank": null,
+          "archived": false,
+          "unavailable": false,
+          "story": 0,
+          "render": 0,
+          "stability": "unknown",
+          "tier": "watchlist",
+          "basedOn": [],
+          "url": "https://portwatch-vi.xyz/#effort-blackwall-core",
+          "note": "A large C++ compatibility layer for Xbox Series games with a PE loader, GDK shims, D3D12.X translation and a shader lifter. Its README says no game runs yet. All testing uses homemade test programs.",
+          "listing": "listed",
+          "source_health": "ok"
+        },
+        "repository": {
+          "pushed": "2026-12-24T10:26:10Z",
+          "archived": false,
+          "fork": false,
+          "repo": "Blackwall-xs/blackwall-core"
+        }
+      },
+      "prev": "900a9fd30a7fde39eb83dd5e34a409181aa0128fb014715b7c2b81d6fbc9ed7d",
+      "hash": "8aff210f2a257b6a129c6165a8dbd4cf66e69d334e155e265fbce6e973d324b3"
+    },
+    {
+      "seq": 12214,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "project_changed",
+      "project": "strata",
+      "before": {
+        "name": "Strata",
+        "repo": "HyperExtendedReality/strata",
+        "status": "unverified",
+        "score": {
+          "source": "",
+          "stage": 0,
+          "reported": 0,
+          "strict": 0,
+          "fps": null,
+          "minutes": null,
+          "control": false,
+          "confidence": "U · 未知",
+          "evidence_grade": "U",
+          "dimensions": {
+            "stage": null,
+            "fps": null,
+            "render": null,
+            "story": null,
+            "stability": null,
+            "control": null
+          },
+          "components": {},
+          "coverage": 0,
+          "url": "",
+          "note": "",
+          "missing": [
+            "无可评分证据"
+          ],
+          "halted": false,
+          "status": "unverified",
+          "eligible": false,
+          "policy": "6.0",
+          "playable": false,
+          "alternatives": []
+        },
+        "port": {
+          "stage": 0,
+          "verification": "self-reported",
+          "fps": 0,
+          "world": 0,
+          "playable": 0,
+          "gpu": [],
+          "reference_score": 3.0,
+          "reference_rank": null,
+          "archived": false,
+          "unavailable": false,
+          "story": 0,
+          "render": 0,
+          "stability": "unknown",
+          "tier": "watchlist",
+          "basedOn": [],
+          "url": "https://portwatch-vi.xyz/#effort-strata",
+          "note": "A large Rust layer meant to run unpacked Xbox Series executables on PC through Vulkan. It has a PE loader, console DLL stand-ins and a shader translator. No game is shown running yet.",
+          "listing": "listed",
+          "source_health": "ok"
+        },
+        "repository": {
+          "pushed": "2026-12-20T06:46:43Z",
+          "archived": false,
+          "fork": false,
+          "repo": "HyperExtendedReality/strata"
+        }
+      },
+      "after": {
+        "name": "Strata",
+        "repo": "HyperExtendedReality/strata",
+        "status": "unverified",
+        "score": {
+          "source": "",
+          "stage": 0,
+          "reported": 0,
+          "strict": 0,
+          "fps": null,
+          "minutes": null,
+          "control": false,
+          "confidence": "U · 未知",
+          "evidence_grade": "U",
+          "dimensions": {
+            "stage": null,
+            "fps": null,
+            "render": null,
+            "story": null,
+            "stability": null,
+            "control": null
+          },
+          "components": {},
+          "coverage": 0,
+          "url": "",
+          "note": "",
+          "missing": [
+            "无可评分证据"
+          ],
+          "halted": false,
+          "status": "unverified",
+          "eligible": false,
+          "policy": "6.0",
+          "playable": false,
+          "alternatives": []
+        },
+        "port": {
+          "stage": 0,
+          "verification": "self-reported",
+          "fps": 0,
+          "world": 0,
+          "playable": 0,
+          "gpu": [],
+          "reference_score": 3.0,
+          "reference_rank": null,
+          "archived": false,
+          "unavailable": false,
+          "story": 0,
+          "render": 0,
+          "stability": "unknown",
+          "tier": "watchlist",
+          "basedOn": [],
+          "url": "https://portwatch-vi.xyz/#effort-strata",
+          "note": "A large Rust layer meant to run unpacked Xbox Series executables on PC through Vulkan. It has a PE loader, console DLL stand-ins and a shader translator. No game is shown running yet.",
+          "listing": "listed",
+          "source_health": "ok"
+        },
+        "repository": {
+          "pushed": "2026-12-25T01:14:24Z",
+          "archived": false,
+          "fork": false,
+          "repo": "HyperExtendedReality/strata"
+        }
+      },
+      "prev": "8aff210f2a257b6a129c6165a8dbd4cf66e69d334e155e265fbce6e973d324b3",
+      "hash": "0bcb58f6e9e1a0bebe90b0ff5814c7e6bb3d4900d138e774828d72582048305c"
+    },
+    {
+      "seq": 12215,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "candidate",
+      "project": "JanePole1/vodka-continued-gta6",
+      "before": null,
+      "after": {
+        "name": "vodka-continued-gta6",
+        "repo": "JanePole1/vodka-continued-gta6",
+        "url": "https://github.com/JanePole1/vodka-continued-gta6",
+        "updated": "2026-12-25T18:50:07Z",
+        "description": "Vodka Continued: a maintained version of VODKA by skuza, with lower memory use and a new launcher.",
+        "first_seen": "2026-12-25T20:03:39+00:00",
+        "last_seen": "2026-12-25T20:03:39+00:00",
+        "status": "candidate"
+      },
+      "prev": "0bcb58f6e9e1a0bebe90b0ff5814c7e6bb3d4900d138e774828d72582048305c",
+      "hash": "894b460995bea59e370d3a4ffe261debb312e112731f174183859527025fe294"
+    },
+    {
+      "seq": 12216,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "candidate",
+      "project": "truezardfadilah/gta6-vodka-port",
+      "before": null,
+      "after": {
+        "name": "gta6-vodka-port",
+        "repo": "truezardfadilah/gta6-vodka-port",
+        "url": "https://github.com/truezardfadilah/gta6-vodka-port",
+        "updated": "2026-12-25T17:25:44Z",
+        "description": "Vodka Launcher is a cross-platform PC launcher and modding platform for Grand Theft Auto VI. It provides game installation and launch management, a mod manager with dependency resolution, profiles, version control, resumable downloads, a plugin API, and a themeable ImGui UI. Built in C++20/CMake. No",
+        "first_seen": "2026-12-25T20:03:39+00:00",
+        "last_seen": "2026-12-25T20:03:39+00:00",
+        "status": "candidate"
+      },
+      "prev": "894b460995bea59e370d3a4ffe261debb312e112731f174183859527025fe294",
+      "hash": "a97808e145b13954859938ccd59a2e272fd8f3cd342ee696dce4720bc574d89c"
+    },
+    {
+      "seq": 12217,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "candidate",
+      "project": "zeussex16/raki",
+      "before": null,
+      "after": {
+        "name": "raki",
+        "repo": "zeussex16/raki",
+        "url": "https://github.com/zeussex16/raki",
+        "updated": "2026-12-25T16:16:44Z",
+        "description": "An enhanced and further optimized GTA 6 PC port built on the VODKA framework.",
+        "first_seen": "2026-12-25T20:03:39+00:00",
+        "last_seen": "2026-12-25T20:03:39+00:00",
+        "status": "candidate"
+      },
+      "prev": "a97808e145b13954859938ccd59a2e272fd8f3cd342ee696dce4720bc574d89c",
+      "hash": "9eb254a9404053efdd6fe94a2a75e04528c307c44159d96a9e8f75202ec0043f"
+    },
+    {
+      "seq": 12218,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "candidate",
+      "project": "vsajjadx/VI",
+      "before": null,
+      "after": {
+        "name": "VI",
+        "repo": "vsajjadx/VI",
+        "url": "https://github.com/vsajjadx/VI",
+        "updated": "2026-12-25T20:03:01Z",
+        "description": "VI v1.2.7.9 for Windows x64 and NVIDIA GPUs supports compatible Xbox Series 1.0.2.1 game files, automatic engine selection, GTX mode, pipeline preparation, Lemon frame generation, live DualSense speaker controls and optional VI Trainer integration.",
+        "first_seen": "2026-12-25T20:03:39+00:00",
+        "last_seen": "2026-12-25T20:03:39+00:00",
+        "status": "candidate"
+      },
+      "prev": "9eb254a9404053efdd6fe94a2a75e04528c307c44159d96a9e8f75202ec0043f",
+      "hash": "68ff00b98a0728988fd931f124fcf0d2edbeaf89f15f234c8ecbc199b71120f9"
+    },
+    {
+      "seq": 12219,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "event",
+      "project": "HyperExtendedReality/strata",
+      "before": null,
+      "after": {
+        "id": "1d2010215ccbeebd1def",
+        "source": "GitHub commit",
+        "title": "gpu, shader, hle: render the title world, fix memory corruption, cut CPU cost",
+        "when": "2026-12-25T01:13:47Z",
+        "url": "https://github.com/HyperExtendedReality/strata/commit/0247fa754032c1d7ed24d453859bfdbab6fe7e36",
+        "project": "HyperExtendedReality/strata",
+        "category": "图形",
+        "note": "",
+        "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+        "first_seen": "2026-12-25T20:03:39+00:00"
+      },
+      "prev": "68ff00b98a0728988fd931f124fcf0d2edbeaf89f15f234c8ecbc199b71120f9",
+      "hash": "396d190fae9677f304f41a37902f32fbd7d0b51fd9dea8302a44eff4cc05ad84"
+    },
+    {
+      "seq": 12220,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "event",
+      "project": "Blackwall-xs/blackwall-core",
+      "before": null,
+      "after": {
+        "id": "734c147d6cea4ba73696",
+        "source": "GitHub commit",
+        "title": "d3d12_xs: guard root-signature serializer driver calls with the PSO SEH guard (#1190)",
+        "when": "2026-12-24T10:26:08Z",
+        "url": "https://github.com/Blackwall-xs/blackwall-core/commit/d230d19a1dbebe40cc215d63eec6475646743a4e",
+        "project": "Blackwall-xs/blackwall-core",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-25T20:03:39+00:00"
+      },
+      "prev": "396d190fae9677f304f41a37902f32fbd7d0b51fd9dea8302a44eff4cc05ad84",
+      "hash": "f6405f7bd5df5445e930bcdd0b469455ffd71ae28276c4cb1b1f27bce25c3a55"
+    },
+    {
+      "seq": 12221,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "event",
+      "project": "Blackwall-xs/blackwall-core",
+      "before": null,
+      "after": {
+        "id": "2bcadb904576a5ffec42",
+        "source": "GitHub commit",
+        "title": "shader: lower helper-lane loop exit tests over a wave reduction (#1187)",
+        "when": "2026-12-24T08:52:27Z",
+        "url": "https://github.com/Blackwall-xs/blackwall-core/commit/29bac9bb6701d4be83f24b247d24ec64b11c5f7f",
+        "project": "Blackwall-xs/blackwall-core",
+        "category": "图形",
+        "note": "",
+        "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+        "first_seen": "2026-12-25T20:03:39+00:00"
+      },
+      "prev": "f6405f7bd5df5445e930bcdd0b469455ffd71ae28276c4cb1b1f27bce25c3a55",
+      "hash": "066c7308205eff98b2862b119e616361120720506576a6dec60ecb388e926c9c"
+    },
+    {
+      "seq": 12222,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "event",
+      "project": "Blackwall-xs/blackwall-core",
+      "before": null,
+      "after": {
+        "id": "5e9c700a1dcb209a5e74",
+        "source": "GitHub commit",
+        "title": "Conformance: add a record-baseline mode that regenerates the checked-in findings baseline (#1161) (#1183)",
+        "when": "2026-12-24T08:24:03Z",
+        "url": "https://github.com/Blackwall-xs/blackwall-core/commit/f540ecea129f196d7f82d63dd328c1d3f5b4f4cb",
+        "project": "Blackwall-xs/blackwall-core",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-25T20:03:39+00:00"
+      },
+      "prev": "066c7308205eff98b2862b119e616361120720506576a6dec60ecb388e926c9c",
+      "hash": "f120e1b5f4d2d7f170b5e4672b9ccb25a27759b9d626676dc461aae08e615273"
+    },
+    {
+      "seq": 12223,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "event",
+      "project": "Blackwall-xs/blackwall-core",
+      "before": null,
+      "after": {
+        "id": "f37390ca5dbec0b1409b",
+        "source": "GitHub commit",
+        "title": "io: route title writes through the Win32 file APIs into the per-user save root and journal them (#1184)",
+        "when": "2026-12-24T08:08:50Z",
+        "url": "https://github.com/Blackwall-xs/blackwall-core/commit/521983b26ee982885dbb5e7d7c68dddffa1e05aa",
+        "project": "Blackwall-xs/blackwall-core",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-25T20:03:39+00:00"
+      },
+      "prev": "f120e1b5f4d2d7f170b5e4672b9ccb25a27759b9d626676dc461aae08e615273",
+      "hash": "0ccd427d98a8303c65055fbf79b7adc90de8517759695aa8a68428cdef332373"
+    },
+    {
+      "seq": 12224,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "event",
+      "project": "Blackwall-xs/blackwall-core",
+      "before": null,
+      "after": {
+        "id": "fa4a79690bef6eec310b",
+        "source": "GitHub commit",
+        "title": "gpu: build host graphics PSOs at device creation from the recorded pipeline book (Closes #1149) (#1188)",
+        "when": "2026-12-24T07:58:03Z",
+        "url": "https://github.com/Blackwall-xs/blackwall-core/commit/8266283f350dc354c58550c9ff2263b64f03e8ca",
+        "project": "Blackwall-xs/blackwall-core",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-25T20:03:39+00:00"
+      },
+      "prev": "0ccd427d98a8303c65055fbf79b7adc90de8517759695aa8a68428cdef332373",
+      "hash": "37c6b1d31e1d0f05e1a6f1183cf27ab59af8e813bd5783822fed481578b61259"
+    },
+    {
+      "seq": 12225,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "event",
+      "project": "Blackwall-xs/blackwall-core",
+      "before": null,
+      "after": {
+        "id": "f165aedb911eb2a08ef4",
+        "source": "GitHub commit",
+        "title": "CI: compare each Stage 4 bench report against a retained reference report with the diff tool (#1181)",
+        "when": "2026-12-24T07:47:41Z",
+        "url": "https://github.com/Blackwall-xs/blackwall-core/commit/fe2c3fb703ae0cb933098eb8fd2e60754590512e",
+        "project": "Blackwall-xs/blackwall-core",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-25T20:03:39+00:00"
+      },
+      "prev": "37c6b1d31e1d0f05e1a6f1183cf27ab59af8e813bd5783822fed481578b61259",
+      "hash": "d120da2204aaa8f36f9d1f2dae22e5e0626a4de3c3f8f117fa1cdf8b19340ef1"
+    },
+    {
+      "seq": 12226,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "event",
+      "project": "Blackwall-xs/blackwall-core",
+      "before": null,
+      "after": {
+        "id": "b64b1a1391a193375dff",
+        "source": "GitHub commit",
+        "title": "Bench: stamp host runtime identity and build identity in the Stage 4 report (Closes #1158) (#1185)",
+        "when": "2026-12-24T07:37:56Z",
+        "url": "https://github.com/Blackwall-xs/blackwall-core/commit/9fbab131ff28abf744ecc499e50decf6737507fc",
+        "project": "Blackwall-xs/blackwall-core",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-25T20:03:39+00:00"
+      },
+      "prev": "d120da2204aaa8f36f9d1f2dae22e5e0626a4de3c3f8f117fa1cdf8b19340ef1",
+      "hash": "807d23227168c6aa645dce4120be95eaee9b5b3954b16014c94e0420041a07fa"
+    },
+    {
+      "seq": 12227,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "event",
+      "project": "Blackwall-xs/blackwall-core",
+      "before": null,
+      "after": {
+        "id": "bc95b549b2ae26cc9cff",
+        "source": "GitHub commit",
+        "title": "gameinput: answer the offline-answerable device slots with the default switch unset (#1182)",
+        "when": "2026-12-24T07:30:07Z",
+        "url": "https://github.com/Blackwall-xs/blackwall-core/commit/af18b723f26f320cb422b6a41226a2a5a8aaf376",
+        "project": "Blackwall-xs/blackwall-core",
+        "category": "玩法",
+        "note": "",
+        "analysis": "涉及交互或任务；需要可重复的实机证据。",
+        "first_seen": "2026-12-25T20:03:39+00:00"
+      },
+      "prev": "807d23227168c6aa645dce4120be95eaee9b5b3954b16014c94e0420041a07fa",
+      "hash": "88d9e551f5769cb5d4caeec19e00a2356596b80af9846f8c9d6cdd87f41957bf"
+    },
+    {
+      "seq": 12228,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "event",
+      "project": "Blackwall-xs/blackwall-core",
+      "before": null,
+      "after": {
+        "id": "a49d898c2c908bb6ef53",
+        "source": "GitHub commit",
+        "title": "boot: resolve the warm cache and pipeline book directory from the title profile and run directory by default (#1186)",
+        "when": "2026-12-24T07:20:52Z",
+        "url": "https://github.com/Blackwall-xs/blackwall-core/commit/d878f26325a2046652a8c3c2b4af0324d38f56ba",
+        "project": "Blackwall-xs/blackwall-core",
+        "category": "启动",
+        "note": "",
+        "analysis": "涉及启动或界面；不能证明进入可操控世界。",
+        "first_seen": "2026-12-25T20:03:39+00:00"
+      },
+      "prev": "88d9e551f5769cb5d4caeec19e00a2356596b80af9846f8c9d6cdd87f41957bf",
+      "hash": "8cc92f9bc4dcc4ed5a80957a172c0ef257f03684708368f8b4248621d0a8685d"
+    },
+    {
+      "seq": 12229,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "event",
+      "project": "Blackwall-xs/blackwall-core",
+      "before": null,
+      "after": {
+        "id": "ae5a6fc039fb374ea59b",
+        "source": "GitHub commit",
+        "title": "Pipeline: add opt-in VS digest skip and dump diagnostic switches (#1148)",
+        "when": "2026-12-24T06:17:22Z",
+        "url": "https://github.com/Blackwall-xs/blackwall-core/commit/ec46cd8644cc766c5d9d3dc9f4f5403768dabe58",
+        "project": "Blackwall-xs/blackwall-core",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-25T20:03:39+00:00"
+      },
+      "prev": "8cc92f9bc4dcc4ed5a80957a172c0ef257f03684708368f8b4248621d0a8685d",
+      "hash": "8084151936799aec3685ca7942e4eae824f71696c13dadffeafa41925fdf42da"
+    },
+    {
+      "seq": 12230,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "event",
+      "project": "Blackwall-xs/blackwall-core",
+      "before": null,
+      "after": {
+        "id": "67bb00e0d74dcbc875aa",
+        "source": "GitHub commit",
+        "title": "d3d12_xs: latch device removal from pipeline-compile paths into removal record and boot report (#1146)",
+        "when": "2026-12-24T05:33:07Z",
+        "url": "https://github.com/Blackwall-xs/blackwall-core/commit/5c97c002025e219c6b001debf5b5c9134b5a72b7",
+        "project": "Blackwall-xs/blackwall-core",
+        "category": "启动",
+        "note": "",
+        "analysis": "涉及启动或界面；不能证明进入可操控世界。",
+        "first_seen": "2026-12-25T20:03:39+00:00"
+      },
+      "prev": "8084151936799aec3685ca7942e4eae824f71696c13dadffeafa41925fdf42da",
+      "hash": "4e777a823a80192232f19efc9d104ecd2c7773e8b085104d7c7a6236413ab9f6"
+    },
+    {
+      "seq": 12231,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "event",
+      "project": "Blackwall-xs/blackwall-core",
+      "before": null,
+      "after": {
+        "id": "355854772ef9cdd1d792",
+        "source": "GitHub commit",
+        "title": "Bench: add a cross-build Stage 4 report diff tool for run-to-run regression tracking (#1144)",
+        "when": "2026-12-24T05:12:46Z",
+        "url": "https://github.com/Blackwall-xs/blackwall-core/commit/1ec2e6db1209c8b75e14fb018da5666b1ad4f2bd",
+        "project": "Blackwall-xs/blackwall-core",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-25T20:03:39+00:00"
+      },
+      "prev": "4e777a823a80192232f19efc9d104ecd2c7773e8b085104d7c7a6236413ab9f6",
+      "hash": "2dc3c1977385b5dd4d23fa55a25bba862e1fd88117fe5fb65bb5bedab60e39c7"
+    },
+    {
+      "seq": 12232,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "event",
+      "project": "Blackwall-xs/blackwall-core",
+      "before": null,
+      "after": {
+        "id": "97a6359210eb3ad55be9",
+        "source": "GitHub commit",
+        "title": "Pipeline: persist the full pipeline state description and host identity in the pipeline book and build compute PSOs at device creation (#1140)",
+        "when": "2026-12-24T04:58:24Z",
+        "url": "https://github.com/Blackwall-xs/blackwall-core/commit/ffac79f0f3a4e5fcfae914e8b0e349cd791af7b2",
+        "project": "Blackwall-xs/blackwall-core",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-25T20:03:39+00:00"
+      },
+      "prev": "2dc3c1977385b5dd4d23fa55a25bba862e1fd88117fe5fb65bb5bedab60e39c7",
+      "hash": "a4a5c870f653ee09a73a2c7486000b17439ae9dcc630555734764742d493c551"
+    },
+    {
+      "seq": 12233,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "event",
+      "project": "Blackwall-xs/blackwall-core",
+      "before": null,
+      "after": {
+        "id": "d41b47800b8ccb110b6b",
+        "source": "GitHub commit",
+        "title": "Golden frames: add format-parity scenes and 16-bit PPM compare support (issue #1117) (#1145)",
+        "when": "2026-12-24T04:48:33Z",
+        "url": "https://github.com/Blackwall-xs/blackwall-core/commit/4def5481a2298ed7c0896d8b7e81059fcc6eab20",
+        "project": "Blackwall-xs/blackwall-core",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-25T20:03:39+00:00"
+      },
+      "prev": "a4a5c870f653ee09a73a2c7486000b17439ae9dcc630555734764742d493c551",
+      "hash": "b629988daf9be448fe594c6084a75fd6fb319e5532e7f3241630b22a980763eb"
+    },
+    {
+      "seq": 12234,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "event",
+      "project": "Blackwall-xs/blackwall-core",
+      "before": null,
+      "after": {
+        "id": "a5d12354769da0e9773e",
+        "source": "GitHub commit",
+        "title": "Audio: run the title XAudio2 effect chain guest-side when the host engine refuses the chain (#1137)",
+        "when": "2026-12-24T04:36:55Z",
+        "url": "https://github.com/Blackwall-xs/blackwall-core/commit/0f88e09954223ac177c3580b0d3f63457b61b50c",
+        "project": "Blackwall-xs/blackwall-core",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-25T20:03:39+00:00"
+      },
+      "prev": "b629988daf9be448fe594c6084a75fd6fb319e5532e7f3241630b22a980763eb",
+      "hash": "f8c2167acc4d755d818e2cb70aa99cf7d2a36e5797e0ed75ad68c078b990e2de"
+    },
+    {
+      "seq": 12235,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "event",
+      "project": "Blackwall-xs/blackwall-core",
+      "before": null,
+      "after": {
+        "id": "8aa26c1de568e04d314c",
+        "source": "GitHub commit",
+        "title": "Diagnostics: keep every matched crash class in the classification events list (#1106) (#1136)",
+        "when": "2026-12-24T04:26:20Z",
+        "url": "https://github.com/Blackwall-xs/blackwall-core/commit/a6b712f03b09e16ef89c0f7cd02612cc4b0be9a0",
+        "project": "Blackwall-xs/blackwall-core",
+        "category": "稳定性",
+        "note": "",
+        "analysis": "涉及运行稳定性；需要核对持续时长及是否发生崩溃。",
+        "first_seen": "2026-12-25T20:03:39+00:00"
+      },
+      "prev": "f8c2167acc4d755d818e2cb70aa99cf7d2a36e5797e0ed75ad68c078b990e2de",
+      "hash": "31a5eafdb65ee0f07d157d4cb990e6fad4c3240689773a5ae8af8f6f05faf2bb"
+    },
+    {
+      "seq": 12236,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "event",
+      "project": "Blackwall-xs/blackwall-core",
+      "before": null,
+      "after": {
+        "id": "56132e35e946795b7809",
+        "source": "GitHub commit",
+        "title": "Build: stamp a real build identity into CMake and every evidence artifact (#1138)",
+        "when": "2026-12-24T04:18:07Z",
+        "url": "https://github.com/Blackwall-xs/blackwall-core/commit/cca69ee444fcd1cf3ecaf36178137f39ae9fc35f",
+        "project": "Blackwall-xs/blackwall-core",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-25T20:03:39+00:00"
+      },
+      "prev": "31a5eafdb65ee0f07d157d4cb990e6fad4c3240689773a5ae8af8f6f05faf2bb",
+      "hash": "3edb972b4e0bce42f04a33e5326f4e41a5ab9c70e3b335d2a8daea285a24f550"
+    },
+    {
+      "seq": 12237,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "event",
+      "project": "Blackwall-xs/blackwall-core",
+      "before": null,
+      "after": {
+        "id": "c557ebb6d1f78c19d7c1",
+        "source": "GitHub commit",
+        "title": "d3d12_xs: translate a mirrored title-memory descriptor handle through the mirror guest range (Closes #1103) (#1139)",
+        "when": "2026-12-24T04:03:16Z",
+        "url": "https://github.com/Blackwall-xs/blackwall-core/commit/4aa3c6d2c98697180c57a01fd686b6ddade7e725",
+        "project": "Blackwall-xs/blackwall-core",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-25T20:03:39+00:00"
+      },
+      "prev": "3edb972b4e0bce42f04a33e5326f4e41a5ab9c70e3b335d2a8daea285a24f550",
+      "hash": "d5e282da72d6ae215f954fa75946a95023c876025f123a994849ce20a1eece07"
+    },
+    {
+      "seq": 12238,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "event",
+      "project": "Blackwall-xs/blackwall-core",
+      "before": null,
+      "after": {
+        "id": "02e31bba521b7873b539",
+        "source": "GitHub PR",
+        "title": "d3d12_xs: guard root-signature serializer driver calls with the PSO SEH guard",
+        "when": "2026-12-24T10:26:11Z",
+        "url": "https://github.com/Blackwall-xs/blackwall-core/pull/1190",
+        "project": "Blackwall-xs/blackwall-core",
+        "category": "开发动态",
+        "note": "PR merged · 提案或合并记录，不等于实测突破",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-25T20:03:39+00:00"
+      },
+      "prev": "d5e282da72d6ae215f954fa75946a95023c876025f123a994849ce20a1eece07",
+      "hash": "c4eeb5ed9880dd8deef760f5739a27ec94d8d4808d59ab72560eb9e1e65595e8"
+    },
+    {
+      "seq": 12239,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "event",
+      "project": "Blackwall-xs/blackwall-core",
+      "before": null,
+      "after": {
+        "id": "88ca87027fbdfd0a856f",
+        "source": "GitHub PR",
+        "title": "shader: lower helper-lane loop exit tests over a wave reduction",
+        "when": "2026-12-24T08:52:30Z",
+        "url": "https://github.com/Blackwall-xs/blackwall-core/pull/1187",
+        "project": "Blackwall-xs/blackwall-core",
+        "category": "图形",
+        "note": "PR merged · 提案或合并记录，不等于实测突破",
+        "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+        "first_seen": "2026-12-25T20:03:39+00:00"
+      },
+      "prev": "c4eeb5ed9880dd8deef760f5739a27ec94d8d4808d59ab72560eb9e1e65595e8",
+      "hash": "267a1ca56aa8cf144d4445334fcad4b06e7d4e3b486d3af228772c8429c9bc9e"
+    },
+    {
+      "seq": 12240,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "event",
+      "project": "Blackwall-xs/blackwall-core",
+      "before": null,
+      "after": {
+        "id": "16dc08b2f16f7fbacca5",
+        "source": "GitHub PR",
+        "title": "Conformance: add a record-baseline mode that regenerates the checked-in findings baseline",
+        "when": "2026-12-24T08:24:05Z",
+        "url": "https://github.com/Blackwall-xs/blackwall-core/pull/1183",
+        "project": "Blackwall-xs/blackwall-core",
+        "category": "开发动态",
+        "note": "PR merged · 提案或合并记录，不等于实测突破",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-25T20:03:39+00:00"
+      },
+      "prev": "267a1ca56aa8cf144d4445334fcad4b06e7d4e3b486d3af228772c8429c9bc9e",
+      "hash": "770b4e921586eaf5fccad9529c225e96afcfd197e15bf8ba883f419999337ce0"
+    },
+    {
+      "seq": 12241,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "event",
+      "project": "Blackwall-xs/blackwall-core",
+      "before": null,
+      "after": {
+        "id": "8aef5a24c56865b07435",
+        "source": "GitHub PR",
+        "title": "io: route title writes through the Win32 file APIs into the per-user save root and journal them",
+        "when": "2026-12-24T08:08:53Z",
+        "url": "https://github.com/Blackwall-xs/blackwall-core/pull/1184",
+        "project": "Blackwall-xs/blackwall-core",
+        "category": "开发动态",
+        "note": "PR merged · 提案或合并记录，不等于实测突破",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-25T20:03:39+00:00"
+      },
+      "prev": "770b4e921586eaf5fccad9529c225e96afcfd197e15bf8ba883f419999337ce0",
+      "hash": "c7ec35903a4b89f240916b73d5b3f430459dcd3c87e4fe6a6ef89ce5c704af26"
+    },
+    {
+      "seq": 12242,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "event",
+      "project": "Blackwall-xs/blackwall-core",
+      "before": null,
+      "after": {
+        "id": "23ba9cdfeee446923bdb",
+        "source": "GitHub PR",
+        "title": "gpu: build host graphics PSOs at device creation from the recorded pipeline book",
+        "when": "2026-12-24T07:58:06Z",
+        "url": "https://github.com/Blackwall-xs/blackwall-core/pull/1188",
+        "project": "Blackwall-xs/blackwall-core",
+        "category": "开发动态",
+        "note": "PR merged · 提案或合并记录，不等于实测突破",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-25T20:03:39+00:00"
+      },
+      "prev": "c7ec35903a4b89f240916b73d5b3f430459dcd3c87e4fe6a6ef89ce5c704af26",
+      "hash": "b578178eb42ba57e6dcea2d3a884713cc4f6a7da42659ac1a83d0d904981dd0a"
+    },
+    {
+      "seq": 12243,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "event",
+      "project": "Blackwall-xs/blackwall-core",
+      "before": null,
+      "after": {
+        "id": "6b768b19434ea3cc3820",
+        "source": "GitHub PR",
+        "title": "CI: compare each Stage 4 bench report against a retained reference report with the diff tool",
+        "when": "2026-12-24T07:47:43Z",
+        "url": "https://github.com/Blackwall-xs/blackwall-core/pull/1181",
+        "project": "Blackwall-xs/blackwall-core",
+        "category": "开发动态",
+        "note": "PR merged · 提案或合并记录，不等于实测突破",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-25T20:03:39+00:00"
+      },
+      "prev": "b578178eb42ba57e6dcea2d3a884713cc4f6a7da42659ac1a83d0d904981dd0a",
+      "hash": "c350ba87b1727b0a9966c73f0ac876cb8829589453d420903cdd83e86947c569"
+    },
+    {
+      "seq": 12244,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "event",
+      "project": "Blackwall-xs/blackwall-core",
+      "before": null,
+      "after": {
+        "id": "984f919e05384e4d6d80",
+        "source": "GitHub PR",
+        "title": "Bench: stamp adapter driver version, D3D12Core and Agility SDK version and build identity in the Stage 4 report",
+        "when": "2026-12-24T07:37:59Z",
+        "url": "https://github.com/Blackwall-xs/blackwall-core/pull/1185",
+        "project": "Blackwall-xs/blackwall-core",
+        "category": "开发动态",
+        "note": "PR merged · 提案或合并记录，不等于实测突破",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-25T20:03:39+00:00"
+      },
+      "prev": "c350ba87b1727b0a9966c73f0ac876cb8829589453d420903cdd83e86947c569",
+      "hash": "bf7002bf940a8ecf2c8b4102e3e934f1c82e8340996cbb3fdf58442f955e08b3"
+    },
+    {
+      "seq": 12245,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "event",
+      "project": "Blackwall-xs/blackwall-core",
+      "before": null,
+      "after": {
+        "id": "12c59dfb2e3205362ecc",
+        "source": "GitHub PR",
+        "title": "gameinput: answer the offline-answerable device slots with the default switch unset",
+        "when": "2026-12-24T07:30:10Z",
+        "url": "https://github.com/Blackwall-xs/blackwall-core/pull/1182",
+        "project": "Blackwall-xs/blackwall-core",
+        "category": "玩法",
+        "note": "PR merged · 提案或合并记录，不等于实测突破",
+        "analysis": "涉及交互或任务；需要可重复的实机证据。",
+        "first_seen": "2026-12-25T20:03:39+00:00"
+      },
+      "prev": "bf7002bf940a8ecf2c8b4102e3e934f1c82e8340996cbb3fdf58442f955e08b3",
+      "hash": "ee585266d3cbe570d5f95dad66f6dea133b6e4964716de85e92dfc6d52e119b3"
+    },
+    {
+      "seq": 12246,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "event",
+      "project": "Blackwall-xs/blackwall-core",
+      "before": null,
+      "after": {
+        "id": "334a86cfe6fc758428c2",
+        "source": "GitHub PR",
+        "title": "boot: resolve the warm cache and pipeline book directory from the title profile and run directory by default",
+        "when": "2026-12-24T07:20:55Z",
+        "url": "https://github.com/Blackwall-xs/blackwall-core/pull/1186",
+        "project": "Blackwall-xs/blackwall-core",
+        "category": "启动",
+        "note": "PR merged · 提案或合并记录，不等于实测突破",
+        "analysis": "涉及启动或界面；不能证明进入可操控世界。",
+        "first_seen": "2026-12-25T20:03:39+00:00"
+      },
+      "prev": "ee585266d3cbe570d5f95dad66f6dea133b6e4964716de85e92dfc6d52e119b3",
+      "hash": "a9a896651e223e9983c18ebf9e0ca4c89e2126bccb64b3bdbcc3a29ea43cd9bd"
+    },
+    {
+      "seq": 12247,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "event",
+      "project": "Blackwall-xs/blackwall-core",
+      "before": null,
+      "after": {
+        "id": "421484b08fc1f181abe5",
+        "source": "GitHub PR",
+        "title": "Pipeline: add opt-in VS digest skip/dump diagnostic switches",
+        "when": "2026-12-24T06:17:25Z",
+        "url": "https://github.com/Blackwall-xs/blackwall-core/pull/1148",
+        "project": "Blackwall-xs/blackwall-core",
+        "category": "开发动态",
+        "note": "PR merged · 提案或合并记录，不等于实测突破",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-25T20:03:39+00:00"
+      },
+      "prev": "a9a896651e223e9983c18ebf9e0ca4c89e2126bccb64b3bdbcc3a29ea43cd9bd",
+      "hash": "be449d57ac1f05ad6259855e45b40ca148e73741e7a682220a96d106ff91da12"
+    },
+    {
+      "seq": 12248,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "event",
+      "project": "Blackwall-xs/blackwall-core",
+      "before": null,
+      "after": {
+        "id": "855e3d985f0f8c636b8e",
+        "source": "GitHub PR",
+        "title": "d3d12_xs: latch device removal from pipeline-compile paths into removal record and boot report",
+        "when": "2026-12-24T05:33:10Z",
+        "url": "https://github.com/Blackwall-xs/blackwall-core/pull/1146",
+        "project": "Blackwall-xs/blackwall-core",
+        "category": "启动",
+        "note": "PR merged · 提案或合并记录，不等于实测突破",
+        "analysis": "涉及启动或界面；不能证明进入可操控世界。",
+        "first_seen": "2026-12-25T20:03:39+00:00"
+      },
+      "prev": "be449d57ac1f05ad6259855e45b40ca148e73741e7a682220a96d106ff91da12",
+      "hash": "3af64c63b82b274d8bfcc5f19d9994545132f78bad448d6a452f59a2a0f46b6d"
+    },
+    {
+      "seq": 12249,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "event",
+      "project": "Blackwall-xs/blackwall-core",
+      "before": null,
+      "after": {
+        "id": "c8c8440771925d1146f9",
+        "source": "GitHub PR",
+        "title": "Bench: add a cross-build Stage 4 report diff tool for run-to-run regression tracking",
+        "when": "2026-12-24T05:12:49Z",
+        "url": "https://github.com/Blackwall-xs/blackwall-core/pull/1144",
+        "project": "Blackwall-xs/blackwall-core",
+        "category": "开发动态",
+        "note": "PR merged · 提案或合并记录，不等于实测突破",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-25T20:03:39+00:00"
+      },
+      "prev": "3af64c63b82b274d8bfcc5f19d9994545132f78bad448d6a452f59a2a0f46b6d",
+      "hash": "ec43a139cb6125f835b7afd061a8438a9105854b7235767476473da5064f826f"
+    },
+    {
+      "seq": 12250,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "event",
+      "project": "Blackwall-xs/blackwall-core",
+      "before": null,
+      "after": {
+        "id": "621c601d8f9ebba5176d",
+        "source": "GitHub PR",
+        "title": "Pipeline: persist the full pipeline state description and host identity in the pipeline book and build compute PSOs at device creation",
+        "when": "2026-12-24T04:58:27Z",
+        "url": "https://github.com/Blackwall-xs/blackwall-core/pull/1140",
+        "project": "Blackwall-xs/blackwall-core",
+        "category": "开发动态",
+        "note": "PR merged · 提案或合并记录，不等于实测突破",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-25T20:03:39+00:00"
+      },
+      "prev": "ec43a139cb6125f835b7afd061a8438a9105854b7235767476473da5064f826f",
+      "hash": "4eebe3bcb18a5333e657af6af027a0e8cd7af0066c0867e907d9b148fc34fc85"
+    },
+    {
+      "seq": 12251,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "event",
+      "project": "Blackwall-xs/blackwall-core",
+      "before": null,
+      "after": {
+        "id": "146e68bd18e743ea22cb",
+        "source": "GitHub PR",
+        "title": "Golden frames: add format-parity scenes and 16-bit compare support beyond two 8-bit fixtures",
+        "when": "2026-12-24T04:48:35Z",
+        "url": "https://github.com/Blackwall-xs/blackwall-core/pull/1145",
+        "project": "Blackwall-xs/blackwall-core",
+        "category": "开发动态",
+        "note": "PR merged · 提案或合并记录，不等于实测突破",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-25T20:03:39+00:00"
+      },
+      "prev": "4eebe3bcb18a5333e657af6af027a0e8cd7af0066c0867e907d9b148fc34fc85",
+      "hash": "517dcfd67b091a1ae740860dd4e3b00c9e828c0cff9521ceb279509df6f5b69c"
+    },
+    {
+      "seq": 12252,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "event",
+      "project": "Blackwall-xs/blackwall-core",
+      "before": null,
+      "after": {
+        "id": "3fbb4bebab92627d689d",
+        "source": "GitHub PR",
+        "title": "Audio: run the title XAudio2 effect chain guest-side when the host engine refuses the chain",
+        "when": "2026-12-24T04:36:58Z",
+        "url": "https://github.com/Blackwall-xs/blackwall-core/pull/1137",
+        "project": "Blackwall-xs/blackwall-core",
+        "category": "开发动态",
+        "note": "PR merged · 提案或合并记录，不等于实测突破",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-25T20:03:39+00:00"
+      },
+      "prev": "517dcfd67b091a1ae740860dd4e3b00c9e828c0cff9521ceb279509df6f5b69c",
+      "hash": "ee6a6ada994b891b7705bdc8c55dc72f6b05e0dfef0e144a73458ea9c5c0bded"
+    },
+    {
+      "seq": 12253,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "event",
+      "project": "Blackwall-xs/blackwall-core",
+      "before": null,
+      "after": {
+        "id": "836d24947765096f4624",
+        "source": "GitHub PR",
+        "title": "Diagnostics: keep every matched crash class in the classification instead of the first match only",
+        "when": "2026-12-24T04:26:23Z",
+        "url": "https://github.com/Blackwall-xs/blackwall-core/pull/1136",
+        "project": "Blackwall-xs/blackwall-core",
+        "category": "稳定性",
+        "note": "PR merged · 提案或合并记录，不等于实测突破",
+        "analysis": "涉及运行稳定性；需要核对持续时长及是否发生崩溃。",
+        "first_seen": "2026-12-25T20:03:39+00:00"
+      },
+      "prev": "ee6a6ada994b891b7705bdc8c55dc72f6b05e0dfef0e144a73458ea9c5c0bded",
+      "hash": "af2d138595f9ae3cfe00bcfadd7a9a45578ce982055252710484060347b2355e"
+    },
+    {
+      "seq": 12254,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "event",
+      "project": "Blackwall-xs/blackwall-core",
+      "before": null,
+      "after": {
+        "id": "c31b786563c18e13f0b9",
+        "source": "GitHub PR",
+        "title": "Build: stamp a real build identity into CMake and every evidence artifact",
+        "when": "2026-12-24T04:18:10Z",
+        "url": "https://github.com/Blackwall-xs/blackwall-core/pull/1138",
+        "project": "Blackwall-xs/blackwall-core",
+        "category": "开发动态",
+        "note": "PR merged · 提案或合并记录，不等于实测突破",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-25T20:03:39+00:00"
+      },
+      "prev": "af2d138595f9ae3cfe00bcfadd7a9a45578ce982055252710484060347b2355e",
+      "hash": "968c9329c95979ca6b131435946844b3e33d1cf5adcf7e4df10d4fdfd37b49ac"
+    },
+    {
+      "seq": 12255,
+      "at": "2026-12-25T20:03:39+00:00",
+      "kind": "event",
+      "project": "Blackwall-xs/blackwall-core",
+      "before": null,
+      "after": {
+        "id": "e549c0d45194f2022daa",
+        "source": "GitHub PR",
+        "title": "d3d12_xs: translate a mirrored title-memory descriptor handle through the mirror guest range",
+        "when": "2026-12-24T04:03:19Z",
+        "url": "https://github.com/Blackwall-xs/blackwall-core/pull/1139",
+        "project": "Blackwall-xs/blackwall-core",
+        "category": "开发动态",
+        "note": "PR merged · 提案或合并记录，不等于实测突破",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-25T20:03:39+00:00"
+      },
+      "prev": "968c9329c95979ca6b131435946844b3e33d1cf5adcf7e4df10d4fdfd37b49ac",
+      "hash": "ff68a66c1353a07c0de8b790503672a667828adcb6c3986660f3749a4d43d232"
     }
   ],
   "audit_policy": "6.0",
-  "repo_cursor": 89
+  "repo_cursor": 104
 }
