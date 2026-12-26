@@ -1,6 +1,6 @@
 {
   "mode": "自动扫描结果（可能部分失败）",
-  "checked": "2026-12-26T16:54:59+00:00",
+  "checked": "2026-12-26T20:40:25+00:00",
   "projects": {
     "victoryfork": {
       "name": "victory-fork",
@@ -164,7 +164,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "github": {
         "pushed": "2026-11-28T13:25:51Z",
         "stars": 3392,
@@ -299,7 +299,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "github": {
         "pushed": "2026-12-01T02:01:36Z",
         "stars": 598,
@@ -475,7 +475,7 @@
           }
         ]
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "github": {
         "pushed": "2026-11-25T01:12:15Z",
         "stars": 1465,
@@ -703,7 +703,7 @@
           }
         ]
       },
-      "last_seen": "2026-12-26T16:54:59+00:00"
+      "last_seen": "2026-12-26T20:40:25+00:00"
     },
     "suri": {
       "name": "suri",
@@ -867,7 +867,7 @@
           }
         ]
       },
-      "last_seen": "2026-12-26T16:54:59+00:00"
+      "last_seen": "2026-12-26T20:40:25+00:00"
     },
     "cgbj": {
       "name": "CGBJ",
@@ -1031,7 +1031,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00"
+      "last_seen": "2026-12-26T20:40:25+00:00"
     },
     "victory": {
       "name": "VIctory",
@@ -1194,7 +1194,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "github": {
         "pushed": "2026-11-25T23:27:48Z",
         "stars": 14621,
@@ -1304,7 +1304,7 @@
           }
         ]
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "github": {
         "pushed": "2026-12-19T12:54:54Z",
         "stars": 32,
@@ -1467,7 +1467,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "github": {
         "pushed": "2026-12-01T01:27:40Z",
         "stars": 233,
@@ -1635,7 +1635,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "github": {
         "pushed": "2026-12-01T02:30:09Z",
         "stars": 8934,
@@ -1770,7 +1770,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "github": {
         "pushed": "2026-11-25T09:45:19Z",
         "stars": 105,
@@ -1935,7 +1935,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "github": {
         "pushed": "2026-11-29T15:28:54Z",
         "stars": 63,
@@ -2102,7 +2102,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "github": {
         "pushed": "2026-12-01T01:25:37Z",
         "stars": 2083,
@@ -2237,7 +2237,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "github": {
         "pushed": "2026-11-26T16:17:31Z",
         "stars": 107,
@@ -2404,7 +2404,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "github": {
         "pushed": "2026-12-01T02:12:13Z",
         "stars": 416,
@@ -2571,7 +2571,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "github": {
         "pushed": "2026-11-24T01:09:59Z",
         "stars": 47,
@@ -2679,7 +2679,7 @@
           }
         ]
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "github": {
         "pushed": "2026-11-26T00:43:02Z",
         "stars": 13,
@@ -2842,7 +2842,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "github_error": "Repository metadata: HTTP Error 404: Not Found",
       "github_error_at": "2026-12-25T23:54:06+00:00"
     },
@@ -2944,7 +2944,7 @@
           }
         ]
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "github_error": "HTTP Error 404: Not Found",
       "github_error_at": "2026-12-25T23:54:06+00:00"
     },
@@ -3103,7 +3103,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "github": {
         "pushed": "2026-11-28T17:49:11Z",
         "stars": 20,
@@ -3233,7 +3233,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "github": {
         "pushed": "2026-11-25T13:47:56Z",
         "stars": 1803,
@@ -3270,7 +3270,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "race": {
         "stage": 6,
         "reference_rank": 11,
@@ -3441,7 +3441,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -3508,7 +3508,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -3638,7 +3638,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -3774,7 +3774,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -3841,7 +3841,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -3908,7 +3908,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -3975,7 +3975,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -4036,7 +4036,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -4105,7 +4105,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -4172,7 +4172,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -4241,7 +4241,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -4312,7 +4312,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "port",
         "stage": 1,
@@ -4422,7 +4422,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -4491,7 +4491,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -4564,7 +4564,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "race": {
         "stage": 6,
         "reference_rank": 16,
@@ -4701,7 +4701,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "race": {
         "stage": 5,
         "reference_rank": 48,
@@ -4860,7 +4860,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -4969,7 +4969,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -5078,7 +5078,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -5183,7 +5183,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -5292,7 +5292,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -5399,7 +5399,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -5506,7 +5506,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "race",
         "stage": 5,
@@ -5613,7 +5613,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "race",
         "stage": 5,
@@ -5720,7 +5720,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "github": {
         "pushed": "2026-11-30T03:06:17Z",
         "stars": 4,
@@ -5885,7 +5885,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "race": {
         "stage": 6,
         "reference_rank": 36,
@@ -6057,7 +6057,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "race": {
         "stage": 6,
         "reference_rank": 34,
@@ -6214,7 +6214,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -6321,7 +6321,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -6428,7 +6428,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -6535,7 +6535,7 @@
         "listing": "not_listed_in_latest_successful_scan",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -6675,7 +6675,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -6782,7 +6782,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -6889,7 +6889,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -7060,7 +7060,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -7218,7 +7218,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "github": {
         "pushed": "2026-11-29T12:04:43Z",
         "stars": 460,
@@ -7335,7 +7335,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "race": {
         "stage": 6,
         "reference_rank": 7,
@@ -7473,7 +7473,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -7578,7 +7578,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -7685,7 +7685,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "github": {
         "pushed": "2026-11-29T22:54:50Z",
         "stars": 10190,
@@ -7859,7 +7859,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "github": {
         "pushed": "2026-11-30T11:57:20Z",
         "stars": 14,
@@ -7966,7 +7966,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -8102,7 +8102,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -8209,7 +8209,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -8318,7 +8318,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -8423,7 +8423,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -8530,7 +8530,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -8613,7 +8613,7 @@
         "checked": "2026-11-30T12:14:38+00:00"
       },
       "github_error": "Repository metadata: HTTP Error 451: Unknown",
-      "github_error_at": "2026-12-25T06:52:02+00:00"
+      "github_error_at": "2026-12-26T20:40:25+00:00"
     },
     "victorious": {
       "name": "VIctorious",
@@ -8637,7 +8637,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "github": {
         "pushed": "2026-11-29T04:15:18Z",
         "stars": 6,
@@ -8722,7 +8722,7 @@
         ]
       },
       "github_error": "Repository metadata: HTTP Error 451: Unknown",
-      "github_error_at": "2026-12-25T06:52:02+00:00"
+      "github_error_at": "2026-12-26T20:40:25+00:00"
     },
     "m1lk": {
       "name": "M1LK",
@@ -8746,7 +8746,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "github": {
         "pushed": "2026-11-28T12:08:50Z",
         "stars": 7,
@@ -8829,7 +8829,7 @@
         ]
       },
       "github_error": "Repository metadata: HTTP Error 404: Not Found",
-      "github_error_at": "2026-12-25T06:52:02+00:00"
+      "github_error_at": "2026-12-26T20:40:25+00:00"
     },
     "victory7900xtx": {
       "name": "VIctory-7900XTX",
@@ -8852,7 +8852,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -8948,7 +8948,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "race",
         "stage": 6,
@@ -9048,14 +9048,14 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "github": {
-        "pushed": "2026-12-17T22:06:55Z",
-        "stars": 37,
+        "pushed": "2026-12-26T17:36:45Z",
+        "stars": 1,
         "archived": false,
         "fork": false,
         "repo": "Linox-IDK/LNX-xsp",
-        "checked": "2026-12-22T01:42:58+00:00"
+        "checked": "2026-12-26T20:40:25+00:00"
       },
       "audit_score": {
         "source": "port",
@@ -9093,8 +9093,8 @@
           "连续30分钟无崩溃"
         ],
         "halted": false,
-        "status": "unavailable",
-        "eligible": false,
+        "status": "tracked",
+        "eligible": true,
         "policy": "6.0",
         "playable": false,
         "alternatives": [
@@ -9135,9 +9135,7 @@
             ]
           }
         ]
-      },
-      "github_error": "Repository metadata: HTTP Error 404: Not Found",
-      "github_error_at": "2026-12-25T06:52:02+00:00"
+      }
     },
     "mandyport": {
       "name": "Mandy Port",
@@ -9164,14 +9162,14 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "github": {
         "pushed": "2026-12-02T07:05:14Z",
         "stars": 7,
         "archived": false,
         "fork": false,
         "repo": "bolado-dev/mandy-port",
-        "checked": "2026-12-25T06:52:02+00:00"
+        "checked": "2026-12-26T20:40:25+00:00"
       },
       "audit_score": {
         "source": "",
@@ -9231,14 +9229,14 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "github": {
         "pushed": "2026-11-28T12:07:38Z",
         "stars": 3,
         "archived": false,
         "fork": false,
         "repo": "bulkynomad/ScarlettEdge",
-        "checked": "2026-12-25T06:52:02+00:00"
+        "checked": "2026-12-26T20:40:25+00:00"
       },
       "audit_score": {
         "source": "",
@@ -9298,7 +9296,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "github": {
         "pushed": "2026-12-11T16:34:44Z",
         "stars": 393,
@@ -9340,7 +9338,7 @@
         "alternatives": []
       },
       "github_error": "Repository metadata: HTTP Error 404: Not Found",
-      "github_error_at": "2026-12-25T06:52:02+00:00"
+      "github_error_at": "2026-12-26T20:40:25+00:00"
     },
     "projectvi": {
       "name": "Project VI",
@@ -9367,7 +9365,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -9406,7 +9404,7 @@
         "archived": false,
         "fork": false,
         "repo": "hello3928/Project-VI",
-        "checked": "2026-12-25T06:52:02+00:00"
+        "checked": "2026-12-26T20:40:25+00:00"
       }
     },
     "betterxen": {
@@ -9434,7 +9432,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -9473,7 +9471,7 @@
         "archived": false,
         "fork": false,
         "repo": "MacosPorters/betterxen",
-        "checked": "2026-12-25T06:52:02+00:00"
+        "checked": "2026-12-26T20:40:25+00:00"
       }
     },
     "el1xr": {
@@ -9501,7 +9499,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -9540,7 +9538,7 @@
         "archived": false,
         "fork": false,
         "repo": "bonemeld/El1xr",
-        "checked": "2026-12-25T14:28:33+00:00"
+        "checked": "2026-12-26T20:40:25+00:00"
       }
     },
     "vispot": {
@@ -9568,7 +9566,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -9607,7 +9605,7 @@
         "archived": false,
         "fork": false,
         "repo": "Jitheswar/VIspot",
-        "checked": "2026-12-25T14:28:33+00:00"
+        "checked": "2026-12-26T20:40:25+00:00"
       }
     },
     "apexvi": {
@@ -9635,7 +9633,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -9669,12 +9667,12 @@
         "alternatives": []
       },
       "github": {
-        "pushed": "2026-12-25T05:00:44Z",
+        "pushed": "2026-12-26T17:29:17Z",
         "stars": 8,
         "archived": false,
         "fork": false,
         "repo": "KevinPratap/ApexVI",
-        "checked": "2026-12-25T14:28:33+00:00"
+        "checked": "2026-12-26T20:40:25+00:00"
       }
     },
     "nvictory": {
@@ -9702,7 +9700,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -9790,7 +9788,7 @@
         "archived": false,
         "fork": false,
         "repo": "n-romanovich/NVIctory",
-        "checked": "2026-12-25T14:28:33+00:00"
+        "checked": "2026-12-26T20:40:25+00:00"
       }
     },
     "sixthstar": {
@@ -9818,7 +9816,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -9904,7 +9902,7 @@
         "archived": false,
         "fork": false,
         "repo": "ihaterockstargames/sixth-star",
-        "checked": "2026-12-25T14:28:33+00:00"
+        "checked": "2026-12-26T20:40:25+00:00"
       }
     },
     "victibard": {
@@ -9932,7 +9930,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -9971,7 +9969,7 @@
         "archived": false,
         "fork": false,
         "repo": "saltdam36/VIctibard",
-        "checked": "2026-12-25T14:28:33+00:00"
+        "checked": "2026-12-26T20:40:25+00:00"
       }
     },
     "nonbigr": {
@@ -9999,7 +9997,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10068,7 +10066,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10135,7 +10133,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10202,7 +10200,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10269,7 +10267,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -10383,7 +10381,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -10495,7 +10493,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10562,7 +10560,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10629,7 +10627,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10696,7 +10694,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -10808,7 +10806,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10875,7 +10873,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -10942,7 +10940,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -11009,7 +11007,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -11076,7 +11074,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "port",
         "stage": 5,
@@ -11184,7 +11182,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -11251,7 +11249,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "port",
         "stage": 6,
@@ -11367,7 +11365,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -11434,7 +11432,7 @@
         "listing": "listed",
         "source_health": "ok"
       },
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "audit_score": {
         "source": "",
         "stage": 0,
@@ -11478,6 +11476,66 @@
     }
   },
   "events": [
+    {
+      "id": "8262f09d76b446f6861c",
+      "source": "GitHub commit",
+      "title": "LNX-xsp 2.1.1: the package has the D3D12 runtime the program asks for",
+      "when": "2026-12-26T17:27:35Z",
+      "url": "https://github.com/Linox-IDK/LNX-xsp/commit/68767b76c94f206ed7542f16b85d06511087e61b",
+      "project": "Linox-IDK/LNX-xsp",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-26T20:40:25+00:00"
+    },
+    {
+      "id": "01fbb7b37af830f2455c",
+      "source": "GitHub commit",
+      "title": "Docs: 2.1.0 as released, the GTX wording, the runtime folders of a package",
+      "when": "2026-12-26T16:14:01Z",
+      "url": "https://github.com/Linox-IDK/LNX-xsp/commit/003f1437019aefbd192e924e9ec945c94cfb9e46",
+      "project": "Linox-IDK/LNX-xsp",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-26T20:40:25+00:00"
+    },
+    {
+      "id": "c3a6e4ae4193d1ff7bdc",
+      "source": "GitHub commit",
+      "title": "LNX-xsp 2.1.0",
+      "when": "2026-12-26T15:56:20Z",
+      "url": "https://github.com/Linox-IDK/LNX-xsp/commit/7ed86711fc9719e03a6d0a1ebaab6aa68e176083",
+      "project": "Linox-IDK/LNX-xsp",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-26T20:40:25+00:00"
+    },
+    {
+      "id": "42fe8a24b6c5a8042e2c",
+      "source": "GitHub commit",
+      "title": "Merge lnx/test-build into main; Ko-fi as a badge",
+      "when": "2026-12-26T15:24:44Z",
+      "url": "https://github.com/Linox-IDK/LNX-xsp/commit/dc721aab782a5c1626db4b311e045591448f7a17",
+      "project": "Linox-IDK/LNX-xsp",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-26T20:40:25+00:00"
+    },
+    {
+      "id": "cb52e9a9b10778e3c2f5",
+      "source": "GitHub commit",
+      "title": "README: add the Ko-fi link",
+      "when": "2026-12-26T13:08:43Z",
+      "url": "https://github.com/Linox-IDK/LNX-xsp/commit/fe0f97225edba16deaae464eb83bf65552fa6e66",
+      "project": "Linox-IDK/LNX-xsp",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-26T20:40:25+00:00"
+    },
     {
       "id": "5d696f2ff7c5dee2f658",
       "source": "GitHub commit",
@@ -11549,6 +11607,306 @@
       "note": "",
       "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
       "first_seen": "2026-12-25T20:03:39+00:00"
+    },
+    {
+      "id": "5015bf112652f723eaf5",
+      "source": "GitHub commit",
+      "title": "Docs: the test build of 25 Dec, and 2.0.0's notes from its branch",
+      "when": "2026-12-25T00:13:54Z",
+      "url": "https://github.com/Linox-IDK/LNX-xsp/commit/643ade3aafa5d752e2425df270cce51bf9475513",
+      "project": "Linox-IDK/LNX-xsp",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-26T20:40:25+00:00"
+    },
+    {
+      "id": "0152ae7490e2b5e02179",
+      "source": "GitHub commit",
+      "title": "Merge branch 'lnx/rows-first' into lnx/test-build",
+      "when": "2026-12-24T23:31:31Z",
+      "url": "https://github.com/Linox-IDK/LNX-xsp/commit/32df6ca45f1ab01f7eb751a4d7834862add9acd3",
+      "project": "Linox-IDK/LNX-xsp",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-26T20:40:25+00:00"
+    },
+    {
+      "id": "6c941e882f73dc6a2edf",
+      "source": "GitHub commit",
+      "title": "LNX_ROWS_FIRST: no wait for the card under the title's rows lock",
+      "when": "2026-12-24T23:31:15Z",
+      "url": "https://github.com/Linox-IDK/LNX-xsp/commit/3a76dd5c18e6b39fac246ec51c8c270775e6d829",
+      "project": "Linox-IDK/LNX-xsp",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-26T20:40:25+00:00"
+    },
+    {
+      "id": "6722f6c81451d0cc2f3b",
+      "source": "GitHub commit",
+      "title": "Merge the call-hook stack fix into lnx/test-build",
+      "when": "2026-12-24T23:06:02Z",
+      "url": "https://github.com/Linox-IDK/LNX-xsp/commit/32c7c084743bdc4137f03b5cb088417c9cb9b71d",
+      "project": "Linox-IDK/LNX-xsp",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-26T20:40:25+00:00"
+    },
+    {
+      "id": "2d185ca89c8214401ebe",
+      "source": "GitHub commit",
+      "title": "Hooks: an aligned stack also in the middle of a function",
+      "when": "2026-12-24T23:04:58Z",
+      "url": "https://github.com/Linox-IDK/LNX-xsp/commit/9548f886ebd4ff36080f2b41b37b6c5497becc2e",
+      "project": "Linox-IDK/LNX-xsp",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-26T20:40:25+00:00"
+    },
+    {
+      "id": "933358b4d3400a1ff38c",
+      "source": "GitHub commit",
+      "title": "Merge branch 'lnx/hitch-find' into lnx/test-build",
+      "when": "2026-12-24T22:50:58Z",
+      "url": "https://github.com/Linox-IDK/LNX-xsp/commit/788197a634d432142094ac0da6013f7ffc50e443",
+      "project": "Linox-IDK/LNX-xsp",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-26T20:40:25+00:00"
+    },
+    {
+      "id": "0087d031c14d9ec2360b",
+      "source": "GitHub commit",
+      "title": "LNX_JOB_TIME: which jobs the main thread's long waits are for",
+      "when": "2026-12-24T22:50:38Z",
+      "url": "https://github.com/Linox-IDK/LNX-xsp/commit/ff7d1fd60ab58036e7d84cbef868188ba5f70eac",
+      "project": "Linox-IDK/LNX-xsp",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-26T20:40:25+00:00"
+    },
+    {
+      "id": "2bafe8e9ec1342cbc54a",
+      "source": "GitHub commit",
+      "title": "Merge branch 'lnx/mod-menu' into lnx/test-build",
+      "when": "2026-12-24T22:30:45Z",
+      "url": "https://github.com/Linox-IDK/LNX-xsp/commit/477bb53f9a60e810830986c4c4a5e027f5775d64",
+      "project": "Linox-IDK/LNX-xsp",
+      "category": "启动",
+      "note": "",
+      "analysis": "涉及启动或界面；不能证明进入可操控世界。",
+      "first_seen": "2026-12-26T20:40:25+00:00"
+    },
+    {
+      "id": "fa65a582b95ddc9771e9",
+      "source": "GitHub commit",
+      "title": "Plugins: a panel low on the left; pictures made smaller look right",
+      "when": "2026-12-24T22:30:26Z",
+      "url": "https://github.com/Linox-IDK/LNX-xsp/commit/465eff106f889d839e62d014f9cf5d4671aa8a3d",
+      "project": "Linox-IDK/LNX-xsp",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-26T20:40:25+00:00"
+    },
+    {
+      "id": "56a90ea7bf5a24997aa1",
+      "source": "GitHub commit",
+      "title": "Merge branch 'lnx/hitch-find' into lnx/test-build",
+      "when": "2026-12-24T22:26:18Z",
+      "url": "https://github.com/Linox-IDK/LNX-xsp/commit/a4a4c2e700686f49e4d96bcf9f18e94e109d5971",
+      "project": "Linox-IDK/LNX-xsp",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-26T20:40:25+00:00"
+    },
+    {
+      "id": "dcd62746c2bd54c36a5b",
+      "source": "GitHub commit",
+      "title": "LNX_STUTTERS_WHO: what every thread does in the middle of a stutter",
+      "when": "2026-12-24T22:24:28Z",
+      "url": "https://github.com/Linox-IDK/LNX-xsp/commit/2b400ff71e0cc07bd4e6aea6f87b040b9bbf083f",
+      "project": "Linox-IDK/LNX-xsp",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-26T20:40:25+00:00"
+    },
+    {
+      "id": "35d05d1d047d479bda09",
+      "source": "GitHub commit",
+      "title": "The plugin's test maps the title with the loader a run uses",
+      "when": "2026-12-24T21:57:56Z",
+      "url": "https://github.com/Linox-IDK/LNX-xsp/commit/16a316358ab821286c3c4f3fe131cb195c9dbd6c",
+      "project": "Linox-IDK/LNX-xsp",
+      "category": "启动",
+      "note": "",
+      "analysis": "涉及启动或界面；不能证明进入可操控世界。",
+      "first_seen": "2026-12-26T20:40:25+00:00"
+    },
+    {
+      "id": "27895c0fc8388f2a991a",
+      "source": "GitHub commit",
+      "title": "Launcher: the pad lights up while a colour is picked",
+      "when": "2026-12-24T21:50:09Z",
+      "url": "https://github.com/Linox-IDK/LNX-xsp/commit/2ef21260f6147ebb41c328e523d9495ca9490d3a",
+      "project": "Linox-IDK/LNX-xsp",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-26T20:40:25+00:00"
+    },
+    {
+      "id": "85ce994d2e8f9a842e73",
+      "source": "GitHub commit",
+      "title": "Merge branch 'lnx/pad-colour' into lnx/test-build",
+      "when": "2026-12-24T21:41:29Z",
+      "url": "https://github.com/Linox-IDK/LNX-xsp/commit/04d889cd7c8d0e40c272623d3e71301685dfb64f",
+      "project": "Linox-IDK/LNX-xsp",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-26T20:40:25+00:00"
+    },
+    {
+      "id": "3a114a620b1cbbd1f44c",
+      "source": "GitHub commit",
+      "title": "A colour wheel for the DualShock 4 and DualSense light bar; the colour comes back after the police lights",
+      "when": "2026-12-24T21:40:36Z",
+      "url": "https://github.com/Linox-IDK/LNX-xsp/commit/98678c5cc18d4991dda917ac2f9666c69412fc0a",
+      "project": "Linox-IDK/LNX-xsp",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-26T20:40:25+00:00"
+    },
+    {
+      "id": "52a86507ab96ed5c3e5d",
+      "source": "GitHub commit",
+      "title": "Merge branch 'lnx/mod-menu' into lnx/test-build",
+      "when": "2026-12-24T21:32:56Z",
+      "url": "https://github.com/Linox-IDK/LNX-xsp/commit/4863650dc9839e864a5301a443a0f524d7960461",
+      "project": "Linox-IDK/LNX-xsp",
+      "category": "启动",
+      "note": "",
+      "analysis": "涉及启动或界面；不能证明进入可操控世界。",
+      "first_seen": "2026-12-26T20:40:25+00:00"
+    },
+    {
+      "id": "2e737fea6db0aae4ca4a",
+      "source": "GitHub commit",
+      "title": "The plugin's test says how many textures were replaced",
+      "when": "2026-12-24T21:32:56Z",
+      "url": "https://github.com/Linox-IDK/LNX-xsp/commit/7bb73ebe8cc67883c9e2dc675aa663d96134f27e",
+      "project": "Linox-IDK/LNX-xsp",
+      "category": "图形",
+      "note": "",
+      "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+      "first_seen": "2026-12-26T20:40:25+00:00"
+    },
+    {
+      "id": "8a687c6f59bd292da243",
+      "source": "GitHub commit",
+      "title": "Merge branch 'lnx/taa-guard' into lnx/test-build",
+      "when": "2026-12-24T21:32:34Z",
+      "url": "https://github.com/Linox-IDK/LNX-xsp/commit/0b1afc30fca39d8f5716e0e648ea9ea75ae53ac6",
+      "project": "Linox-IDK/LNX-xsp",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-26T20:40:25+00:00"
+    },
+    {
+      "id": "38da7470ee8b2091d5f7",
+      "source": "GitHub commit",
+      "title": "Upscaling: taa = 0 and \"Skip the game's TAA\" are ignored while an upscaler runs",
+      "when": "2026-12-24T21:32:33Z",
+      "url": "https://github.com/Linox-IDK/LNX-xsp/commit/56e075b15b8c074869ece7f14124f78c776c6a33",
+      "project": "Linox-IDK/LNX-xsp",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-26T20:40:25+00:00"
+    },
+    {
+      "id": "b00810acaf09cc58c049",
+      "source": "GitHub commit",
+      "title": "Merge branch 'lnx/mod-menu' into lnx/test-build",
+      "when": "2026-12-24T21:23:28Z",
+      "url": "https://github.com/Linox-IDK/LNX-xsp/commit/7139895993c3ba0f9ee60c1b74ab80bdb77e1902",
+      "project": "Linox-IDK/LNX-xsp",
+      "category": "启动",
+      "note": "",
+      "analysis": "涉及启动或界面；不能证明进入可操控世界。",
+      "first_seen": "2026-12-26T20:40:25+00:00"
+    },
+    {
+      "id": "00a40dd2bd90d4502b15",
+      "source": "GitHub commit",
+      "title": "Plugins: a picture of the user's in place of one of the title's textures",
+      "when": "2026-12-24T21:23:11Z",
+      "url": "https://github.com/Linox-IDK/LNX-xsp/commit/5b9204d67636994ef2b5f900263cac4d1491e68c",
+      "project": "Linox-IDK/LNX-xsp",
+      "category": "图形",
+      "note": "",
+      "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+      "first_seen": "2026-12-26T20:40:25+00:00"
+    },
+    {
+      "id": "10b5b9d285b1e844c39a",
+      "source": "GitHub commit",
+      "title": "Merge branch 'lnx/record-queue' into lnx/test-build",
+      "when": "2026-12-24T20:34:52Z",
+      "url": "https://github.com/Linox-IDK/LNX-xsp/commit/bf4577e41737475af8b223de2731d2480d1befc7",
+      "project": "Linox-IDK/LNX-xsp",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-26T20:40:25+00:00"
+    },
+    {
+      "id": "ea01d0ae76675ba8f9a5",
+      "source": "GitHub commit",
+      "title": "LNX_RECORD_QUEUE: a full recording queue waits instead of losing a task",
+      "when": "2026-12-24T20:34:52Z",
+      "url": "https://github.com/Linox-IDK/LNX-xsp/commit/2fcfb7ba9c84c483c0cbf8c289130c6e895bd637",
+      "project": "Linox-IDK/LNX-xsp",
+      "category": "开发动态",
+      "note": "",
+      "analysis": "发现公开更新；尚未据此提高技术阶段。",
+      "first_seen": "2026-12-26T20:40:25+00:00"
+    },
+    {
+      "id": "35b8ea1b493245725c75",
+      "source": "GitHub commit",
+      "title": "Merge branch 'lnx/crash-clean' into lnx/test-build",
+      "when": "2026-12-24T20:32:11Z",
+      "url": "https://github.com/Linox-IDK/LNX-xsp/commit/b97e2640713a95438ccb205241ef443b61a98e07",
+      "project": "Linox-IDK/LNX-xsp",
+      "category": "稳定性",
+      "note": "",
+      "analysis": "涉及运行稳定性；需要核对持续时长及是否发生崩溃。",
+      "first_seen": "2026-12-26T20:40:25+00:00"
+    },
+    {
+      "id": "9fc55132a342b2c70776",
+      "source": "GitHub commit",
+      "title": "LNX_CRASH_CLEAN: pipelines written around a lost device are made again",
+      "when": "2026-12-24T20:32:10Z",
+      "url": "https://github.com/Linox-IDK/LNX-xsp/commit/7065ae2bcb0f7e10828fbb7be392754fa2e6c2e7",
+      "project": "Linox-IDK/LNX-xsp",
+      "category": "稳定性",
+      "note": "",
+      "analysis": "涉及运行稳定性；需要核对持续时长及是否发生崩溃。",
+      "first_seen": "2026-12-26T20:40:25+00:00"
     },
     {
       "id": "bd36a70892d3215c9e69",
@@ -133591,27 +133949,27 @@
   "health": {
     "PortWatch": {
       "status": "ok",
-      "checked": "2026-12-26T16:54:59+00:00",
-      "upstream": "2026-12-26T15:17:25.124Z",
+      "checked": "2026-12-26T20:40:25+00:00",
+      "upstream": "2026-12-26T18:17:29.769Z",
       "count": 74
     },
     "PC Race": {
       "status": "ok",
-      "checked": "2026-12-26T16:54:59+00:00",
+      "checked": "2026-12-26T20:40:25+00:00",
       "upstream": "checked 00:17 UTC on 28 Nov",
       "count": 55
     },
     "GitHub": {
       "status": "partial",
-      "checked": "2026-12-26T16:54:59+00:00",
-      "count": 2,
-      "errors": 13,
+      "checked": "2026-12-26T20:40:25+00:00",
+      "count": 11,
+      "errors": 4,
       "scheduled": 15
     },
     "Discovery": {
       "status": "ok",
-      "checked": "2026-12-26T16:54:59+00:00",
-      "count": 81
+      "checked": "2026-12-26T20:40:25+00:00",
+      "count": 77
     }
   },
   "history": [
@@ -135214,6 +135572,22 @@
       "source_ok": 3,
       "leader_strict": 53,
       "ledger_count": 12297
+    },
+    {
+      "at": "2026-12-26T20:40:25+00:00",
+      "projects": 108,
+      "stages": [
+        0,
+        0,
+        1,
+        2,
+        15,
+        41,
+        1
+      ],
+      "source_ok": 3,
+      "leader_strict": 53,
+      "ledger_count": 12335
     }
   ],
   "candidates": [
@@ -135224,97 +135598,97 @@
       "updated": "2026-12-26T16:05:56Z",
       "description": "Research notes on the GTA VI Xbox → PC compatibility problem. No game files, no keys, no circumvention",
       "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "status": "candidate"
     },
     {
       "name": "project-leonida-gta-vi-port",
       "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
       "url": "https://github.com/aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
-      "updated": "2026-12-26T12:42:23Z",
+      "updated": "2026-12-26T17:57:23Z",
       "description": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC",
       "first_seen": "2026-11-26T23:57:14+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "status": "candidate"
     },
     {
       "name": "repoball",
       "repo": "Misjre/repoball",
       "url": "https://github.com/Misjre/repoball",
-      "updated": "2026-12-26T15:50:30Z",
+      "updated": "2026-12-26T19:56:31Z",
       "description": "GTA VI PC recompilation, translation layer & console emulator GitHub fork-lineage index",
       "first_seen": "2026-11-27T18:08:54+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "status": "candidate"
     },
     {
       "name": "portwatch-vi",
       "repo": "Perfecto23/portwatch-vi",
       "url": "https://github.com/Perfecto23/portwatch-vi",
-      "updated": "2026-12-26T10:14:07Z",
+      "updated": "2026-12-26T17:45:38Z",
       "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
       "first_seen": "2026-11-27T18:08:54+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "status": "candidate"
     },
     {
       "name": "portwatch-vi",
       "repo": "hubby121/portwatch-vi",
       "url": "https://github.com/hubby121/portwatch-vi",
-      "updated": "2026-12-26T09:52:29Z",
+      "updated": "2026-12-26T17:41:40Z",
       "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
       "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "status": "candidate"
     },
     {
       "name": "buildtracker-vi",
       "repo": "LazyMorgan/buildtracker-vi",
       "url": "https://github.com/LazyMorgan/buildtracker-vi",
-      "updated": "2026-12-26T15:50:01Z",
+      "updated": "2026-12-26T19:00:09Z",
       "description": "Build Tracker VI Open Code",
       "first_seen": "2026-12-05T09:07:22+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "status": "candidate"
     },
     {
       "name": "portwatch-vi",
       "repo": "Kilo-666/portwatch-vi",
       "url": "https://github.com/Kilo-666/portwatch-vi",
-      "updated": "2026-12-26T09:58:31Z",
+      "updated": "2026-12-26T17:49:49Z",
       "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
       "first_seen": "2026-12-08T15:43:05+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "status": "candidate"
     },
     {
       "name": "AITreasureBox",
       "repo": "superiorlu/AITreasureBox",
       "url": "https://github.com/superiorlu/AITreasureBox",
-      "updated": "2026-12-26T16:28:11Z",
+      "updated": "2026-12-26T20:31:38Z",
       "description": "🤖 Automatically collected AI repos, tools, websites, papers & tutorials. 实用AI百宝箱 💎",
       "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "status": "candidate"
     },
     {
       "name": "awesome-game-security",
       "repo": "gmh5225/awesome-game-security",
       "url": "https://github.com/gmh5225/awesome-game-security",
-      "updated": "2026-12-26T16:41:21Z",
+      "updated": "2026-12-26T20:15:38Z",
       "description": "awesome game security [Welcome to PR]",
       "first_seen": "2026-12-09T13:32:35+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "status": "candidate"
     },
     {
       "name": "gta6-pc-tracker",
       "repo": "lzxnbnb666/gta6-pc-tracker",
       "url": "https://github.com/lzxnbnb666/gta6-pc-tracker",
-      "updated": "2026-12-26T11:11:04Z",
+      "updated": "2026-12-26T17:50:55Z",
       "description": "PortWatch VI: does GTA VI run on PC yet? A tracker of community recompilation and emulation efforts.",
       "first_seen": "2026-12-10T20:09:18+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "status": "candidate"
     },
     {
@@ -135324,7 +135698,7 @@
       "updated": "2026-12-26T11:07:16Z",
       "description": "",
       "first_seen": "2026-11-25T19:08:31+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "status": "candidate"
     },
     {
@@ -135334,7 +135708,7 @@
       "updated": "2026-12-26T06:31:53Z",
       "description": " A curated list of my GitHub stars! ",
       "first_seen": "2026-11-28T09:22:17+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "status": "candidate"
     },
     {
@@ -135344,7 +135718,7 @@
       "updated": "2026-12-26T11:59:11Z",
       "description": "Repo is mostly for myself to have a somewhat sorted list of all my starred repos",
       "first_seen": "2026-11-25T19:08:31+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "status": "candidate"
     },
     {
@@ -135354,17 +135728,17 @@
       "updated": "2026-12-26T12:31:42Z",
       "description": "Open-source status archive for Project Leonida (GTA VI static recompilation): GPLv3 fork commits, malware IOCs, and local build dependencies. Cross-referenced with gtaleonida.net.",
       "first_seen": "2026-11-25T14:34:22+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "status": "candidate"
     },
     {
       "name": "Pivo",
       "repo": "sunsetcomp/Pivo",
       "url": "https://github.com/sunsetcomp/Pivo",
-      "updated": "2026-12-26T15:12:56Z",
+      "updated": "2026-12-26T19:38:08Z",
       "description": "Pivo — a reworked and optimized fork of VODKA: standalone GTA VI recomp runtime for Windows with a honey launcher, direct game launch and runtime VRAM tuning (GPL-3.0-or-later) · Community: https://fluxer.gg/lwgea7Sl",
       "first_seen": "2026-12-20T19:58:24+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "status": "candidate"
     },
     {
@@ -135374,7 +135748,7 @@
       "updated": "2026-12-26T13:15:24Z",
       "description": "Self-updating shelf of game recompilation projects: links, latest version, release date",
       "first_seen": "2026-12-22T01:42:58+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "status": "candidate"
     },
     {
@@ -135384,37 +135758,37 @@
       "updated": "2026-12-26T16:13:50Z",
       "description": "Find existing work before reversing your own: a cross-platform map of game decompilations, app reimplementations, firmware and analysis tools.",
       "first_seen": "2026-11-30T12:14:38+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "status": "candidate"
     },
     {
       "name": "GTA-VI-Vodka-Recompile",
       "repo": "MinorFinancial/GTA-VI-Vodka-Recompile",
       "url": "https://github.com/MinorFinancial/GTA-VI-Vodka-Recompile",
-      "updated": "2026-12-26T09:07:53Z",
+      "updated": "2026-12-26T17:51:36Z",
       "description": "GTA-VI-Vodka-Recompile is a GTA VI-related recompilation project.",
       "first_seen": "2026-12-23T20:40:34+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "status": "candidate"
     },
     {
       "name": "gta-6-texture-pack",
       "repo": "NinjaSeaBreak/gta-6-texture-pack",
       "url": "https://github.com/NinjaSeaBreak/gta-6-texture-pack",
-      "updated": "2026-12-26T14:35:24Z",
+      "updated": "2026-12-26T19:12:02Z",
       "description": "GTA 6 Texture Pack portable package focused on clean installs, independent profile trees and predictable startup on modern Windows hosts. Extract, run, keep profiles local.",
       "first_seen": "2026-12-23T20:40:34+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "status": "candidate"
     },
     {
       "name": "gta-6-pc",
       "repo": "MetalShipper/gta-6-pc",
       "url": "https://github.com/MetalShipper/gta-6-pc",
-      "updated": "2026-12-26T15:27:31Z",
+      "updated": "2026-12-26T19:52:02Z",
       "description": "GTA 6 PC portable package focused on clean installs, independent profile trees and predictable startup on modern Windows hosts.",
       "first_seen": "2026-12-23T20:40:34+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "status": "candidate"
     },
     {
@@ -135424,27 +135798,17 @@
       "updated": "2026-12-26T13:14:05Z",
       "description": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and auto-updates. Please subscribe to our Fluxer community: https://fluxer.gg/lwgea7Sl",
       "first_seen": "2026-12-16T14:57:55+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "status": "candidate"
     },
     {
       "name": "Vice-Custom",
       "repo": "NexusRisen/Vice-Custom",
       "url": "https://github.com/NexusRisen/Vice-Custom",
-      "updated": "2026-12-26T16:53:02Z",
-      "description": "Vice Custom - Free GTA 6 & GTA VI Story Save Editor for Windows, macOS, Linux (openSUSE, Fedora, Ubuntu, Steam Deck) | PS5, Xbox Series X|S, VIctory & Whiplash",
+      "updated": "2026-12-26T19:48:19Z",
+      "description": "Vice Custom - Free GTA VI Story Save Editor for Windows, macOS, Linux (openSUSE, Fedora, Ubuntu, Steam Deck) | PS5, Xbox Series X|S, VIctory & Whiplash",
       "first_seen": "2026-12-10T04:32:53+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "awesome-github",
-      "repo": "AnEntrypoint/awesome-github",
-      "url": "https://github.com/AnEntrypoint/awesome-github",
-      "updated": "2026-12-26T13:05:06Z",
-      "description": "awesome projects on github",
-      "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "status": "candidate"
     },
     {
@@ -135454,6 +135818,546 @@
       "updated": "2026-12-26T07:00:55Z",
       "description": "My page",
       "first_seen": "2026-11-28T09:22:17+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "Grand-Toronto-Area6-Arhive",
+      "repo": "Guernica4u/Grand-Toronto-Area6-Arhive",
+      "url": "https://github.com/Guernica4u/Grand-Toronto-Area6-Arhive",
+      "updated": "2026-12-26T20:11:15Z",
+      "description": "An archive of information about the Greater Toronto Area ",
+      "first_seen": "2026-12-25T06:52:02+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "awesome-stars",
+      "repo": "nblondiau/awesome-stars",
+      "url": "https://github.com/nblondiau/awesome-stars",
+      "updated": "2026-12-26T11:03:51Z",
+      "description": "A curated list of my GitHub stars.",
+      "first_seen": "2026-11-27T18:08:54+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "stelle",
+      "repo": "MntMrc/stelle",
+      "url": "https://github.com/MntMrc/stelle",
+      "updated": "2026-12-26T10:15:50Z",
+      "description": "awsome star",
+      "first_seen": "2026-12-03T18:00:45+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "portwatch",
+      "repo": "mrspade85/portwatch",
+      "url": "https://github.com/mrspade85/portwatch",
+      "updated": "2026-12-25T20:01:40Z",
+      "description": "PortWatch tracks community GTA VI PC porting progress, build notes, and blockers.",
+      "first_seen": "2026-12-24T14:48:09+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "vice-codex",
+      "repo": "ghostmss86-afk/vice-codex",
+      "url": "https://github.com/ghostmss86-afk/vice-codex",
+      "updated": "2026-12-26T19:31:55Z",
+      "description": "罪城全书 VICE CODEX - GTA 6 开源实战攻略与玩家社区",
+      "first_seen": "2026-11-26T15:24:37+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "awesome-toolbox",
+      "repo": "chunma-san/awesome-toolbox",
+      "url": "https://github.com/chunma-san/awesome-toolbox",
+      "updated": "2026-12-26T16:11:08Z",
+      "description": "A categorized collection of apps, self-hosted services, developer tools and gaming utilities, with a searchable web catalog.",
+      "first_seen": "2026-11-25T04:13:24+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "Compiler",
+      "repo": "ClockworkBlack/Compiler",
+      "url": "https://github.com/ClockworkBlack/Compiler",
+      "updated": "2026-12-26T15:54:58Z",
+      "description": "",
+      "first_seen": "2026-11-30T12:14:38+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "VIceBench",
+      "repo": "KelboLive/VIceBench",
+      "url": "https://github.com/KelboLive/VIceBench",
+      "updated": "2026-12-26T20:31:50Z",
+      "description": "Scripted, repeatable performance benchmarking for Xbox Series compatibility layers: CPU/GPU/VRAM + frame-time capture, comparisons, Tests tab with question-driven sessions, typed or raw settings.ini editing, weather x setting matrices, settings sweeps, route planning on the map with a drone camera, ",
+      "first_seen": "2026-12-24T07:03:31+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "SomethingTracker",
+      "repo": "mertozkalp/SomethingTracker",
+      "url": "https://github.com/mertozkalp/SomethingTracker",
+      "updated": "2026-12-26T14:15:39Z",
+      "description": "",
+      "first_seen": "2026-11-25T14:34:22+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "my-ps5-payloads",
+      "repo": "tanushshukla/my-ps5-payloads",
+      "url": "https://github.com/tanushshukla/my-ps5-payloads",
+      "updated": "2026-12-26T19:29:53Z",
+      "description": "",
+      "first_seen": "2026-12-18T08:52:01+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "awesome-stars",
+      "repo": "Soebb/awesome-stars",
+      "url": "https://github.com/Soebb/awesome-stars",
+      "updated": "2026-12-26T04:35:43Z",
+      "description": "My favorite list of github repositories (mostly python)",
+      "first_seen": "2026-11-27T08:03:57+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "awesome-stars",
+      "repo": "fscorrupt/awesome-stars",
+      "url": "https://github.com/fscorrupt/awesome-stars",
+      "updated": "2026-12-26T06:24:03Z",
+      "description": "My starred Repos",
+      "first_seen": "2026-12-16T14:57:55+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-larp-mainline",
+      "repo": "phoenixclyde/gta6-larp-mainline",
+      "url": "https://github.com/phoenixclyde/gta6-larp-mainline",
+      "updated": "2026-12-26T20:19:00Z",
+      "description": "GTA6 (Xbox Series) runtime mainline: larpcity/larp latest main + AMD native-Windows defaults + LARP_WINDOW_AT; tracks VODKA / vodka-rdna / tequila / BedLarp backports. GPL-3.0; no game files.",
+      "first_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-six-m",
+      "repo": "codefather-labs/gta6-six-m",
+      "url": "https://github.com/codefather-labs/gta6-six-m",
+      "updated": "2026-12-26T20:31:26Z",
+      "description": "",
+      "first_seen": "2026-12-25T00:27:48+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "ProductHunt-Statistic",
+      "repo": "nbox/ProductHunt-Statistic",
+      "url": "https://github.com/nbox/ProductHunt-Statistic",
+      "updated": "2026-12-26T14:59:00Z",
+      "description": "Daily Product Hunt launches archive + stats (auto-updated via GitHub Actions)",
+      "first_seen": "2026-12-19T14:39:57+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "GTA6-Local-Radio-Mod",
+      "repo": "hech765/GTA6-Local-Radio-Mod",
+      "url": "https://github.com/hech765/GTA6-Local-Radio-Mod",
+      "updated": "2026-12-26T16:28:26Z",
+      "description": "Lightweight, local-files-only multi-station custom radio mod (.asi) for GTA VI 1.0.2.1 on PC runners (VODKA/VISE)",
+      "first_seen": "2026-12-24T14:48:09+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-ro",
+      "repo": "cipriansimion2584-cmyk/gta6-ro",
+      "url": "https://github.com/cipriansimion2584-cmyk/gta6-ro",
+      "updated": "2026-12-26T16:06:18Z",
+      "description": "GTA VI (PC) - Traducere offline in limba romana (VODKA, VODKA-RDNA, VIctory-Bogdy, LarpCity & MiniXS)",
+      "first_seen": "2026-12-16T03:50:06+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-saves",
+      "repo": "sizzlins/gta6-saves",
+      "url": "https://github.com/sizzlins/gta6-saves",
+      "updated": "2026-12-26T15:02:59Z",
+      "description": "Private GTA 6 (Xbox Series / LarpCity 7952987A) save backups",
+      "first_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "GrandTheftMenu",
+      "repo": "APOTHEKKER/GrandTheftMenu",
+      "url": "https://github.com/APOTHEKKER/GrandTheftMenu",
+      "updated": "2026-12-26T16:03:44Z",
+      "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]",
+      "first_seen": "2026-12-15T08:19:49+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "Gta-6-mobile",
+      "repo": "serliomer2-ctrl/Gta-6-mobile",
+      "url": "https://github.com/serliomer2-ctrl/Gta-6-mobile",
+      "updated": "2026-12-26T17:58:51Z",
+      "description": "",
+      "first_seen": "2026-12-23T07:29:21+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "TheBigRadVIo-Mod",
+      "repo": "SixEyedVixen/TheBigRadVIo-Mod",
+      "url": "https://github.com/SixEyedVixen/TheBigRadVIo-Mod",
+      "updated": "2026-12-26T15:33:12Z",
+      "description": "Fork of LARP-SpotifyRadio adding ytm-rs support. Immersive in-game radio mod for VODKA featuring Spotify, YouTube Music (YTMDesktop & ytm-rs), local music, real-time native metadata, spatial audio, headphones and portable radios. Supports ViceHook and VISE.",
+      "first_seen": "2026-12-24T00:53:50+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "Larp-FFB-mod",
+      "repo": "gorys4121/Larp-FFB-mod",
+      "url": "https://github.com/gorys4121/Larp-FFB-mod",
+      "updated": "2026-12-26T15:54:33Z",
+      "description": "Universal DirectInput steering wheel, analog pedals, H-shifter/handbrake, physics FFB, realistic clutch/gearbox, dynamic & first-person DriveCam, and sim HUD mod for GTA 6.",
+      "first_seen": "2026-12-20T00:16:12+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-vodka-continued",
+      "repo": "huskybrood/gta6-vodka-continued",
+      "url": "https://github.com/huskybrood/gta6-vodka-continued",
+      "updated": "2026-12-26T16:44:09Z",
+      "description": "Vodka Continued: keeps the dead VODKA project alive. Lower memory use on 12 GB cards, DLSS/Neural Rendering fixes, new launcher.: keeps the dead VODKA project alive. Lower memory use on 8 GB cards, DLSS/Neural Rendering fixes, new launcher.",
+      "first_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "Save-Pilot_GTA-6-mission-changer",
+      "repo": "Dimos11/Save-Pilot_GTA-6-mission-changer",
+      "url": "https://github.com/Dimos11/Save-Pilot_GTA-6-mission-changer",
+      "updated": "2026-12-26T17:01:56Z",
+      "description": "An UNOFFICIAL GTA6 mission changer. You choose a save , choose the mission you want to be edited into the save and hit export. No game files or saves shared.",
+      "first_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "Vodka",
+      "repo": "gamevaultdeploy/Vodka",
+      "url": "https://github.com/gamevaultdeploy/Vodka",
+      "updated": "2026-12-26T16:05:48Z",
+      "description": " (VODKA Launcher) is an unofficial, fan-made compatibility layer that lets Windows PCs run the Xbox Series X|S build of Grand Theft Auto VI",
+      "first_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": ".github",
+      "repo": "gta-vi-port-performance/.github",
+      "url": "https://github.com/gta-vi-port-performance/.github",
+      "updated": "2026-12-26T15:04:24Z",
+      "description": "🌴 GTA VI Port Performance — 30 FPS — unofficial notes: resolution scaling, shadows, and the settings that actually move frame time.",
+      "first_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "bc250-gta6-larp-navi",
+      "repo": "Localacct21/bc250-gta6-larp-navi",
+      "url": "https://github.com/Localacct21/bc250-gta6-larp-navi",
+      "updated": "2026-12-26T16:30:22Z",
+      "description": "Running GTA VI on an AMD BC-250 (Bazzite) with Larp-Navi v17.3 RDNA1: config, patches, and performance notes",
+      "first_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-pc-tracker",
+      "repo": "NUXX-G/gta6-pc-tracker",
+      "url": "https://github.com/NUXX-G/gta6-pc-tracker",
+      "updated": "2026-12-26T20:27:13Z",
+      "description": "Live status of unofficial GTA VI PC port projects / Estado de los ports no oficiales de GTA VI en PC",
+      "first_seen": "2026-11-25T04:13:24+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "fe3h-recomp",
+      "repo": "onerag90/fe3h-recomp",
+      "url": "https://github.com/onerag90/fe3h-recomp",
+      "updated": "2026-12-26T19:09:29Z",
+      "description": "Mirror. Issues, releases and downloads available at the link below. ",
+      "first_seen": "2026-12-09T13:32:35+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-120fps-nobelen",
+      "repo": "sonofhouse7-lab/gta6-120fps-nobelen",
+      "url": "https://github.com/sonofhouse7-lab/gta6-120fps-nobelen",
+      "updated": "2026-12-26T20:40:20Z",
+      "description": "Configurable frame-rate targeting and render tuning for GTA6 — built for 120 FPS profiles.",
+      "first_seen": "2026-11-27T18:08:54+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "VISE",
+      "repo": "letilav0/VISE",
+      "url": "https://github.com/letilav0/VISE",
+      "updated": "2026-12-26T20:07:06Z",
+      "description": "VI Script Extender: open C/C++ (.asi) and Luau modding framework for GTA VI",
+      "first_seen": "2026-12-05T17:56:46+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "Let-s-Play",
+      "repo": "SalimB-source/Let-s-Play",
+      "url": "https://github.com/SalimB-source/Let-s-Play",
+      "updated": "2026-12-26T19:22:42Z",
+      "description": "",
+      "first_seen": "2026-11-25T04:13:24+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "Palm",
+      "repo": "signup098ezxs/Palm",
+      "url": "https://github.com/signup098ezxs/Palm",
+      "updated": "2026-12-26T19:55:42Z",
+      "description": "Mod manager for GTA VI on PC. Finds mods, checks them against your setup, installs them with one click and keeps them up to date. Works with Shadder, LMB and Suspect.",
+      "first_seen": "2026-12-17T15:43:58+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-sadavenps5-gta-6",
+      "repo": "twalamin010-png/gta6-sadavenps5-gta-6",
+      "url": "https://github.com/twalamin010-png/gta6-sadavenps5-gta-6",
+      "updated": "2026-12-26T17:28:50Z",
+      "description": "Runtime tooling for GTA6-sadavenPS5-GTA-6, focused on structured feature implementation.",
+      "first_seen": "2026-11-27T18:08:54+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "GTA-VI-Rich-Presence",
+      "repo": "michaelpopi1/GTA-VI-Rich-Presence",
+      "url": "https://github.com/michaelpopi1/GTA-VI-Rich-Presence",
+      "updated": "2026-12-26T20:30:12Z",
+      "description": "Live, spoiler-free Discord Rich Presence mod for GTA VI (1.0.2.1) with Listening radio mode & 25 station logos, 160 Leonida regions, 323 vehicles, JoySystem game covers, runner branding, presets, and an in-game VISE menu. Works with Discord, Equibop & Vesktop on Windows, Linux, and SteamOS.",
+      "first_seen": "2026-12-14T10:54:01+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-pc-port-tracker",
+      "repo": "aimuka/gta6-pc-port-tracker",
+      "url": "https://github.com/aimuka/gta6-pc-port-tracker",
+      "updated": "2026-12-26T17:52:30Z",
+      "description": "GTA 6 (GTA VI) PC 移植进度实时追踪、玩家众测榜与电脑配置检测导航 | Live GTA 6 PC Port Tracker powered by Vice Port Radar",
+      "first_seen": "2026-12-06T07:12:02+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "vicehook",
+      "repo": "0x000NULL/vicehook",
+      "url": "https://github.com/0x000NULL/vicehook",
+      "updated": "2026-12-26T20:37:42Z",
+      "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native console, call tracer, spawning SDK.",
+      "first_seen": "2026-12-10T20:09:18+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "vice-versa-app",
+      "repo": "RH-J3/vice-versa-app",
+      "url": "https://github.com/RH-J3/vice-versa-app",
+      "updated": "2026-12-26T17:37:04Z",
+      "description": "Vice Versa: an unofficial, modified version of Save Garage",
+      "first_seen": "2026-12-23T07:29:21+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "vicerpf",
+      "repo": "0x000NULL/vicerpf",
+      "url": "https://github.com/0x000NULL/vicerpf",
+      "updated": "2026-12-26T20:40:16Z",
+      "description": "vicerpf: OpenIV-style desktop app and toolkit for GTA VI (GTA 6) RPF9 archives. Browse, preview, search and replace files, then build and install mods. Also a CLI, TUI, Rust crate, Python module and MCP server.",
+      "first_seen": "2026-12-13T23:21:02+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "github-trending",
+      "repo": "johe123qwe/github-trending",
+      "url": "https://github.com/johe123qwe/github-trending",
+      "updated": "2026-12-26T17:29:29Z",
+      "description": "定时抓取 Github Trending",
+      "first_seen": "2026-11-25T14:34:22+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "ps5-freesync-vrr-unlock",
+      "repo": "hadobedo/ps5-freesync-vrr-unlock",
+      "url": "https://github.com/hadobedo/ps5-freesync-vrr-unlock",
+      "updated": "2026-12-26T20:34:42Z",
+      "description": "Unlocks PS5 VRR for FreeSync monitors over HDMI 2.0(b) + VRR on FW 5.00 and older.",
+      "first_seen": "2026-12-21T09:28:36+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "Arsenal",
+      "repo": "lulualcides-sys/Arsenal",
+      "url": "https://github.com/lulualcides-sys/Arsenal",
+      "updated": "2026-12-26T16:52:19Z",
+      "description": "Tudo de bom ",
+      "first_seen": "2026-11-25T14:34:22+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "GTA6-Director",
+      "repo": "Marayco/GTA6-Director",
+      "url": "https://github.com/Marayco/GTA6-Director",
+      "updated": "2026-12-26T16:31:52Z",
+      "description": "Filmmaking editor for GTA VI story mode: free camera, camera paths, actors, vehicles and video export. Work in progress.",
+      "first_seen": "2026-12-24T14:48:09+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "ScarlettServer",
+      "repo": "JAlquezar/ScarlettServer",
+      "url": "https://github.com/JAlquezar/ScarlettServer",
+      "updated": "2026-12-26T20:27:05Z",
+      "description": "",
+      "first_seen": "2026-12-12T18:51:44+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "public-apis",
+      "repo": "marcelscruz/public-apis",
+      "url": "https://github.com/marcelscruz/public-apis",
+      "updated": "2026-12-26T19:33:15Z",
+      "description": "A collaborative list of public APIs for developers",
+      "first_seen": "2026-12-12T18:51:44+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "gta6-driving-overhaul",
+      "repo": "atef1995/gta6-driving-overhaul",
+      "url": "https://github.com/atef1995/gta6-driving-overhaul",
+      "updated": "2026-12-26T19:32:57Z",
+      "description": "GTA VI driving overhaul: smarter shifts, traction/stability modes and HUD",
+      "first_seen": "2026-12-17T20:01:30+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "apex",
+      "repo": "siPyt/apex",
+      "url": "https://github.com/siPyt/apex",
+      "updated": "2026-12-26T20:39:00Z",
+      "description": "",
+      "first_seen": "2026-12-01T19:54:19+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "GTA6HUST-Launcher",
+      "repo": "Jhill1203/GTA6HUST-Launcher",
+      "url": "https://github.com/Jhill1203/GTA6HUST-Launcher",
+      "updated": "2026-12-26T20:39:03Z",
+      "description": "Pure-native Rust desktop launcher for GTA6HUST — Graphics Studio, TrueKeys Controls Lab, 6-Layer Mod Manager & Multi-Runner Selector",
+      "first_seen": "2026-12-26T20:40:25+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "KXR",
+      "repo": "AGVibecoder/KXR",
+      "url": "https://github.com/AGVibecoder/KXR",
+      "updated": "2026-12-26T20:16:24Z",
+      "description": "KXR | Kestrel × Ryuki for Windows. Pipeline preparation and variable frame generation.",
+      "first_seen": "2026-12-26T20:40:25+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "vodka",
+      "repo": "paintdev/vodka",
+      "url": "https://github.com/paintdev/vodka",
+      "updated": "2026-12-26T19:43:04Z",
+      "description": "VODKA REVIVED — Original by skuza, revived by paint. High-performance standalone Windows x64 fork of larp.",
+      "first_seen": "2026-12-26T20:40:25+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "Lemonade-Launcher",
+      "repo": "pLexiiCoGrapher/Lemonade-Launcher",
+      "url": "https://github.com/pLexiiCoGrapher/Lemonade-Launcher",
+      "updated": "2026-12-26T17:27:50Z",
+      "description": "Lemonade Launcher - standalone Windows x64 compatibility launcher with built-in Lemonade Cheat Menu",
+      "first_seen": "2026-12-26T20:40:25+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "BMW-M5-E60-GTA-VI",
+      "repo": "Alfred-Polnareff/BMW-M5-E60-GTA-VI",
+      "url": "https://github.com/Alfred-Polnareff/BMW-M5-E60-GTA-VI",
+      "updated": "2026-12-26T20:34:28Z",
+      "description": "BMW M5 E60 add-on car for GTA VI on PC: source code of the car loader, city extension and tools (MIT)",
+      "first_seen": "2026-12-26T20:40:25+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "audi-r8",
+      "repo": "H4zeyaf/audi-r8",
+      "url": "https://github.com/H4zeyaf/audi-r8",
+      "updated": "2026-12-26T18:46:22Z",
+      "description": "",
+      "first_seen": "2026-12-26T20:40:25+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
+      "status": "candidate"
+    },
+    {
+      "name": "awesome-github",
+      "repo": "AnEntrypoint/awesome-github",
+      "url": "https://github.com/AnEntrypoint/awesome-github",
+      "updated": "2026-12-26T13:05:06Z",
+      "description": "awesome projects on github",
+      "first_seen": "2026-11-25T04:13:24+00:00",
       "last_seen": "2026-12-26T16:54:59+00:00",
       "status": "candidate"
     },
@@ -135468,112 +136372,12 @@
       "status": "candidate"
     },
     {
-      "name": "Grand-Toronto-Area6-Arhive",
-      "repo": "Guernica4u/Grand-Toronto-Area6-Arhive",
-      "url": "https://github.com/Guernica4u/Grand-Toronto-Area6-Arhive",
-      "updated": "2026-12-26T06:11:22Z",
-      "description": "An archive of information about the Greater Toronto Area ",
-      "first_seen": "2026-12-25T06:52:02+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "awesome-stars",
-      "repo": "nblondiau/awesome-stars",
-      "url": "https://github.com/nblondiau/awesome-stars",
-      "updated": "2026-12-26T11:03:51Z",
-      "description": "A curated list of my GitHub stars.",
-      "first_seen": "2026-11-27T18:08:54+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "stelle",
-      "repo": "MntMrc/stelle",
-      "url": "https://github.com/MntMrc/stelle",
-      "updated": "2026-12-26T10:15:50Z",
-      "description": "awsome star",
-      "first_seen": "2026-12-03T18:00:45+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "portwatch",
-      "repo": "mrspade85/portwatch",
-      "url": "https://github.com/mrspade85/portwatch",
-      "updated": "2026-12-25T20:01:40Z",
-      "description": "PortWatch tracks community GTA VI PC porting progress, build notes, and blockers.",
-      "first_seen": "2026-12-24T14:48:09+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "vice-codex",
-      "repo": "ghostmss86-afk/vice-codex",
-      "url": "https://github.com/ghostmss86-afk/vice-codex",
-      "updated": "2026-12-26T15:02:03Z",
-      "description": "罪城全书 VICE CODEX - GTA 6 开源实战攻略与玩家社区",
-      "first_seen": "2026-11-26T15:24:37+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "awesome-toolbox",
-      "repo": "chunma-san/awesome-toolbox",
-      "url": "https://github.com/chunma-san/awesome-toolbox",
-      "updated": "2026-12-26T16:11:08Z",
-      "description": "A categorized collection of apps, self-hosted services, developer tools and gaming utilities, with a searchable web catalog.",
-      "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "Compiler",
-      "repo": "ClockworkBlack/Compiler",
-      "url": "https://github.com/ClockworkBlack/Compiler",
-      "updated": "2026-12-26T15:54:58Z",
-      "description": "",
-      "first_seen": "2026-11-30T12:14:38+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "VI-Radar-Live",
       "repo": "Berserk-hub150/VI-Radar-Live",
       "url": "https://github.com/Berserk-hub150/VI-Radar-Live",
       "updated": "2026-12-26T15:20:42Z",
       "description": "",
       "first_seen": "2026-12-05T01:10:06+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "VIceBench",
-      "repo": "KelboLive/VIceBench",
-      "url": "https://github.com/KelboLive/VIceBench",
-      "updated": "2026-12-26T15:55:57Z",
-      "description": "Scripted, repeatable performance benchmarking for Xbox Series compatibility layers: CPU/GPU/VRAM + frame-time capture, comparisons, Tests tab with question-driven sessions, typed or raw settings.ini editing, weather x setting matrices, settings sweeps, route planning on the map with a drone camera, ",
-      "first_seen": "2026-12-24T07:03:31+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "SomethingTracker",
-      "repo": "mertozkalp/SomethingTracker",
-      "url": "https://github.com/mertozkalp/SomethingTracker",
-      "updated": "2026-12-26T14:15:39Z",
-      "description": "",
-      "first_seen": "2026-11-25T14:34:22+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "my-ps5-payloads",
-      "repo": "tanushshukla/my-ps5-payloads",
-      "url": "https://github.com/tanushshukla/my-ps5-payloads",
-      "updated": "2026-12-26T14:59:47Z",
-      "description": "",
-      "first_seen": "2026-12-18T08:52:01+00:00",
       "last_seen": "2026-12-26T16:54:59+00:00",
       "status": "candidate"
     },
@@ -135588,26 +136392,6 @@
       "status": "candidate"
     },
     {
-      "name": "awesome-stars",
-      "repo": "Soebb/awesome-stars",
-      "url": "https://github.com/Soebb/awesome-stars",
-      "updated": "2026-12-26T04:35:43Z",
-      "description": "My favorite list of github repositories (mostly python)",
-      "first_seen": "2026-11-27T08:03:57+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "awesome-stars",
-      "repo": "fscorrupt/awesome-stars",
-      "url": "https://github.com/fscorrupt/awesome-stars",
-      "updated": "2026-12-26T06:24:03Z",
-      "description": "My starred Repos",
-      "first_seen": "2026-12-16T14:57:55+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "awesome-webos",
       "repo": "tolgakurtuluss/awesome-webos",
       "url": "https://github.com/tolgakurtuluss/awesome-webos",
@@ -135618,62 +136402,12 @@
       "status": "candidate"
     },
     {
-      "name": "gta6-larp-mainline",
-      "repo": "phoenixclyde/gta6-larp-mainline",
-      "url": "https://github.com/phoenixclyde/gta6-larp-mainline",
-      "updated": "2026-12-26T16:39:29Z",
-      "description": "GTA6 (Xbox Series) runtime mainline: larpcity/larp latest main + AMD native-Windows defaults + LARP_WINDOW_AT; tracks VODKA / vodka-rdna / tequila / BedLarp backports. GPL-3.0; no game files.",
-      "first_seen": "2026-12-19T14:39:57+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6-six-m",
-      "repo": "codefather-labs/gta6-six-m",
-      "url": "https://github.com/codefather-labs/gta6-six-m",
-      "updated": "2026-12-26T16:29:45Z",
-      "description": "",
-      "first_seen": "2026-12-25T00:27:48+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "gta6-vicebase",
       "repo": "jeffreyjk1991/gta6-vicebase",
       "url": "https://github.com/jeffreyjk1991/gta6-vicebase",
       "updated": "2026-12-26T13:24:19Z",
       "description": "",
       "first_seen": "2026-11-29T03:38:53+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "ProductHunt-Statistic",
-      "repo": "nbox/ProductHunt-Statistic",
-      "url": "https://github.com/nbox/ProductHunt-Statistic",
-      "updated": "2026-12-26T14:59:00Z",
-      "description": "Daily Product Hunt launches archive + stats (auto-updated via GitHub Actions)",
-      "first_seen": "2026-12-19T14:39:57+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "GTA6-Local-Radio-Mod",
-      "repo": "hech765/GTA6-Local-Radio-Mod",
-      "url": "https://github.com/hech765/GTA6-Local-Radio-Mod",
-      "updated": "2026-12-26T16:28:26Z",
-      "description": "Lightweight, local-files-only multi-station custom radio mod (.asi) for GTA VI 1.0.2.1 on PC runners (VODKA/VISE)",
-      "first_seen": "2026-12-24T14:48:09+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6-ro",
-      "repo": "cipriansimion2584-cmyk/gta6-ro",
-      "url": "https://github.com/cipriansimion2584-cmyk/gta6-ro",
-      "updated": "2026-12-26T16:06:18Z",
-      "description": "GTA VI (PC) - Traducere offline in limba romana (VODKA, VODKA-RDNA, VIctory-Bogdy, LarpCity & MiniXS)",
-      "first_seen": "2026-12-16T03:50:06+00:00",
       "last_seen": "2026-12-26T16:54:59+00:00",
       "status": "candidate"
     },
@@ -135694,26 +136428,6 @@
       "updated": "2026-12-26T14:24:06Z",
       "description": "DeepSeek Harness plugins market｜DSH 插件市场",
       "first_seen": "2026-12-12T03:30:08+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6-saves",
-      "repo": "sizzlins/gta6-saves",
-      "url": "https://github.com/sizzlins/gta6-saves",
-      "updated": "2026-12-26T15:02:59Z",
-      "description": "Private GTA 6 (Xbox Series / LarpCity 7952987A) save backups",
-      "first_seen": "2026-12-10T20:09:18+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "GrandTheftMenu",
-      "repo": "APOTHEKKER/GrandTheftMenu",
-      "url": "https://github.com/APOTHEKKER/GrandTheftMenu",
-      "updated": "2026-12-26T16:03:44Z",
-      "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]",
-      "first_seen": "2026-12-15T08:19:49+00:00",
       "last_seen": "2026-12-26T16:54:59+00:00",
       "status": "candidate"
     },
@@ -135744,26 +136458,6 @@
       "updated": "2026-12-26T14:09:17Z",
       "description": "PROJECT GENESIS V4.0 — Sunset Edition. A free, open-source GTA VI mod menu developed in C++ and powered by VISE and ViceHook compatibility. Created by John (Loki), an independent Brazilian developer. Featuring a refined premium interface, 13 organized categories, improved NPC aim assistance, BuckMe ",
       "first_seen": "2026-12-24T14:48:09+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "Gta-6-mobile",
-      "repo": "serliomer2-ctrl/Gta-6-mobile",
-      "url": "https://github.com/serliomer2-ctrl/Gta-6-mobile",
-      "updated": "2026-12-26T16:50:04Z",
-      "description": "",
-      "first_seen": "2026-12-23T07:29:21+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "TheBigRadVIo-Mod",
-      "repo": "SixEyedVixen/TheBigRadVIo-Mod",
-      "url": "https://github.com/SixEyedVixen/TheBigRadVIo-Mod",
-      "updated": "2026-12-26T15:33:12Z",
-      "description": "Fork of LARP-SpotifyRadio adding ytm-rs support. Immersive in-game radio mod for VODKA featuring Spotify, YouTube Music (YTMDesktop & ytm-rs), local music, real-time native metadata, spatial audio, headphones and portable radios. Supports ViceHook and VISE.",
-      "first_seen": "2026-12-24T00:53:50+00:00",
       "last_seen": "2026-12-26T16:54:59+00:00",
       "status": "candidate"
     },
@@ -135814,46 +136508,6 @@
       "updated": "2026-12-26T14:59:17Z",
       "description": "NEAT — Windows D3D12 Xbox Series compatibility layer & launcher for NVIDIA RTX PCs (VODKA v0.7.6): raw rays straight into DLSS Ray Reconstruction, RTX RT/VRAM optimizations, and CPU core splitting.",
       "first_seen": "2026-12-16T22:34:50+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "Larp-FFB-mod",
-      "repo": "gorys4121/Larp-FFB-mod",
-      "url": "https://github.com/gorys4121/Larp-FFB-mod",
-      "updated": "2026-12-26T15:54:33Z",
-      "description": "Universal DirectInput steering wheel, analog pedals, H-shifter/handbrake, physics FFB, realistic clutch/gearbox, dynamic & first-person DriveCam, and sim HUD mod for GTA 6.",
-      "first_seen": "2026-12-20T00:16:12+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6-vodka-continued",
-      "repo": "huskybrood/gta6-vodka-continued",
-      "url": "https://github.com/huskybrood/gta6-vodka-continued",
-      "updated": "2026-12-26T16:44:09Z",
-      "description": "Vodka Continued: keeps the dead VODKA project alive. Lower memory use on 12 GB cards, DLSS/Neural Rendering fixes, new launcher.: keeps the dead VODKA project alive. Lower memory use on 8 GB cards, DLSS/Neural Rendering fixes, new launcher.",
-      "first_seen": "2026-12-26T16:54:59+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "Save-Pilot_GTA-6-mission-changer",
-      "repo": "Dimos11/Save-Pilot_GTA-6-mission-changer",
-      "url": "https://github.com/Dimos11/Save-Pilot_GTA-6-mission-changer",
-      "updated": "2026-12-26T16:32:09Z",
-      "description": "An UNOFFICIAL GTA6 mission changer. You choose a save , choose the mission you want to be edited into the save and hit export. No game files or saves shared.",
-      "first_seen": "2026-12-26T16:54:59+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "Vodka",
-      "repo": "gamevaultdeploy/Vodka",
-      "url": "https://github.com/gamevaultdeploy/Vodka",
-      "updated": "2026-12-26T16:05:48Z",
-      "description": " (VODKA Launcher) is an unofficial, fan-made compatibility layer that lets Windows PCs run the Xbox Series X|S build of Grand Theft Auto VI",
-      "first_seen": "2026-12-26T16:54:59+00:00",
       "last_seen": "2026-12-26T16:54:59+00:00",
       "status": "candidate"
     },
@@ -135978,26 +136632,6 @@
       "status": "candidate"
     },
     {
-      "name": ".github",
-      "repo": "gta-vi-port-performance/.github",
-      "url": "https://github.com/gta-vi-port-performance/.github",
-      "updated": "2026-12-26T15:04:24Z",
-      "description": "🌴 GTA VI Port Performance — 30 FPS — unofficial notes: resolution scaling, shadows, and the settings that actually move frame time.",
-      "first_seen": "2026-12-26T16:54:59+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "bc250-gta6-larp-navi",
-      "repo": "Localacct21/bc250-gta6-larp-navi",
-      "url": "https://github.com/Localacct21/bc250-gta6-larp-navi",
-      "updated": "2026-12-26T16:30:22Z",
-      "description": "Running GTA VI on an AMD BC-250 (Bazzite) with Larp-Navi v17.3 RDNA1: config, patches, and performance notes",
-      "first_seen": "2026-12-26T16:54:59+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "XBOX-Inspector-v0.5.0",
       "repo": "KryVex404/XBOX-Inspector-v0.5.0",
       "url": "https://github.com/KryVex404/XBOX-Inspector-v0.5.0",
@@ -136018,66 +136652,6 @@
       "status": "candidate"
     },
     {
-      "name": "gta6-pc-tracker",
-      "repo": "NUXX-G/gta6-pc-tracker",
-      "url": "https://github.com/NUXX-G/gta6-pc-tracker",
-      "updated": "2026-12-26T09:44:54Z",
-      "description": "Live status of unofficial GTA VI PC port projects / Estado de los ports no oficiales de GTA VI en PC",
-      "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-26T11:19:40+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "fe3h-recomp",
-      "repo": "onerag90/fe3h-recomp",
-      "url": "https://github.com/onerag90/fe3h-recomp",
-      "updated": "2026-12-25T13:42:01Z",
-      "description": "Mirror. Issues, releases and downloads available at the link below. ",
-      "first_seen": "2026-12-09T13:32:35+00:00",
-      "last_seen": "2026-12-26T11:19:40+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6-120fps-nobelen",
-      "repo": "sonofhouse7-lab/gta6-120fps-nobelen",
-      "url": "https://github.com/sonofhouse7-lab/gta6-120fps-nobelen",
-      "updated": "2026-12-26T09:31:27Z",
-      "description": "Configurable frame-rate targeting and render tuning for GTA6 — built for 120 FPS profiles.",
-      "first_seen": "2026-11-27T18:08:54+00:00",
-      "last_seen": "2026-12-26T11:19:40+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "VISE",
-      "repo": "letilav0/VISE",
-      "url": "https://github.com/letilav0/VISE",
-      "updated": "2026-12-26T08:03:03Z",
-      "description": "VI Script Extender: open C/C++ (.asi) and Luau modding framework for GTA VI",
-      "first_seen": "2026-12-05T17:56:46+00:00",
-      "last_seen": "2026-12-26T11:19:40+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "Let-s-Play",
-      "repo": "SalimB-source/Let-s-Play",
-      "url": "https://github.com/SalimB-source/Let-s-Play",
-      "updated": "2026-12-26T10:44:29Z",
-      "description": "",
-      "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-26T11:19:40+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "Palm",
-      "repo": "signup098ezxs/Palm",
-      "url": "https://github.com/signup098ezxs/Palm",
-      "updated": "2026-12-26T03:50:40Z",
-      "description": "Mod manager for GTA VI on PC. Finds mods, checks them against your setup, installs them with one click and keeps them up to date. Works with Shadder, LMB and Suspect.",
-      "first_seen": "2026-12-17T15:43:58+00:00",
-      "last_seen": "2026-12-26T11:19:40+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "sbt-low-end",
       "repo": "L3M-75/sbt-low-end",
       "url": "https://github.com/L3M-75/sbt-low-end",
@@ -136094,16 +136668,6 @@
       "updated": "2026-12-26T05:37:06Z",
       "description": "GTA 6 PC Port 100 FPS Addons 2026 — FPS Boost Pack, Mod Menu, Graphics Presets. Run ModBay.exe and play GTA 6 on your PC at up to 100 FPS. Working 26 December 2026.",
       "first_seen": "2026-12-17T20:01:30+00:00",
-      "last_seen": "2026-12-26T11:19:40+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6-sadavenps5-gta-6",
-      "repo": "twalamin010-png/gta6-sadavenps5-gta-6",
-      "url": "https://github.com/twalamin010-png/gta6-sadavenps5-gta-6",
-      "updated": "2026-12-26T05:00:06Z",
-      "description": "Runtime tooling for GTA6-sadavenPS5-GTA-6, focused on structured feature implementation.",
-      "first_seen": "2026-11-27T18:08:54+00:00",
       "last_seen": "2026-12-26T11:19:40+00:00",
       "status": "candidate"
     },
@@ -136174,26 +136738,6 @@
       "updated": "2026-12-26T10:40:42Z",
       "description": "🌴 BluntMenu — GTA 6 (GTA VI) Story Mode Mod Menu featuring Superhero Powers, Custom Heists, Jobs, Vehicle Customization, Zombie Outbreaks, 1,400+ Teleports, Map Editor, Lua Scripting & More. 🎮 Keyboard & Controller Support | Offline Single-Player Only.",
       "first_seen": "2026-12-25T06:52:02+00:00",
-      "last_seen": "2026-12-26T11:19:40+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "GTA-VI-Rich-Presence",
-      "repo": "michaelpopi1/GTA-VI-Rich-Presence",
-      "url": "https://github.com/michaelpopi1/GTA-VI-Rich-Presence",
-      "updated": "2026-12-26T08:39:40Z",
-      "description": "Live, spoiler-free Discord Rich Presence mod for GTA VI (1.0.2.1) with Listening radio mode & 25 station logos, 160 Leonida regions, 323 vehicles, JoySystem game covers, runner branding, presets, and an in-game VISE menu. Works with Discord, Equibop & Vesktop on Windows, Linux, and SteamOS.",
-      "first_seen": "2026-12-14T10:54:01+00:00",
-      "last_seen": "2026-12-26T11:19:40+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6-pc-port-tracker",
-      "repo": "aimuka/gta6-pc-port-tracker",
-      "url": "https://github.com/aimuka/gta6-pc-port-tracker",
-      "updated": "2026-12-26T06:49:59Z",
-      "description": "GTA 6 (GTA VI) PC 移植进度实时追踪、玩家众测榜与电脑配置检测导航 | Live GTA 6 PC Port Tracker powered by Vice Port Radar",
-      "first_seen": "2026-12-06T07:12:02+00:00",
       "last_seen": "2026-12-26T11:19:40+00:00",
       "status": "candidate"
     },
@@ -136378,26 +136922,6 @@
       "status": "candidate"
     },
     {
-      "name": "vicehook",
-      "repo": "0x000NULL/vicehook",
-      "url": "https://github.com/0x000NULL/vicehook",
-      "updated": "2026-12-26T00:38:00Z",
-      "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native console, call tracer, spawning SDK.",
-      "first_seen": "2026-12-10T20:09:18+00:00",
-      "last_seen": "2026-12-26T04:47:22+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "vice-versa-app",
-      "repo": "RH-J3/vice-versa-app",
-      "url": "https://github.com/RH-J3/vice-versa-app",
-      "updated": "2026-12-26T03:02:45Z",
-      "description": "Vice Versa: an unofficial, modified version of Save Garage",
-      "first_seen": "2026-12-23T07:29:21+00:00",
-      "last_seen": "2026-12-26T04:47:22+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "ProjectReCity",
       "repo": "pixl27/ProjectReCity",
       "url": "https://github.com/pixl27/ProjectReCity",
@@ -136434,16 +136958,6 @@
       "updated": "2026-12-26T03:47:49Z",
       "description": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS5",
       "first_seen": "2026-12-25T06:52:02+00:00",
-      "last_seen": "2026-12-26T04:47:22+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "vicerpf",
-      "repo": "0x000NULL/vicerpf",
-      "url": "https://github.com/0x000NULL/vicerpf",
-      "updated": "2026-12-26T00:17:23Z",
-      "description": "vicerpf: OpenIV-style desktop app and toolkit for GTA VI (GTA 6) RPF9 archives. Browse, preview, search and replace files, then build and install mods. Also a CLI, TUI, Rust crate, Python module and MCP server.",
-      "first_seen": "2026-12-13T23:21:02+00:00",
       "last_seen": "2026-12-26T04:47:22+00:00",
       "status": "candidate"
     },
@@ -136598,26 +137112,6 @@
       "status": "candidate"
     },
     {
-      "name": "github-trending",
-      "repo": "johe123qwe/github-trending",
-      "url": "https://github.com/johe123qwe/github-trending",
-      "updated": "2026-12-25T18:29:52Z",
-      "description": "定时抓取 Github Trending",
-      "first_seen": "2026-11-25T14:34:22+00:00",
-      "last_seen": "2026-12-25T23:54:06+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "ps5-freesync-vrr-unlock",
-      "repo": "hadobedo/ps5-freesync-vrr-unlock",
-      "url": "https://github.com/hadobedo/ps5-freesync-vrr-unlock",
-      "updated": "2026-12-25T21:49:35Z",
-      "description": "Unlocks PS5 VRR for FreeSync monitors over HDMI 2.0(b) + VRR on FW 5.00 and older.",
-      "first_seen": "2026-12-21T09:28:36+00:00",
-      "last_seen": "2026-12-25T23:54:06+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "gta6-heist-guide",
       "repo": "mixedgoods/gta6-heist-guide",
       "url": "https://github.com/mixedgoods/gta6-heist-guide",
@@ -136684,16 +137178,6 @@
       "updated": "2026-12-25T16:53:02Z",
       "description": "Live tracker of the unofficial GTA VI PC ports, from 1 (loads) to 7 (playable). No game files.",
       "first_seen": "2026-11-25T04:20:10+00:00",
-      "last_seen": "2026-12-25T20:03:39+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "Arsenal",
-      "repo": "lulualcides-sys/Arsenal",
-      "url": "https://github.com/lulualcides-sys/Arsenal",
-      "updated": "2026-12-25T17:48:41Z",
-      "description": "Tudo de bom ",
-      "first_seen": "2026-11-25T14:34:22+00:00",
       "last_seen": "2026-12-25T20:03:39+00:00",
       "status": "candidate"
     },
@@ -136824,16 +137308,6 @@
       "updated": "2026-12-25T14:02:15Z",
       "description": "Awesome list of Claude Opus 5.5 demos — games, 3D, films, agents — curated from GitHub, X, and HN.",
       "first_seen": "2026-11-25T14:34:22+00:00",
-      "last_seen": "2026-12-25T14:28:33+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "GTA6-Director",
-      "repo": "Marayco/GTA6-Director",
-      "url": "https://github.com/Marayco/GTA6-Director",
-      "updated": "2026-12-25T11:14:30Z",
-      "description": "Filmmaking editor for GTA VI story mode: free camera, camera paths, actors, vehicles and video export. Work in progress.",
-      "first_seen": "2026-12-24T14:48:09+00:00",
       "last_seen": "2026-12-25T14:28:33+00:00",
       "status": "candidate"
     },
@@ -137248,16 +137722,6 @@
       "status": "candidate"
     },
     {
-      "name": "ScarlettServer",
-      "repo": "JAlquezar/ScarlettServer",
-      "url": "https://github.com/JAlquezar/ScarlettServer",
-      "updated": "2026-12-24T18:16:04Z",
-      "description": "",
-      "first_seen": "2026-12-12T18:51:44+00:00",
-      "last_seen": "2026-12-24T20:20:42+00:00",
-      "status": "candidate"
-    },
-    {
       "name": "gta-vi-tracker",
       "repo": "danmihai89/gta-vi-tracker",
       "url": "https://github.com/danmihai89/gta-vi-tracker",
@@ -137524,16 +137988,6 @@
       "updated": "2026-12-23T13:09:31Z",
       "description": "",
       "first_seen": "2026-11-26T15:24:37+00:00",
-      "last_seen": "2026-12-24T07:03:31+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "public-apis",
-      "repo": "marcelscruz/public-apis",
-      "url": "https://github.com/marcelscruz/public-apis",
-      "updated": "2026-12-24T03:11:23Z",
-      "description": "A collaborative list of public APIs for developers",
-      "first_seen": "2026-12-12T18:51:44+00:00",
       "last_seen": "2026-12-24T07:03:31+00:00",
       "status": "candidate"
     },
@@ -138455,16 +138909,6 @@
       "description": "",
       "first_seen": "2026-12-22T01:42:58+00:00",
       "last_seen": "2026-12-22T01:42:58+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "gta6-driving-overhaul",
-      "repo": "atef1995/gta6-driving-overhaul",
-      "url": "https://github.com/atef1995/gta6-driving-overhaul",
-      "updated": "2026-12-21T14:02:21Z",
-      "description": "GTA VI driving overhaul: smarter shifts, traction/stability modes and HUD",
-      "first_seen": "2026-12-17T20:01:30+00:00",
-      "last_seen": "2026-12-21T19:22:46+00:00",
       "status": "candidate"
     },
     {
@@ -141134,16 +141578,6 @@
       "updated": "2026-12-12T10:17:05Z",
       "description": "An independent Windows launcher and compatibility layer for running your own  GTA VI Xbox Series game files on PC.",
       "first_seen": "2026-12-10T20:09:18+00:00",
-      "last_seen": "2026-12-12T18:51:44+00:00",
-      "status": "candidate"
-    },
-    {
-      "name": "apex",
-      "repo": "siPyt/apex",
-      "url": "https://github.com/siPyt/apex",
-      "updated": "2026-12-12T18:50:30Z",
-      "description": "",
-      "first_seen": "2026-12-01T19:54:19+00:00",
       "last_seen": "2026-12-12T18:51:44+00:00",
       "status": "candidate"
     },
@@ -147134,7 +147568,7 @@
       "updated": "2026-12-26T11:55:49Z",
       "description": "Mon propre recompiler GTA VI",
       "first_seen": "2026-11-25T04:13:24+00:00",
-      "last_seen": "2026-12-26T16:54:59+00:00",
+      "last_seen": "2026-12-26T20:40:25+00:00",
       "status": "tracked"
     },
     {
@@ -147268,7 +147702,7 @@
     "status": "unparsed",
     "note": "External estimate; as_of is retrieval time, not publication time.",
     "first_observed": "2026-11-26T15:24:37+00:00",
-    "checked": "2026-12-26T16:54:59+00:00"
+    "checked": "2026-12-26T20:40:25+00:00"
   },
   "ledger": [
     {
@@ -570933,8 +571367,1118 @@
       },
       "prev": "e7a2271cc97c703835431454c7bab7c9146dae8759f3f1d0938a99d75c72e20b",
       "hash": "0fa4f59a8b430990177650ea09423dc4c30ac31847431169e63845f616727d4a"
+    },
+    {
+      "seq": 12298,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "project_changed",
+      "project": "apexvi",
+      "before": {
+        "name": "ApexVI",
+        "repo": "KevinPratap/ApexVI",
+        "status": "unverified",
+        "score": {
+          "source": "",
+          "stage": 0,
+          "reported": 0,
+          "strict": 0,
+          "fps": null,
+          "minutes": null,
+          "control": false,
+          "confidence": "U · 未知",
+          "evidence_grade": "U",
+          "dimensions": {
+            "stage": null,
+            "fps": null,
+            "render": null,
+            "story": null,
+            "stability": null,
+            "control": null
+          },
+          "components": {},
+          "coverage": 0,
+          "url": "",
+          "note": "",
+          "missing": [
+            "无可评分证据"
+          ],
+          "halted": false,
+          "status": "unverified",
+          "eligible": false,
+          "policy": "6.0",
+          "playable": false,
+          "alternatives": []
+        },
+        "port": {
+          "stage": 0,
+          "verification": "self-reported",
+          "fps": 0,
+          "world": 0,
+          "playable": 0,
+          "gpu": [],
+          "reference_score": 7.2,
+          "reference_rank": 17,
+          "archived": false,
+          "unavailable": false,
+          "story": 0,
+          "render": 0,
+          "stability": "unknown",
+          "tier": "tracked",
+          "basedOn": [],
+          "url": "https://portwatch-vi.xyz/#effort-apexvi",
+          "note": "A VIctory fork tuned for 6 GB laptop GPUs. It merges work from other forks. It reports controllable play in the opening areas at about 6-7.5 fps, with lighting working but ray-traced passes missing.",
+          "listing": "listed",
+          "source_health": "ok"
+        },
+        "repository": {
+          "pushed": "2026-12-25T05:00:44Z",
+          "archived": false,
+          "fork": false,
+          "repo": "KevinPratap/ApexVI"
+        }
+      },
+      "after": {
+        "name": "ApexVI",
+        "repo": "KevinPratap/ApexVI",
+        "status": "unverified",
+        "score": {
+          "source": "",
+          "stage": 0,
+          "reported": 0,
+          "strict": 0,
+          "fps": null,
+          "minutes": null,
+          "control": false,
+          "confidence": "U · 未知",
+          "evidence_grade": "U",
+          "dimensions": {
+            "stage": null,
+            "fps": null,
+            "render": null,
+            "story": null,
+            "stability": null,
+            "control": null
+          },
+          "components": {},
+          "coverage": 0,
+          "url": "",
+          "note": "",
+          "missing": [
+            "无可评分证据"
+          ],
+          "halted": false,
+          "status": "unverified",
+          "eligible": false,
+          "policy": "6.0",
+          "playable": false,
+          "alternatives": []
+        },
+        "port": {
+          "stage": 0,
+          "verification": "self-reported",
+          "fps": 0,
+          "world": 0,
+          "playable": 0,
+          "gpu": [],
+          "reference_score": 7.2,
+          "reference_rank": 17,
+          "archived": false,
+          "unavailable": false,
+          "story": 0,
+          "render": 0,
+          "stability": "unknown",
+          "tier": "tracked",
+          "basedOn": [],
+          "url": "https://portwatch-vi.xyz/#effort-apexvi",
+          "note": "A VIctory fork tuned for 6 GB laptop GPUs. It merges work from other forks. It reports controllable play in the opening areas at about 6-7.5 fps, with lighting working but ray-traced passes missing.",
+          "listing": "listed",
+          "source_health": "ok"
+        },
+        "repository": {
+          "pushed": "2026-12-26T17:29:17Z",
+          "archived": false,
+          "fork": false,
+          "repo": "KevinPratap/ApexVI"
+        }
+      },
+      "prev": "0fa4f59a8b430990177650ea09423dc4c30ac31847431169e63845f616727d4a",
+      "hash": "ffee19b9c33a95bddfd69b3253d4b6a0536b37b89e715bf06b108e98e1c84bbc"
+    },
+    {
+      "seq": 12299,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "project_changed",
+      "project": "lnxxsplnxvictory",
+      "before": {
+        "name": "LNX-xsp (LNX-victory)",
+        "repo": "Linox-IDK/LNX-xsp",
+        "status": "unavailable",
+        "score": {
+          "source": "port",
+          "stage": 6,
+          "reported": 42,
+          "strict": 25,
+          "source_health": "ok",
+          "fps": null,
+          "fps_basis": "upstream_rating",
+          "minutes": null,
+          "control": true,
+          "confidence": "C · 第三方转述",
+          "evidence_grade": "C",
+          "dimensions": {
+            "stage": 20,
+            "fps": null,
+            "render": 0.0,
+            "story": 0.0,
+            "stability": 12.0,
+            "control": 10
+          },
+          "components": {
+            "stage": 12.0,
+            "render": 0.0,
+            "story": 0.0,
+            "stability": 7.2,
+            "control": 6.0
+          },
+          "coverage": 80,
+          "url": "https://portwatch-vi.xyz/#effort-lnx-victory",
+          "note": "Rust compatibility layer that forks Gimzzy Larp and adds fixes from Vodka, LarpCity and MiniXS, each behind its own switch. It reports in-game play with saves, DLSS and frame generation on an RTX 5060 Ti 8 GB.",
+          "missing": [
+            "同一构建、同一测试的独立可复核证据",
+            "持续游戏内20 FPS",
+            "连续30分钟无崩溃"
+          ],
+          "halted": false,
+          "status": "unavailable",
+          "eligible": false,
+          "policy": "6.0",
+          "playable": false,
+          "alternatives": [
+            {
+              "source": "port",
+              "stage": 6,
+              "reported": 42,
+              "strict": 25,
+              "source_health": "ok",
+              "fps": null,
+              "fps_basis": "upstream_rating",
+              "minutes": null,
+              "control": true,
+              "confidence": "C · 第三方转述",
+              "evidence_grade": "C",
+              "dimensions": {
+                "stage": 20,
+                "fps": null,
+                "render": 0.0,
+                "story": 0.0,
+                "stability": 12.0,
+                "control": 10
+              },
+              "components": {
+                "stage": 12.0,
+                "render": 0.0,
+                "story": 0.0,
+                "stability": 7.2,
+                "control": 6.0
+              },
+              "coverage": 80,
+              "url": "https://portwatch-vi.xyz/#effort-lnx-victory",
+              "note": "Rust compatibility layer that forks Gimzzy Larp and adds fixes from Vodka, LarpCity and MiniXS, each behind its own switch. It reports in-game play with saves, DLSS and frame generation on an RTX 5060 Ti 8 GB.",
+              "missing": [
+                "同一构建、同一测试的独立可复核证据",
+                "持续游戏内20 FPS",
+                "连续30分钟无崩溃"
+              ]
+            }
+          ]
+        },
+        "port": {
+          "stage": 6,
+          "verification": "self-reported",
+          "fps": 0,
+          "world": 1,
+          "playable": 1,
+          "gpu": [],
+          "reference_score": 10.0,
+          "reference_rank": 12,
+          "archived": false,
+          "unavailable": false,
+          "story": 0,
+          "render": 0,
+          "stability": "rarely",
+          "tier": "tracked",
+          "basedOn": [],
+          "url": "https://portwatch-vi.xyz/#effort-lnx-victory",
+          "note": "Rust compatibility layer that forks Gimzzy Larp and adds fixes from Vodka, LarpCity and MiniXS, each behind its own switch. It reports in-game play with saves, DLSS and frame generation on an RTX 5060 Ti 8 GB.",
+          "listing": "listed",
+          "source_health": "ok"
+        },
+        "repository": {
+          "pushed": "2026-12-17T22:06:55Z",
+          "archived": false,
+          "fork": false,
+          "repo": "Linox-IDK/LNX-xsp"
+        }
+      },
+      "after": {
+        "name": "LNX-xsp (LNX-victory)",
+        "repo": "Linox-IDK/LNX-xsp",
+        "status": "tracked",
+        "score": {
+          "source": "port",
+          "stage": 6,
+          "reported": 42,
+          "strict": 25,
+          "source_health": "ok",
+          "fps": null,
+          "fps_basis": "upstream_rating",
+          "minutes": null,
+          "control": true,
+          "confidence": "C · 第三方转述",
+          "evidence_grade": "C",
+          "dimensions": {
+            "stage": 20,
+            "fps": null,
+            "render": 0.0,
+            "story": 0.0,
+            "stability": 12.0,
+            "control": 10
+          },
+          "components": {
+            "stage": 12.0,
+            "render": 0.0,
+            "story": 0.0,
+            "stability": 7.2,
+            "control": 6.0
+          },
+          "coverage": 80,
+          "url": "https://portwatch-vi.xyz/#effort-lnx-victory",
+          "note": "Rust compatibility layer that forks Gimzzy Larp and adds fixes from Vodka, LarpCity and MiniXS, each behind its own switch. It reports in-game play with saves, DLSS and frame generation on an RTX 5060 Ti 8 GB.",
+          "missing": [
+            "同一构建、同一测试的独立可复核证据",
+            "持续游戏内20 FPS",
+            "连续30分钟无崩溃"
+          ],
+          "halted": false,
+          "status": "tracked",
+          "eligible": true,
+          "policy": "6.0",
+          "playable": false,
+          "alternatives": [
+            {
+              "source": "port",
+              "stage": 6,
+              "reported": 42,
+              "strict": 25,
+              "source_health": "ok",
+              "fps": null,
+              "fps_basis": "upstream_rating",
+              "minutes": null,
+              "control": true,
+              "confidence": "C · 第三方转述",
+              "evidence_grade": "C",
+              "dimensions": {
+                "stage": 20,
+                "fps": null,
+                "render": 0.0,
+                "story": 0.0,
+                "stability": 12.0,
+                "control": 10
+              },
+              "components": {
+                "stage": 12.0,
+                "render": 0.0,
+                "story": 0.0,
+                "stability": 7.2,
+                "control": 6.0
+              },
+              "coverage": 80,
+              "url": "https://portwatch-vi.xyz/#effort-lnx-victory",
+              "note": "Rust compatibility layer that forks Gimzzy Larp and adds fixes from Vodka, LarpCity and MiniXS, each behind its own switch. It reports in-game play with saves, DLSS and frame generation on an RTX 5060 Ti 8 GB.",
+              "missing": [
+                "同一构建、同一测试的独立可复核证据",
+                "持续游戏内20 FPS",
+                "连续30分钟无崩溃"
+              ]
+            }
+          ]
+        },
+        "port": {
+          "stage": 6,
+          "verification": "self-reported",
+          "fps": 0,
+          "world": 1,
+          "playable": 1,
+          "gpu": [],
+          "reference_score": 10.0,
+          "reference_rank": 12,
+          "archived": false,
+          "unavailable": false,
+          "story": 0,
+          "render": 0,
+          "stability": "rarely",
+          "tier": "tracked",
+          "basedOn": [],
+          "url": "https://portwatch-vi.xyz/#effort-lnx-victory",
+          "note": "Rust compatibility layer that forks Gimzzy Larp and adds fixes from Vodka, LarpCity and MiniXS, each behind its own switch. It reports in-game play with saves, DLSS and frame generation on an RTX 5060 Ti 8 GB.",
+          "listing": "listed",
+          "source_health": "ok"
+        },
+        "repository": {
+          "pushed": "2026-12-26T17:36:45Z",
+          "archived": false,
+          "fork": false,
+          "repo": "Linox-IDK/LNX-xsp"
+        }
+      },
+      "prev": "ffee19b9c33a95bddfd69b3253d4b6a0536b37b89e715bf06b108e98e1c84bbc",
+      "hash": "b10e17b83ef854aba5d5772267d48116348cdcff3519bd4e29a66354b7deca08"
+    },
+    {
+      "seq": 12300,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "candidate",
+      "project": "Jhill1203/GTA6HUST-Launcher",
+      "before": null,
+      "after": {
+        "name": "GTA6HUST-Launcher",
+        "repo": "Jhill1203/GTA6HUST-Launcher",
+        "url": "https://github.com/Jhill1203/GTA6HUST-Launcher",
+        "updated": "2026-12-26T20:39:03Z",
+        "description": "Pure-native Rust desktop launcher for GTA6HUST — Graphics Studio, TrueKeys Controls Lab, 6-Layer Mod Manager & Multi-Runner Selector",
+        "first_seen": "2026-12-26T20:40:25+00:00",
+        "last_seen": "2026-12-26T20:40:25+00:00",
+        "status": "candidate"
+      },
+      "prev": "b10e17b83ef854aba5d5772267d48116348cdcff3519bd4e29a66354b7deca08",
+      "hash": "b7d1e1f451c8be5cfa709dd69d0b5b66949758d831995ff4071c42e16164d429"
+    },
+    {
+      "seq": 12301,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "candidate",
+      "project": "AGVibecoder/KXR",
+      "before": null,
+      "after": {
+        "name": "KXR",
+        "repo": "AGVibecoder/KXR",
+        "url": "https://github.com/AGVibecoder/KXR",
+        "updated": "2026-12-26T20:16:24Z",
+        "description": "KXR | Kestrel × Ryuki for Windows. Pipeline preparation and variable frame generation.",
+        "first_seen": "2026-12-26T20:40:25+00:00",
+        "last_seen": "2026-12-26T20:40:25+00:00",
+        "status": "candidate"
+      },
+      "prev": "b7d1e1f451c8be5cfa709dd69d0b5b66949758d831995ff4071c42e16164d429",
+      "hash": "65d6635192512b3546ce0b5fc937e3032aeda77342045690bab317a5595e247a"
+    },
+    {
+      "seq": 12302,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "candidate",
+      "project": "paintdev/vodka",
+      "before": null,
+      "after": {
+        "name": "vodka",
+        "repo": "paintdev/vodka",
+        "url": "https://github.com/paintdev/vodka",
+        "updated": "2026-12-26T19:43:04Z",
+        "description": "VODKA REVIVED — Original by skuza, revived by paint. High-performance standalone Windows x64 fork of larp.",
+        "first_seen": "2026-12-26T20:40:25+00:00",
+        "last_seen": "2026-12-26T20:40:25+00:00",
+        "status": "candidate"
+      },
+      "prev": "65d6635192512b3546ce0b5fc937e3032aeda77342045690bab317a5595e247a",
+      "hash": "d54b439c5cc8594885b018551f7b6ef8489081cc6fb2768f1feeeb699aab9bb3"
+    },
+    {
+      "seq": 12303,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "candidate",
+      "project": "pLexiiCoGrapher/Lemonade-Launcher",
+      "before": null,
+      "after": {
+        "name": "Lemonade-Launcher",
+        "repo": "pLexiiCoGrapher/Lemonade-Launcher",
+        "url": "https://github.com/pLexiiCoGrapher/Lemonade-Launcher",
+        "updated": "2026-12-26T17:27:50Z",
+        "description": "Lemonade Launcher - standalone Windows x64 compatibility launcher with built-in Lemonade Cheat Menu",
+        "first_seen": "2026-12-26T20:40:25+00:00",
+        "last_seen": "2026-12-26T20:40:25+00:00",
+        "status": "candidate"
+      },
+      "prev": "d54b439c5cc8594885b018551f7b6ef8489081cc6fb2768f1feeeb699aab9bb3",
+      "hash": "690ac1508ec531a6778f9ac0cdeaaec378df305c87fcdd6ae472b6fc10357742"
+    },
+    {
+      "seq": 12304,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "candidate",
+      "project": "Alfred-Polnareff/BMW-M5-E60-GTA-VI",
+      "before": null,
+      "after": {
+        "name": "BMW-M5-E60-GTA-VI",
+        "repo": "Alfred-Polnareff/BMW-M5-E60-GTA-VI",
+        "url": "https://github.com/Alfred-Polnareff/BMW-M5-E60-GTA-VI",
+        "updated": "2026-12-26T20:34:28Z",
+        "description": "BMW M5 E60 add-on car for GTA VI on PC: source code of the car loader, city extension and tools (MIT)",
+        "first_seen": "2026-12-26T20:40:25+00:00",
+        "last_seen": "2026-12-26T20:40:25+00:00",
+        "status": "candidate"
+      },
+      "prev": "690ac1508ec531a6778f9ac0cdeaaec378df305c87fcdd6ae472b6fc10357742",
+      "hash": "ffd7cf5de769e24c04db3cbb1d34fe090b4c3f00567702e735ae78a6f0947991"
+    },
+    {
+      "seq": 12305,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "candidate",
+      "project": "H4zeyaf/audi-r8",
+      "before": null,
+      "after": {
+        "name": "audi-r8",
+        "repo": "H4zeyaf/audi-r8",
+        "url": "https://github.com/H4zeyaf/audi-r8",
+        "updated": "2026-12-26T18:46:22Z",
+        "description": "",
+        "first_seen": "2026-12-26T20:40:25+00:00",
+        "last_seen": "2026-12-26T20:40:25+00:00",
+        "status": "candidate"
+      },
+      "prev": "ffd7cf5de769e24c04db3cbb1d34fe090b4c3f00567702e735ae78a6f0947991",
+      "hash": "45082a1bd2b2b91d5a9c68390875690d5ea4242ae046d44654202da68a98709b"
+    },
+    {
+      "seq": 12306,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "event",
+      "project": "Linox-IDK/LNX-xsp",
+      "before": null,
+      "after": {
+        "id": "8262f09d76b446f6861c",
+        "source": "GitHub commit",
+        "title": "LNX-xsp 2.1.1: the package has the D3D12 runtime the program asks for",
+        "when": "2026-12-26T17:27:35Z",
+        "url": "https://github.com/Linox-IDK/LNX-xsp/commit/68767b76c94f206ed7542f16b85d06511087e61b",
+        "project": "Linox-IDK/LNX-xsp",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-26T20:40:25+00:00"
+      },
+      "prev": "45082a1bd2b2b91d5a9c68390875690d5ea4242ae046d44654202da68a98709b",
+      "hash": "f5715038754f96f7bec2f97977e417734f2726f215fa83fa787c75a040a4fd7f"
+    },
+    {
+      "seq": 12307,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "event",
+      "project": "Linox-IDK/LNX-xsp",
+      "before": null,
+      "after": {
+        "id": "01fbb7b37af830f2455c",
+        "source": "GitHub commit",
+        "title": "Docs: 2.1.0 as released, the GTX wording, the runtime folders of a package",
+        "when": "2026-12-26T16:14:01Z",
+        "url": "https://github.com/Linox-IDK/LNX-xsp/commit/003f1437019aefbd192e924e9ec945c94cfb9e46",
+        "project": "Linox-IDK/LNX-xsp",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-26T20:40:25+00:00"
+      },
+      "prev": "f5715038754f96f7bec2f97977e417734f2726f215fa83fa787c75a040a4fd7f",
+      "hash": "52b1685df5e18d18c2bd27bac8542880f74643c28cb0de0ba6cbc43e86bc49d5"
+    },
+    {
+      "seq": 12308,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "event",
+      "project": "Linox-IDK/LNX-xsp",
+      "before": null,
+      "after": {
+        "id": "c3a6e4ae4193d1ff7bdc",
+        "source": "GitHub commit",
+        "title": "LNX-xsp 2.1.0",
+        "when": "2026-12-26T15:56:20Z",
+        "url": "https://github.com/Linox-IDK/LNX-xsp/commit/7ed86711fc9719e03a6d0a1ebaab6aa68e176083",
+        "project": "Linox-IDK/LNX-xsp",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-26T20:40:25+00:00"
+      },
+      "prev": "52b1685df5e18d18c2bd27bac8542880f74643c28cb0de0ba6cbc43e86bc49d5",
+      "hash": "827a3e94f8859ec4961bedf9b60b3b533756fa1edfd23439d1426461d386e831"
+    },
+    {
+      "seq": 12309,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "event",
+      "project": "Linox-IDK/LNX-xsp",
+      "before": null,
+      "after": {
+        "id": "42fe8a24b6c5a8042e2c",
+        "source": "GitHub commit",
+        "title": "Merge lnx/test-build into main; Ko-fi as a badge",
+        "when": "2026-12-26T15:24:44Z",
+        "url": "https://github.com/Linox-IDK/LNX-xsp/commit/dc721aab782a5c1626db4b311e045591448f7a17",
+        "project": "Linox-IDK/LNX-xsp",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-26T20:40:25+00:00"
+      },
+      "prev": "827a3e94f8859ec4961bedf9b60b3b533756fa1edfd23439d1426461d386e831",
+      "hash": "357d7f20c52b029e9cd3c3e88e372688c1c0c442bccf9460cd6748474c6533a8"
+    },
+    {
+      "seq": 12310,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "event",
+      "project": "Linox-IDK/LNX-xsp",
+      "before": null,
+      "after": {
+        "id": "cb52e9a9b10778e3c2f5",
+        "source": "GitHub commit",
+        "title": "README: add the Ko-fi link",
+        "when": "2026-12-26T13:08:43Z",
+        "url": "https://github.com/Linox-IDK/LNX-xsp/commit/fe0f97225edba16deaae464eb83bf65552fa6e66",
+        "project": "Linox-IDK/LNX-xsp",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-26T20:40:25+00:00"
+      },
+      "prev": "357d7f20c52b029e9cd3c3e88e372688c1c0c442bccf9460cd6748474c6533a8",
+      "hash": "f5c5c813f3e8d36ed28c82c8fa93b666fa76548c3292f79b74b3abcf6d4a25ff"
+    },
+    {
+      "seq": 12311,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "event",
+      "project": "Linox-IDK/LNX-xsp",
+      "before": null,
+      "after": {
+        "id": "5015bf112652f723eaf5",
+        "source": "GitHub commit",
+        "title": "Docs: the test build of 25 Dec, and 2.0.0's notes from its branch",
+        "when": "2026-12-25T00:13:54Z",
+        "url": "https://github.com/Linox-IDK/LNX-xsp/commit/643ade3aafa5d752e2425df270cce51bf9475513",
+        "project": "Linox-IDK/LNX-xsp",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-26T20:40:25+00:00"
+      },
+      "prev": "f5c5c813f3e8d36ed28c82c8fa93b666fa76548c3292f79b74b3abcf6d4a25ff",
+      "hash": "0b16926bb6c38866d78f7ee485558db38248d88b69350fd352f6b3e6bd26b384"
+    },
+    {
+      "seq": 12312,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "event",
+      "project": "Linox-IDK/LNX-xsp",
+      "before": null,
+      "after": {
+        "id": "0152ae7490e2b5e02179",
+        "source": "GitHub commit",
+        "title": "Merge branch 'lnx/rows-first' into lnx/test-build",
+        "when": "2026-12-24T23:31:31Z",
+        "url": "https://github.com/Linox-IDK/LNX-xsp/commit/32df6ca45f1ab01f7eb751a4d7834862add9acd3",
+        "project": "Linox-IDK/LNX-xsp",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-26T20:40:25+00:00"
+      },
+      "prev": "0b16926bb6c38866d78f7ee485558db38248d88b69350fd352f6b3e6bd26b384",
+      "hash": "5e19f67f1a3163987ba65f0b946314ce5785bec5aabde4e6eb5fc8ee38e17d85"
+    },
+    {
+      "seq": 12313,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "event",
+      "project": "Linox-IDK/LNX-xsp",
+      "before": null,
+      "after": {
+        "id": "6c941e882f73dc6a2edf",
+        "source": "GitHub commit",
+        "title": "LNX_ROWS_FIRST: no wait for the card under the title's rows lock",
+        "when": "2026-12-24T23:31:15Z",
+        "url": "https://github.com/Linox-IDK/LNX-xsp/commit/3a76dd5c18e6b39fac246ec51c8c270775e6d829",
+        "project": "Linox-IDK/LNX-xsp",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-26T20:40:25+00:00"
+      },
+      "prev": "5e19f67f1a3163987ba65f0b946314ce5785bec5aabde4e6eb5fc8ee38e17d85",
+      "hash": "c92c85ca4e896d7eeb807491a551ea70f753922114644522370fda61e53c7df5"
+    },
+    {
+      "seq": 12314,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "event",
+      "project": "Linox-IDK/LNX-xsp",
+      "before": null,
+      "after": {
+        "id": "6722f6c81451d0cc2f3b",
+        "source": "GitHub commit",
+        "title": "Merge the call-hook stack fix into lnx/test-build",
+        "when": "2026-12-24T23:06:02Z",
+        "url": "https://github.com/Linox-IDK/LNX-xsp/commit/32c7c084743bdc4137f03b5cb088417c9cb9b71d",
+        "project": "Linox-IDK/LNX-xsp",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-26T20:40:25+00:00"
+      },
+      "prev": "c92c85ca4e896d7eeb807491a551ea70f753922114644522370fda61e53c7df5",
+      "hash": "4668808d2b14954b34e8f753c2e07dbc1ca6a90a74bdbbdc00f2042a97516913"
+    },
+    {
+      "seq": 12315,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "event",
+      "project": "Linox-IDK/LNX-xsp",
+      "before": null,
+      "after": {
+        "id": "2d185ca89c8214401ebe",
+        "source": "GitHub commit",
+        "title": "Hooks: an aligned stack also in the middle of a function",
+        "when": "2026-12-24T23:04:58Z",
+        "url": "https://github.com/Linox-IDK/LNX-xsp/commit/9548f886ebd4ff36080f2b41b37b6c5497becc2e",
+        "project": "Linox-IDK/LNX-xsp",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-26T20:40:25+00:00"
+      },
+      "prev": "4668808d2b14954b34e8f753c2e07dbc1ca6a90a74bdbbdc00f2042a97516913",
+      "hash": "9ff4fd1ade9b660cc5893cd99d7decb42061d3ebb3fc455dfdb187d68b33ef0f"
+    },
+    {
+      "seq": 12316,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "event",
+      "project": "Linox-IDK/LNX-xsp",
+      "before": null,
+      "after": {
+        "id": "933358b4d3400a1ff38c",
+        "source": "GitHub commit",
+        "title": "Merge branch 'lnx/hitch-find' into lnx/test-build",
+        "when": "2026-12-24T22:50:58Z",
+        "url": "https://github.com/Linox-IDK/LNX-xsp/commit/788197a634d432142094ac0da6013f7ffc50e443",
+        "project": "Linox-IDK/LNX-xsp",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-26T20:40:25+00:00"
+      },
+      "prev": "9ff4fd1ade9b660cc5893cd99d7decb42061d3ebb3fc455dfdb187d68b33ef0f",
+      "hash": "5bd33a5c4fe2427c0307a78a8c363d0da3cd2c94c1a8f6e1c4348234a0284746"
+    },
+    {
+      "seq": 12317,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "event",
+      "project": "Linox-IDK/LNX-xsp",
+      "before": null,
+      "after": {
+        "id": "0087d031c14d9ec2360b",
+        "source": "GitHub commit",
+        "title": "LNX_JOB_TIME: which jobs the main thread's long waits are for",
+        "when": "2026-12-24T22:50:38Z",
+        "url": "https://github.com/Linox-IDK/LNX-xsp/commit/ff7d1fd60ab58036e7d84cbef868188ba5f70eac",
+        "project": "Linox-IDK/LNX-xsp",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-26T20:40:25+00:00"
+      },
+      "prev": "5bd33a5c4fe2427c0307a78a8c363d0da3cd2c94c1a8f6e1c4348234a0284746",
+      "hash": "412b2471fc3d3be577e8f696859b4b7219a7da82435be3386ff5e3322f96e012"
+    },
+    {
+      "seq": 12318,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "event",
+      "project": "Linox-IDK/LNX-xsp",
+      "before": null,
+      "after": {
+        "id": "2bafe8e9ec1342cbc54a",
+        "source": "GitHub commit",
+        "title": "Merge branch 'lnx/mod-menu' into lnx/test-build",
+        "when": "2026-12-24T22:30:45Z",
+        "url": "https://github.com/Linox-IDK/LNX-xsp/commit/477bb53f9a60e810830986c4c4a5e027f5775d64",
+        "project": "Linox-IDK/LNX-xsp",
+        "category": "启动",
+        "note": "",
+        "analysis": "涉及启动或界面；不能证明进入可操控世界。",
+        "first_seen": "2026-12-26T20:40:25+00:00"
+      },
+      "prev": "412b2471fc3d3be577e8f696859b4b7219a7da82435be3386ff5e3322f96e012",
+      "hash": "643d3efba5b7a970a93f82b521f8deea9a12d30e2041492849b97d4dbf8ad995"
+    },
+    {
+      "seq": 12319,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "event",
+      "project": "Linox-IDK/LNX-xsp",
+      "before": null,
+      "after": {
+        "id": "fa65a582b95ddc9771e9",
+        "source": "GitHub commit",
+        "title": "Plugins: a panel low on the left; pictures made smaller look right",
+        "when": "2026-12-24T22:30:26Z",
+        "url": "https://github.com/Linox-IDK/LNX-xsp/commit/465eff106f889d839e62d014f9cf5d4671aa8a3d",
+        "project": "Linox-IDK/LNX-xsp",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-26T20:40:25+00:00"
+      },
+      "prev": "643d3efba5b7a970a93f82b521f8deea9a12d30e2041492849b97d4dbf8ad995",
+      "hash": "77f82fc56380aa96e4e329e979d3cef3c183d2130d2d619550258c21f5a9864d"
+    },
+    {
+      "seq": 12320,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "event",
+      "project": "Linox-IDK/LNX-xsp",
+      "before": null,
+      "after": {
+        "id": "56a90ea7bf5a24997aa1",
+        "source": "GitHub commit",
+        "title": "Merge branch 'lnx/hitch-find' into lnx/test-build",
+        "when": "2026-12-24T22:26:18Z",
+        "url": "https://github.com/Linox-IDK/LNX-xsp/commit/a4a4c2e700686f49e4d96bcf9f18e94e109d5971",
+        "project": "Linox-IDK/LNX-xsp",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-26T20:40:25+00:00"
+      },
+      "prev": "77f82fc56380aa96e4e329e979d3cef3c183d2130d2d619550258c21f5a9864d",
+      "hash": "45b3b6f57611de7d8a615a8b4ada7e5f02c5258bb315e6b90c45f650da77d2d9"
+    },
+    {
+      "seq": 12321,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "event",
+      "project": "Linox-IDK/LNX-xsp",
+      "before": null,
+      "after": {
+        "id": "dcd62746c2bd54c36a5b",
+        "source": "GitHub commit",
+        "title": "LNX_STUTTERS_WHO: what every thread does in the middle of a stutter",
+        "when": "2026-12-24T22:24:28Z",
+        "url": "https://github.com/Linox-IDK/LNX-xsp/commit/2b400ff71e0cc07bd4e6aea6f87b040b9bbf083f",
+        "project": "Linox-IDK/LNX-xsp",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-26T20:40:25+00:00"
+      },
+      "prev": "45b3b6f57611de7d8a615a8b4ada7e5f02c5258bb315e6b90c45f650da77d2d9",
+      "hash": "71d2779dcf4c3469c9ece552b75c4b338b707035d4a0d371db5df8b370162085"
+    },
+    {
+      "seq": 12322,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "event",
+      "project": "Linox-IDK/LNX-xsp",
+      "before": null,
+      "after": {
+        "id": "35d05d1d047d479bda09",
+        "source": "GitHub commit",
+        "title": "The plugin's test maps the title with the loader a run uses",
+        "when": "2026-12-24T21:57:56Z",
+        "url": "https://github.com/Linox-IDK/LNX-xsp/commit/16a316358ab821286c3c4f3fe131cb195c9dbd6c",
+        "project": "Linox-IDK/LNX-xsp",
+        "category": "启动",
+        "note": "",
+        "analysis": "涉及启动或界面；不能证明进入可操控世界。",
+        "first_seen": "2026-12-26T20:40:25+00:00"
+      },
+      "prev": "71d2779dcf4c3469c9ece552b75c4b338b707035d4a0d371db5df8b370162085",
+      "hash": "61bbbac574dab1307c236273d62c6ae21c9d5c716bc9a8749cb08dbb74bc6e44"
+    },
+    {
+      "seq": 12323,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "event",
+      "project": "Linox-IDK/LNX-xsp",
+      "before": null,
+      "after": {
+        "id": "27895c0fc8388f2a991a",
+        "source": "GitHub commit",
+        "title": "Launcher: the pad lights up while a colour is picked",
+        "when": "2026-12-24T21:50:09Z",
+        "url": "https://github.com/Linox-IDK/LNX-xsp/commit/2ef21260f6147ebb41c328e523d9495ca9490d3a",
+        "project": "Linox-IDK/LNX-xsp",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-26T20:40:25+00:00"
+      },
+      "prev": "61bbbac574dab1307c236273d62c6ae21c9d5c716bc9a8749cb08dbb74bc6e44",
+      "hash": "444a53835e85672ea46a3ea750f6a9ea760387ae026602a39479412fea0f5da1"
+    },
+    {
+      "seq": 12324,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "event",
+      "project": "Linox-IDK/LNX-xsp",
+      "before": null,
+      "after": {
+        "id": "85ce994d2e8f9a842e73",
+        "source": "GitHub commit",
+        "title": "Merge branch 'lnx/pad-colour' into lnx/test-build",
+        "when": "2026-12-24T21:41:29Z",
+        "url": "https://github.com/Linox-IDK/LNX-xsp/commit/04d889cd7c8d0e40c272623d3e71301685dfb64f",
+        "project": "Linox-IDK/LNX-xsp",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-26T20:40:25+00:00"
+      },
+      "prev": "444a53835e85672ea46a3ea750f6a9ea760387ae026602a39479412fea0f5da1",
+      "hash": "da4d853dfdb0e32ee966df5dcbd54e591c1e23ebc50b24cbab2a49ccecfdb1db"
+    },
+    {
+      "seq": 12325,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "event",
+      "project": "Linox-IDK/LNX-xsp",
+      "before": null,
+      "after": {
+        "id": "3a114a620b1cbbd1f44c",
+        "source": "GitHub commit",
+        "title": "A colour wheel for the DualShock 4 and DualSense light bar; the colour comes back after the police lights",
+        "when": "2026-12-24T21:40:36Z",
+        "url": "https://github.com/Linox-IDK/LNX-xsp/commit/98678c5cc18d4991dda917ac2f9666c69412fc0a",
+        "project": "Linox-IDK/LNX-xsp",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-26T20:40:25+00:00"
+      },
+      "prev": "da4d853dfdb0e32ee966df5dcbd54e591c1e23ebc50b24cbab2a49ccecfdb1db",
+      "hash": "bd4a4dd63382def33da51a255f0fb89d1da95ffa6d2f8ef7bf00c8f273d92873"
+    },
+    {
+      "seq": 12326,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "event",
+      "project": "Linox-IDK/LNX-xsp",
+      "before": null,
+      "after": {
+        "id": "52a86507ab96ed5c3e5d",
+        "source": "GitHub commit",
+        "title": "Merge branch 'lnx/mod-menu' into lnx/test-build",
+        "when": "2026-12-24T21:32:56Z",
+        "url": "https://github.com/Linox-IDK/LNX-xsp/commit/4863650dc9839e864a5301a443a0f524d7960461",
+        "project": "Linox-IDK/LNX-xsp",
+        "category": "启动",
+        "note": "",
+        "analysis": "涉及启动或界面；不能证明进入可操控世界。",
+        "first_seen": "2026-12-26T20:40:25+00:00"
+      },
+      "prev": "bd4a4dd63382def33da51a255f0fb89d1da95ffa6d2f8ef7bf00c8f273d92873",
+      "hash": "bfac6918e38b1f2212d0260f9b1109251c8399f3a8ecc90a9d9dc8fe79dbbdb9"
+    },
+    {
+      "seq": 12327,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "event",
+      "project": "Linox-IDK/LNX-xsp",
+      "before": null,
+      "after": {
+        "id": "2e737fea6db0aae4ca4a",
+        "source": "GitHub commit",
+        "title": "The plugin's test says how many textures were replaced",
+        "when": "2026-12-24T21:32:56Z",
+        "url": "https://github.com/Linox-IDK/LNX-xsp/commit/7bb73ebe8cc67883c9e2dc675aa663d96134f27e",
+        "project": "Linox-IDK/LNX-xsp",
+        "category": "图形",
+        "note": "",
+        "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+        "first_seen": "2026-12-26T20:40:25+00:00"
+      },
+      "prev": "bfac6918e38b1f2212d0260f9b1109251c8399f3a8ecc90a9d9dc8fe79dbbdb9",
+      "hash": "788a18353c9bcabdad6e1a376ddbfe50ae9e14a4dc9a8a9013aba1a366dc1a7d"
+    },
+    {
+      "seq": 12328,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "event",
+      "project": "Linox-IDK/LNX-xsp",
+      "before": null,
+      "after": {
+        "id": "8a687c6f59bd292da243",
+        "source": "GitHub commit",
+        "title": "Merge branch 'lnx/taa-guard' into lnx/test-build",
+        "when": "2026-12-24T21:32:34Z",
+        "url": "https://github.com/Linox-IDK/LNX-xsp/commit/0b1afc30fca39d8f5716e0e648ea9ea75ae53ac6",
+        "project": "Linox-IDK/LNX-xsp",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-26T20:40:25+00:00"
+      },
+      "prev": "788a18353c9bcabdad6e1a376ddbfe50ae9e14a4dc9a8a9013aba1a366dc1a7d",
+      "hash": "bea8554976ace2354607cf57c6fde369a000ebd2ce25953fdd94e050289b7656"
+    },
+    {
+      "seq": 12329,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "event",
+      "project": "Linox-IDK/LNX-xsp",
+      "before": null,
+      "after": {
+        "id": "38da7470ee8b2091d5f7",
+        "source": "GitHub commit",
+        "title": "Upscaling: taa = 0 and \"Skip the game's TAA\" are ignored while an upscaler runs",
+        "when": "2026-12-24T21:32:33Z",
+        "url": "https://github.com/Linox-IDK/LNX-xsp/commit/56e075b15b8c074869ece7f14124f78c776c6a33",
+        "project": "Linox-IDK/LNX-xsp",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-26T20:40:25+00:00"
+      },
+      "prev": "bea8554976ace2354607cf57c6fde369a000ebd2ce25953fdd94e050289b7656",
+      "hash": "4cce73d05083991530d83bf8a2897908cb26810dc6866a9e148490318518b8b1"
+    },
+    {
+      "seq": 12330,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "event",
+      "project": "Linox-IDK/LNX-xsp",
+      "before": null,
+      "after": {
+        "id": "b00810acaf09cc58c049",
+        "source": "GitHub commit",
+        "title": "Merge branch 'lnx/mod-menu' into lnx/test-build",
+        "when": "2026-12-24T21:23:28Z",
+        "url": "https://github.com/Linox-IDK/LNX-xsp/commit/7139895993c3ba0f9ee60c1b74ab80bdb77e1902",
+        "project": "Linox-IDK/LNX-xsp",
+        "category": "启动",
+        "note": "",
+        "analysis": "涉及启动或界面；不能证明进入可操控世界。",
+        "first_seen": "2026-12-26T20:40:25+00:00"
+      },
+      "prev": "4cce73d05083991530d83bf8a2897908cb26810dc6866a9e148490318518b8b1",
+      "hash": "6c9b08ddf94677ee9ef6ec866c9a92cebc4429cb800d08feb06990ad94ef7636"
+    },
+    {
+      "seq": 12331,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "event",
+      "project": "Linox-IDK/LNX-xsp",
+      "before": null,
+      "after": {
+        "id": "00a40dd2bd90d4502b15",
+        "source": "GitHub commit",
+        "title": "Plugins: a picture of the user's in place of one of the title's textures",
+        "when": "2026-12-24T21:23:11Z",
+        "url": "https://github.com/Linox-IDK/LNX-xsp/commit/5b9204d67636994ef2b5f900263cac4d1491e68c",
+        "project": "Linox-IDK/LNX-xsp",
+        "category": "图形",
+        "note": "",
+        "analysis": "涉及画面输出；不代表完整图形管线或可玩性已解决。",
+        "first_seen": "2026-12-26T20:40:25+00:00"
+      },
+      "prev": "6c9b08ddf94677ee9ef6ec866c9a92cebc4429cb800d08feb06990ad94ef7636",
+      "hash": "b9863ad96aa8f304183a0172a04e50bced4496d68e420b10d344f1994707588e"
+    },
+    {
+      "seq": 12332,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "event",
+      "project": "Linox-IDK/LNX-xsp",
+      "before": null,
+      "after": {
+        "id": "10b5b9d285b1e844c39a",
+        "source": "GitHub commit",
+        "title": "Merge branch 'lnx/record-queue' into lnx/test-build",
+        "when": "2026-12-24T20:34:52Z",
+        "url": "https://github.com/Linox-IDK/LNX-xsp/commit/bf4577e41737475af8b223de2731d2480d1befc7",
+        "project": "Linox-IDK/LNX-xsp",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-26T20:40:25+00:00"
+      },
+      "prev": "b9863ad96aa8f304183a0172a04e50bced4496d68e420b10d344f1994707588e",
+      "hash": "330e2325263121d84a0bb0897890fabf8747a430ece4c118fda3b893628a8ac0"
+    },
+    {
+      "seq": 12333,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "event",
+      "project": "Linox-IDK/LNX-xsp",
+      "before": null,
+      "after": {
+        "id": "ea01d0ae76675ba8f9a5",
+        "source": "GitHub commit",
+        "title": "LNX_RECORD_QUEUE: a full recording queue waits instead of losing a task",
+        "when": "2026-12-24T20:34:52Z",
+        "url": "https://github.com/Linox-IDK/LNX-xsp/commit/2fcfb7ba9c84c483c0cbf8c289130c6e895bd637",
+        "project": "Linox-IDK/LNX-xsp",
+        "category": "开发动态",
+        "note": "",
+        "analysis": "发现公开更新；尚未据此提高技术阶段。",
+        "first_seen": "2026-12-26T20:40:25+00:00"
+      },
+      "prev": "330e2325263121d84a0bb0897890fabf8747a430ece4c118fda3b893628a8ac0",
+      "hash": "ed685b4f08c7cb7107346cf9cef6dbf9f2268923e17e53aa72c30120c548184d"
+    },
+    {
+      "seq": 12334,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "event",
+      "project": "Linox-IDK/LNX-xsp",
+      "before": null,
+      "after": {
+        "id": "35b8ea1b493245725c75",
+        "source": "GitHub commit",
+        "title": "Merge branch 'lnx/crash-clean' into lnx/test-build",
+        "when": "2026-12-24T20:32:11Z",
+        "url": "https://github.com/Linox-IDK/LNX-xsp/commit/b97e2640713a95438ccb205241ef443b61a98e07",
+        "project": "Linox-IDK/LNX-xsp",
+        "category": "稳定性",
+        "note": "",
+        "analysis": "涉及运行稳定性；需要核对持续时长及是否发生崩溃。",
+        "first_seen": "2026-12-26T20:40:25+00:00"
+      },
+      "prev": "ed685b4f08c7cb7107346cf9cef6dbf9f2268923e17e53aa72c30120c548184d",
+      "hash": "3f06d9c3efb5389b96118c20b8569af3176167d03b8808db2de49be227529835"
+    },
+    {
+      "seq": 12335,
+      "at": "2026-12-26T20:40:25+00:00",
+      "kind": "event",
+      "project": "Linox-IDK/LNX-xsp",
+      "before": null,
+      "after": {
+        "id": "9fc55132a342b2c70776",
+        "source": "GitHub commit",
+        "title": "LNX_CRASH_CLEAN: pipelines written around a lost device are made again",
+        "when": "2026-12-24T20:32:10Z",
+        "url": "https://github.com/Linox-IDK/LNX-xsp/commit/7065ae2bcb0f7e10828fbb7be392754fa2e6c2e7",
+        "project": "Linox-IDK/LNX-xsp",
+        "category": "稳定性",
+        "note": "",
+        "analysis": "涉及运行稳定性；需要核对持续时长及是否发生崩溃。",
+        "first_seen": "2026-12-26T20:40:25+00:00"
+      },
+      "prev": "3f06d9c3efb5389b96118c20b8569af3176167d03b8808db2de49be227529835",
+      "hash": "ecd0e35831d80a406b0d68f45ba9c6cb362f5b499f795c1a431ebf7334f1d572"
     }
   ],
   "audit_policy": "6.0",
-  "repo_cursor": 65
+  "repo_cursor": 80
 }
